@@ -1,0 +1,18 @@
+{
+  "reference": "railway-level-1",
+  "title_en": "Exam reference: Railway Level-1 (CEN 09/2025)",
+  "title_hi": "परीक्षा संदर्भ: Railway Level-1 (CEN 09/2025)",
+  "languages": [
+    "en",
+    "hi"
+  ],
+  "status": "public-reference",
+  "separate_from_lessons": true,
+  "contains_pyq": false,
+  "audio": false,
+  "as_of": "2026-11-30",
+  "exams": [
+    "RRB CEN 09/2025 Level-1"
+  ],
+  "coverage_note": "Bounded notice-based reference from CEN 09/2025 paras 14.0-14.2, four corrigenda and the 03.07.2026 CBT notice; no PYQ, no audio; later RRB entries not read."
+}
