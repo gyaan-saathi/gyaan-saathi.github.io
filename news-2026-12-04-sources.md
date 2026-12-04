@@ -1,0 +1,21 @@
+# Gyaan Saathi daily news bulletin - Friday 4 December 2026 - sources
+
+(Sources checked 09:21-09:27 IST. Each section of the transcript names its outlet; links below.)
+
+1. The Hindu, Delimitation Bill Parliament session: key developments on Day 4 (vote 177-65, 242 present, 161 needed, PM post, Chidambaram/Shah exchange, AAP suspension, SC on seven MPs, Jagan, sine die, 22 sittings): https://www.thehindu.com/news/national/delimitation-bill-parliament-session-day-4-key-developments-congress-bjp-ncp-dmk-sp-ysrcp-tdp-aiadmk-brs/article71773448.ece
+2. The Hindu, Parliament passes Constitution Amendment Bill enabling delimitation (RS vote 177-65, companion bills, LS Dec 1): https://www.thehindu.com/news/national/delimitation-bill-women-quota-rajya-sabha-voting-parliament-special-session/article71772502.ece
+3. Hindustan Times, RS 177-65 vote, non-NDA support, LS 850/states 50% detail: https://www.hindustantimes.com/india-news/in-rajya-sabha-vote-govt-gets-support-of-non-nda-parties-on-delimitation-linked-bill-101796294490441.html
+4. India TV Hindi, reactions roundup, seats 543 to 850, 33% reservation: https://www.indiatv.in/india/politics/delimitation-bill-passed-in-rajya-sabha-read-political-reactions-2026-12-03-1257854
+5. The Hindu Morning Digest Dec 4 (Rahul Gandhi Rs 1,000-crore allegation, Stalin reply, 13 detained, ECI field verification order, Odisha spurious liquor 15 dead/9 arrested, INS Dega Rafale Marine, Jaishankar GTS, UNSC seafarer, Gukesh game 8 draw): https://www.thehindu.com/news/the-hindu-morning-digest-december-4-2026/article71774471.ece
+6. ABC News, Russian strike on Kyiv shopping centre kills four (20 hospitalised, 5th death, seven regions, six without power): https://www.abc.net.au/news/2026-12-04/russian-strike-on-kyiv-shopping-mall-kills-four/107459536
+7. Reuters, Iran's Revolutionary Guards say tanker hit sea mine in Strait of Hormuz: https://www.reuters.com/5f374b32b07b/world/middle-east/irans-revolutionary-guards-say-tanker-hit-sea-mine-strait-hormuz-2026-12-03/
+8. Al Jazeera, 500 international troops to deploy to Gaza within two months (ISF commander Maj Gen Jasper Jeffers): https://www.aljazeera.com/news/2026/12/3/five-hundred-international-troops-to-deploy-to-gaza-within-two-months
+9. Dawn (Reuters), 500 foreign troops in Gaza within 60 days: https://www.dawn.com/news/2048905/500-foreign-troops-in-gaza-within-60-days-isf-chief
+10. The Hindu, Modi to begin three-day Tirupati visit on Dec 4 (from Morning Digest item list; headline report): https://www.thehindu.com/news/national/the-hindu-morning-digest-december-4-2026/article71773547.ece
+11. The Sootr, CM Mohan Yadav Indore visit Dec 4, Tantya Mama Balidan Diwas: https://thesootr.com/state/madhya-pradesh/cm-mohan-yadav-indore-schedule-4-december-tantya-mama-balidan-diwas/articleshow/136437539.html
+12. Amar Ujala, Indore water supply: Jalud fault fixed, 8-10 MLD extra daily for 6 days: https://www.amarujala.com/madhya-pradesh/indore/indore-municipal-corporation-increases-water-supply-by-10-mld-2026-12-04
+13. Dainik Bhaskar, Jalud technical issue resolved, 8-10 MLD: https://www.bhaskar.com/g/local/mp/indore/news/indore-water-supply-jalud-tech-issue-resolved-municipal-corporation-139877759.html
+14. MP Breaking News, Depalpur: MLA Manoj Patel withdraws bandh call, four FIRs: https://mpbreakingnews.in/indore/depalpur-violence-update-mla-manoj-patel-withdraws-bandh-four-fir-944149
+15. News18 Hindi (Local18), MP weather Dec 4: no cold-wave alert, dry, light fog morning/evening, Girvar coldest, Pala warmest, min temp +2 deg likely: https://hindi.news18.com/news/madhya-pradesh/jabalpur-aaj-ka-mausam-mp-weather-today-04-december-2026-imd-alert-cold-wave-bhopal-gwalior-indore-ujjain-local18-11031394.html
+16. Prabhat Khabar, Top 10 sports news Dec 4 (Sri Lanka squad for India tour, Nissanka captain, 3 ODI + 3 T20I; IPL 2027 mini-auction final list 282 players): https://www.prabhatkhabar.com/sports/op-10-sports-news-december-3-2026-ind-vs-sl-vaibhav-sooryavanshi-ipl-auction-rinku-priya-wedding
+17. Moneycontrol, RBI MPC poll: economists expect 25 bps hike, inflation above 6% (for the "expectations" framing only; the decision itself was not out at check time): https://www.moneycontrol.com/news/business/banks/rbi-mpc-poll-economists-unanimously-expect-25-bps-december-rate-hike-as-inflation-tops-6-14087139.html
