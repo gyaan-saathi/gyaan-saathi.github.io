@@ -1,0 +1,15 @@
+# स्रोत - 5 दिसंबर 2026 का बुलेटिन
+
+1. Dawn, Terrorists attack Reko Diq mining camp, take people hostage: govt (Balochistan government statement, operation under way, foreign nationals, allegation attributed to the government): https://www.dawn.com/news/2049174/terrorists-attack-reko-diq-mining-camp-take-people-hostage-govt
+2. The Hindu (AFP), Foreigners among hostages seized in militant attack on Pakistan mine (Barrick confirmation, numbers not given): https://www.thehindu.com/news/international/foreigners-among-hostages-seized-in-militant-attack-on-pakistan-mining-project/article71779930.ece
+3. The Indian Express, Will consider even death penalty for cow slaughter, Madhya Pradesh CM says (Gau Samman Diwas, five measures): https://indianexpress.com/article/india/will-consider-even-death-penalty-for-cow-slaughter-madhya-pradesh-cm-says-10992260/
+4. The Indian Express, Tejashwi Yadav may quit as RJD working president (sources-based): https://indianexpress.com/article/political-pulse/tejashwi-yadav-may-quit-rjd-working-president-delimitation-vote-row-10992151/
+5. Dainik Jagran, Delhi AQI rises to 313, very poor for third consecutive day (CPCB data): https://www.thedailyjagran.com/india/delhi-aqi-air-quality-in-capital-rises-to-313-remains-in-very-poor-category-for-third-consecutive-day-10338750
+6. Business Standard, Sensex snaps 3-day losing run after MPC outcome (Friday close): https://www.business-standard.com/markets/news/stock-market-live-december-4-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-rbi-mpc-meet-repo-rate-hike-126120400060_1.html
+7. ICC, India announce white-ball squads for Sri Lanka series: https://www.icc-cricket.com/news/india-announce-white-ball-squads-for-sri-lanka-series
+8. Times of India, Syed Mushtaq Ali Trophy: Andhra into maiden final, join Baroda for Sunday's final: https://timesofindia.indiatimes.com/sports/cricket/news/syed-mushtaq-ali-trophy-andhra-storm-into-maiden-final-join-baroda-for-sunday-s-summit-clash/articleshow/136469369.cms
+9. Amar Ujala, Indore: treated water tanker booking on Indore 311 app: https://www.amarujala.com/madhya-pradesh/indore/indore-municipal-corporation-selling-treated-water-via-an-app-tankers-can-be-ordered-to-your-doorstep-for-4-2026-12-05
+10. Dainik Bhaskar, Indore-Dewas road bus fire, passengers evacuated: https://www.bhaskar.com/local/mp/indore/news/indore-dewas-road-bus-fire-accident-dakacha-bridge-passenger-safety-139882093.html
+11. MP Breaking News, Dhar speeding car hits bike and auto, three killed: https://www.mpbreakingnews.in/dhar/dhar-speeding-car-hits-bike-and-auto-three-killed-child-944401
+12. Dainik Bhaskar, CM Mohan Yadav's proposed Dhar visit on December 6: https://www.bhaskar.com/local/mp/dhar/news/dhar-visit-cm-mohan-yadav-collector-inspection-road-show-update-139884126.html
+13. Naidunia, Dhar: loudspeakers removed from 55 religious sites: https://www.naidunia.com/madhya-pradesh/dhar-loudspeakers-removed-from-55-religious-sites-decision-reached-through-mutual-consent-across-13-police-station-8481180
