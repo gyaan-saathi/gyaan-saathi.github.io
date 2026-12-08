@@ -1,0 +1,18 @@
+{
+  "reference": "ssc-cgl",
+  "title_en": "Exam reference: SSC CGL 2026 posts, eligibility, fee, selection and status",
+  "title_hi": "परीक्षा संदर्भ: SSC CGL 2026, पद, पात्रता, शुल्क, चयन और स्थिति",
+  "languages": [
+    "en",
+    "hi"
+  ],
+  "status": "public-reference",
+  "separate_from_lessons": true,
+  "contains_pyq": false,
+  "audio": false,
+  "as_of": "2026-12-08",
+  "exams": [
+    "SSC CGL 2026"
+  ],
+  "coverage_note": "Companion to ssc-ibps: posts, age, education, fee, selection rules and cycle status from SSC documents; annexures, post-wise vacancy rows and SSC Result/Admit Card sections not read; no PYQ, no audio."
+}
