@@ -1,0 +1,57 @@
+/* current-affairs.html — page-specific styles. Shared shell lives in pages.css. */
+
+main{max-width:var(--wrap);margin:0 auto;padding:0 20px}
+.eyebrow{color:var(--green);letter-spacing:.04em}
+.topnav{padding:16px 0 0}
+.topnav ul{margin:0;padding:2px 0 10px;max-width:none}
+
+/* Masthead */
+main>header{margin:0 0 20px;padding:26px 28px 28px;border-radius:20px;color:#fff;
+  background:linear-gradient(155deg,#1b2450 0%,#243469 62%,#2d3f7d 100%)}
+main>header .eyebrow{color:#cfd6f5}
+main>header h1{font-size:clamp(26px,4.4vw,34px);line-height:1.28;margin:8px 0 0}
+main>header .dek{margin:12px 0 0;font-size:17px;color:#e6e9f7;max-width:64ch}
+
+/* Limits note */
+.notice{margin:0 0 18px}
+
+/* Subject jump chips */
+.anchors{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 8px;padding:0}
+.anchors a{padding:8px 14px;border:1px solid var(--line);border-radius:999px;background:#fff;color:var(--brand);font-size:14px;font-weight:600;text-decoration:none}
+.anchors a:hover{background:var(--brand-soft);border-color:#c3cbf0;color:var(--brand)}
+
+/* News cards */
+section{scroll-margin-top:18px}
+section>h2{font-size:clamp(22px,3.2vw,27px);margin:32px 0 12px;padding-bottom:10px;border-bottom:1px solid var(--line)}
+.grid{display:grid;grid-template-columns:1fr;gap:16px}
+@media (min-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:start}}
+.card,.q{min-width:0;padding:20px;background:var(--card);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow)}
+.tag{display:inline-block;margin:0 0 6px;padding:3px 10px;border:1px solid #ccd3ef;border-radius:999px;background:var(--brand-soft);color:var(--brand);font-size:13px;font-weight:700}
+.card h3{font-size:19px;line-height:1.4;margin:6px 0 8px}
+.card ul{margin:8px 0;padding-left:20px;font-size:16px;color:var(--ink-soft)}
+.card li{margin:5px 0}
+.yaad{margin:12px 0 0;padding:10px 13px;border-left:4px solid var(--green);border-radius:0 9px 9px 0;background:var(--green-soft);color:var(--ink-soft);font-size:15px}
+.yaad strong{color:var(--green)}
+.src{margin:10px 0 0;font-size:14px;color:var(--muted)}
+.src a{overflow-wrap:anywhere}
+
+/* Practice questions */
+.q{margin:12px 0;font-size:16px}
+.q p{margin:0 0 6px}
+.q ol{margin:8px 0;padding-left:24px;color:var(--ink-soft)}
+.q li{margin:3px 0}
+details summary{cursor:pointer;min-height:44px;display:inline-flex;align-items:center;padding:6px 0;color:var(--brand-2);font-weight:650}
+details p{margin:8px 0 0;color:var(--ink)}
+
+.muted{color:var(--muted);font-size:15px}
+
+footer{margin-top:34px}
+
+@media (max-width:760px){
+  main{padding:0 16px}
+  main>header{padding:20px 18px 22px;border-radius:16px}
+  main>header h1{font-size:clamp(24px,6.4vw,30px)}
+  main>header .dek{font-size:16px}
+  .card,.q{padding:18px}
+  .card ul{font-size:15px}
+}
