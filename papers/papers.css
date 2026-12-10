@@ -65,3 +65,10 @@ a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible{ou
  .row{padding:10px 14px}.row .acts{width:100%}.row .acts .button{flex:1}
  .button{min-height:44px}
 }
+.course-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
+.course-card{display:block;text-decoration:none;color:inherit;transition:border-color .15s}
+.course-card:hover{border-color:#b79de7}
+.course-card h3{margin:0 0 6px;font-size:19px;color:#4c3d85}
+.course-card p{margin:0 0 8px;color:#656179;font-size:14px}
+.course-card span{display:inline-block;font-size:12px;font-weight:800;color:#4c3d85;background:#efedf6;border-radius:999px;padding:4px 10px}
+.course-card.soon{opacity:.6}
