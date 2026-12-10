@@ -124,14 +124,14 @@ ul,ol{margin:0;padding:0;list-style:none}
 @media (min-width:700px){.portals{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (min-width:1040px){.portals{grid-template-columns:repeat(3,minmax(0,1fr))}}
 .portal{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-top:4px solid var(--brand-2);border-radius:var(--r);padding:20px}
-.portal-kicker{margin:0 0 8px;font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--green)}
+.portal-kicker{margin:0 0 8px;font-size:14px;font-weight:700;letter-spacing:.02em;color:var(--green)}
 .portal h3{font-size:19px;margin-bottom:8px}
 .portal p{margin:0 0 16px;font-size:15px;color:var(--ink-soft)}
 .portal .btn{margin-top:auto;align-self:flex-start}
 
 /* About / trust / privacy */
 .about-hero{margin:0 0 18px}
-.about-hero img{display:block;width:100%;height:auto;border-radius:var(--r);border:1px solid var(--line)}
+.about-hero img{display:block;width:100%;height:auto;aspect-ratio:3/1;object-fit:cover;border-radius:var(--r);border:1px solid var(--line)}
 .panel{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px}
 .panel h3{font-size:18px;margin-bottom:8px}
 .panel p:last-child,.panel ul:last-child{margin-bottom:0}
