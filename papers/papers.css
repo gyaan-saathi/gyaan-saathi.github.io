@@ -110,7 +110,8 @@ table.coverage td.zero{color:#8b8797}
   .page{padding:14px 16px 40px}
   .head{padding:22px 20px;border-radius:16px}
   .head .intro{font-size:15px}
-  .head-contact{display:block;line-height:1.9}
+  .head-contact{display:block;line-height:1.7}
+  .head-contact strong,.head-contact span{display:block}
   .row{padding:12px 14px}
   .row .acts{width:100%}
   .row .acts .button{flex:1}
@@ -136,3 +137,8 @@ a.course-card:hover h3{color:var(--brand-2)}
 .course-card.soon{background:#f7f5f0;border-left-color:var(--line-2);color:var(--muted)}
 .course-card.soon h3{color:var(--muted)}
 @media (prefers-reduced-motion:reduce){.course-card,a.course-card:hover{transition:none;transform:none}}
+
+/* A notice that holds only a back link is a plain link, not a callout */
+p.notice:has(> a:only-child){margin:0 0 18px;padding:0;border-left:0;background:none;border-radius:0}
+p.notice:has(> a:only-child) a{font-weight:700;color:var(--brand);text-decoration:none}
+p.notice:has(> a:only-child) a:hover{text-decoration:underline;color:var(--brand-2)}
