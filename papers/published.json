@@ -6,10 +6,9 @@
 "session": "2024",
 "paper": "प्रश्नपत्र 2",
 "supp": true,
-"file": "files/ba-hindi-literature-y1-2024-hindi-lit-paper-2.pdf",
+"file": "files/ba-hindi-literature-y1-2024-2.pdf",
 "src": "https://www.gkpad.com/davv-ba-question-papers/",
-"drive": "1BBnv4H7rMCJibh7FxBnuoQ6pIdUgILon",
-"name": "प्रश्नपत्र 2"
+"drive": "1BBnv4H7rMCJibh7FxBnuoQ6pIdUgILon"
 },
 {
 "course": "BA",
@@ -18,10 +17,9 @@
 "session": "2023",
 "paper": "Anuvad Vigyan",
 "supp": false,
-"file": "files/ba-hindi-literature-y2-2023-hindi-lit-paper-anuvad-vigyan.pdf",
+"file": "files/ba-hindi-literature-y2-2023-anuvad-vigyan.pdf",
 "src": "https://www.gkpad.com/davv-ba-question-papers/",
-"drive": "1-eE0AMlu-ONAz-C2ksBavWQ3EzqMgwxz",
-"name": "Paper Anuvad Vigyan"
+"drive": "1-eE0AMlu-ONAz-C2ksBavWQ3EzqMgwxz"
 },
 {
 "course": "BA",
@@ -30,10 +28,9 @@
 "session": "2023",
 "paper": "प्रश्नपत्र 1",
 "supp": false,
-"file": "files/ba-hindi-literature-y2-2023-hindi-lit-paper-i.pdf",
+"file": "files/ba-hindi-literature-y2-2023-1.pdf",
 "src": "https://www.gkpad.com/davv-ba-question-papers/",
-"drive": "1O7mA3CIk4u5mwzqGHEENKorWzVRq1GGm",
-"name": "प्रश्नपत्र 1"
+"drive": "1O7mA3CIk4u5mwzqGHEENKorWzVRq1GGm"
 },
 {
 "course": "BA",
@@ -42,22 +39,9 @@
 "session": "2025",
 "paper": "Gadya",
 "supp": false,
-"file": "files/ba-hindi-literature-y2-2025-hindi-lit-paper-hindi-gadya.pdf",
+"file": "files/ba-hindi-literature-y2-2025-gadya.pdf",
 "src": "https://www.gkpad.com/davv-ba-question-papers/",
-"drive": "15cslRkM_Hh0rrBtt9knI6ivFVS6KCXhb",
-"name": "Hindi Lit Paper HIndi Gadya"
-},
-{
-"course": "BA",
-"subject": "Hindi Literature",
-"unit": "3",
-"session": "2023",
-"paper": "प्रश्नपत्र 2",
-"supp": false,
-"file": "files/ba-hindi-literature-y3-2023-3rd-year-hindi-literature-paper-ii.pdf",
-"src": "https://www.gkpad.com/davv-ba-question-papers/",
-"drive": "1FwWmr_479ujuMva_kfuDWDkAs2jw8usO",
-"name": "3rd Year Hindi Literature Paper II"
+"drive": "15cslRkM_Hh0rrBtt9knI6ivFVS6KCXhb"
 },
 {
 "course": "BA",
@@ -66,10 +50,20 @@
 "session": "2023",
 "paper": "Prayojanmulak",
 "supp": false,
-"file": "files/ba-hindi-literature-y3-2023-prayojanmulak-hindi.pdf",
+"file": "files/ba-hindi-literature-y3-2023-prayojanmulak.pdf",
 "src": "https://www.gkpad.com/davv-ba-question-papers/",
-"drive": "13qKfSCpMfpBuiFW33f4c5dBaRRvU0d_a",
-"name": "Prayojanmulak Hindi"
+"drive": "13qKfSCpMfpBuiFW33f4c5dBaRRvU0d_a"
+},
+{
+"course": "BA",
+"subject": "Hindi Literature",
+"unit": "3",
+"session": "2023",
+"paper": "प्रश्नपत्र 2",
+"supp": false,
+"file": "files/ba-hindi-literature-y3-2023-2.pdf",
+"src": "https://www.gkpad.com/davv-ba-question-papers/",
+"drive": "1FwWmr_479ujuMva_kfuDWDkAs2jw8usO"
 },
 {
 "course": "BA",
@@ -78,22 +72,9 @@
 "session": "2025",
 "paper": "Alochana",
 "supp": false,
-"file": "files/ba-hindi-literature-y3-2025-hindi-lit-paper-hindi-alochana.pdf",
+"file": "files/ba-hindi-literature-y3-2025-alochana.pdf",
 "src": "https://www.gkpad.com/davv-ba-question-papers/",
-"drive": "1HR54ESlW16z9PCijo8Iw-QES_MgvG5F3",
-"name": "Hindi Lit Paper Hindi Alochana"
-},
-{
-"course": "BA",
-"subject": "Hindi Literature",
-"unit": "3",
-"session": "2025",
-"paper": "Rashtriya Kavya Dhara",
-"supp": false,
-"file": "files/ba-hindi-literature-y3-2025-hindi-lit-paper-hindi-rashtriya-kavya-dhara.pdf",
-"src": "https://www.gkpad.com/davv-ba-question-papers/",
-"drive": "1BgxkZhfhz6dUQKmDhVceSU-5c49uPu3G",
-"name": "Hindi Lit Paper Hindi Rashtriya Kavya Dhara"
+"drive": "1HR54ESlW16z9PCijo8Iw-QES_MgvG5F3"
 },
 {
 "course": "BA",
@@ -102,10 +83,9 @@
 "session": "2025",
 "paper": "Jansanchar Madhyam Siddhant aur Prayog",
 "supp": false,
-"file": "files/ba-hindi-literature-y3-2025-hindi-lit-paper-jansanchar-madhyam-siddhant-aur-.pdf",
+"file": "files/ba-hindi-literature-y3-2025-jansanchar-madhyam-siddhant-aur-prayog.pdf",
 "src": "https://www.gkpad.com/davv-ba-question-papers/",
-"drive": "1PKxhSmxHI9lUa8UvZIFZruoVut6TABZK",
-"name": "Hindi Lit Paper Jansanchar Madhyam Siddhant aur Prayog"
+"drive": "1PKxhSmxHI9lUa8UvZIFZruoVut6TABZK"
 },
 {
 "course": "BA",
@@ -114,10 +94,9 @@
 "session": "2025",
 "paper": "Kavyang Vivechan evam Janpadiya Bhasha Sahitya",
 "supp": false,
-"file": "files/ba-hindi-literature-y3-2025-hindi-lit-paper-kavyang-vivechan-evam-janpadiya-.pdf",
+"file": "files/ba-hindi-literature-y3-2025-kavyang-vivechan-evam-janpadiya-bhasha-sahitya.pdf",
 "src": "https://www.gkpad.com/davv-ba-question-papers/",
-"drive": "1KZmOMM8QXbOL0ITKhUEgWFxRxZxBfs80",
-"name": "Hindi Lit Paper Kavyang Vivechan evam Janpadiya Bhasha Sahitya"
+"drive": "1KZmOMM8QXbOL0ITKhUEgWFxRxZxBfs80"
 },
 {
 "course": "BA",
@@ -126,22 +105,20 @@
 "session": "2025",
 "paper": "Lok Sahitya evam Lok Sanskriti",
 "supp": false,
-"file": "files/ba-hindi-literature-y3-2025-hindi-lit-paper-lok-sahitya-evam-lok-sanskriti.pdf",
+"file": "files/ba-hindi-literature-y3-2025-lok-sahitya-evam-lok-sanskriti.pdf",
 "src": "https://www.gkpad.com/davv-ba-question-papers/",
-"drive": "1YxPI9U88Wu4wa1RMjTbs-eFVDKMBjb7R",
-"name": "Hindi Lit Paper Lok Sahitya evam Lok Sanskriti"
+"drive": "1YxPI9U88Wu4wa1RMjTbs-eFVDKMBjb7R"
 },
 {
 "course": "BA",
 "subject": "Hindi Literature",
-"unit": "4",
+"unit": "3",
 "session": "2025",
-"paper": "Laghu Katha Swaroop aur Itihas",
+"paper": "Rashtriya Kavya Dhara",
 "supp": false,
-"file": "files/ba-hindi-literature-y4-2025-hindi-lit-paper-2-hindi-laghu-katha-swaroop-aur-.pdf",
+"file": "files/ba-hindi-literature-y3-2025-rashtriya-kavya-dhara.pdf",
 "src": "https://www.gkpad.com/davv-ba-question-papers/",
-"drive": "1pbcYnmLwblFYdFS-P4X-AmxY1KmQlg15",
-"name": "Hindi Lit Paper 2 Hindi Laghu Katha Swaroop aur Itihas"
+"drive": "1BgxkZhfhz6dUQKmDhVceSU-5c49uPu3G"
 },
 {
 "course": "BA",
@@ -150,10 +127,20 @@
 "session": "2025",
 "paper": "Atmakatha Swarup udbhaw evam vikas",
 "supp": false,
-"file": "files/ba-hindi-literature-y4-2025-hindi-lit-paper-hindi-atmakatha-swarup-udbhaw-ev.pdf",
+"file": "files/ba-hindi-literature-y4-2025-atmakatha-swarup-udbhaw-evam-vikas.pdf",
 "src": "https://www.gkpad.com/davv-ba-question-papers/",
-"drive": "1aCbchBub9ArnFzDygGfBuevLbON9sZoP",
-"name": "Hindi Lit Paper Hindi Atmakatha Swarup udbhaw evam vikas"
+"drive": "1aCbchBub9ArnFzDygGfBuevLbON9sZoP"
+},
+{
+"course": "BA",
+"subject": "Hindi Literature",
+"unit": "4",
+"session": "2025",
+"paper": "Laghu Katha Swaroop aur Itihas",
+"supp": false,
+"file": "files/ba-hindi-literature-y4-2025-laghu-katha-swaroop-aur-itihas.pdf",
+"src": "https://www.gkpad.com/davv-ba-question-papers/",
+"drive": "1pbcYnmLwblFYdFS-P4X-AmxY1KmQlg15"
 },
 {
 "course": "BA",
@@ -162,22 +149,273 @@
 "session": "2025",
 "paper": "Natak aur Rangmanch",
 "supp": false,
-"file": "files/ba-hindi-literature-y4-2025-hindi-lit-paper-hindi-natak-aur-rangmanch.pdf",
+"file": "files/ba-hindi-literature-y4-2025-natak-aur-rangmanch.pdf",
 "src": "https://www.gkpad.com/davv-ba-question-papers/",
-"drive": "1cwTQSBrRNaPCgFb3h74ZHyUOGJzeujWx",
-"name": "Hindi Lit Paper Hindi Natak aur Rangmanch"
+"drive": "1cwTQSBrRNaPCgFb3h74ZHyUOGJzeujWx"
 },
 {
 "course": "BA",
-"subject": "Sanskrit Literature",
+"subject": "History",
+"unit": "1",
+"session": "2023-24",
+"paper": "प्रश्नपत्र 2",
+"supp": true,
+"file": "files/ba-history-y1-202324-2.pdf",
+"src": "https://www.gkpad.com/davv-ba-question-papers/",
+"drive": "1myqgU1qrpCqKBUoWEsv6tNWPfwTDNjst"
+},
+{
+"course": "BA",
+"subject": "History",
+"unit": "2",
+"session": "2023",
+"paper": "प्रश्नपत्र 1",
+"supp": false,
+"file": "files/ba-history-y2-2023-1.pdf",
+"src": "https://www.gkpad.com/davv-ba-question-papers/",
+"drive": "1qx54tvK6zBas9ImS__h0GtUjZzNQfC_1"
+},
+{
+"course": "BA",
+"subject": "History",
+"unit": "2",
+"session": "2023",
+"paper": "प्रश्नपत्र 2",
+"supp": false,
+"file": "files/ba-history-y2-2023-2.pdf",
+"src": "https://www.gkpad.com/davv-ba-question-papers/",
+"drive": "1R5BrqRh-m5wucvWNNyB04c0sJwaOFsZq"
+},
+{
+"course": "BA",
+"subject": "History",
+"unit": "2",
+"session": "2025",
+"paper": "Of Medieval India From 1209 to 1739",
+"supp": false,
+"file": "files/ba-history-y2-2025-of-medieval-india-from-1209-to-1739.pdf",
+"src": "https://www.gkpad.com/davv-ba-question-papers/",
+"drive": "1EO3yc9edcaELG0mTpAbJlHIFyJ3e2ik6"
+},
+{
+"course": "BA",
+"subject": "History",
+"unit": "3",
+"session": "2023",
+"paper": "प्रश्नपत्र 1",
+"supp": false,
+"file": "files/ba-history-y3-2023-1.pdf",
+"src": "https://www.gkpad.com/davv-ba-question-papers/",
+"drive": "1UG3lclFcPQDIsHC5dIYrOrlTX4oMwO8l"
+},
+{
+"course": "BA",
+"subject": "History",
+"unit": "3",
+"session": "2023",
+"paper": "प्रश्नपत्र 2",
+"supp": false,
+"file": "files/ba-history-y3-2023-2.pdf",
+"src": "https://www.gkpad.com/davv-ba-question-papers/",
+"drive": "1OPpDPKBr-JGbRvs4TGSs_z-EcdfwYYY2"
+},
+{
+"course": "BA",
+"subject": "History",
 "unit": "3",
 "session": "2025",
-"paper": "Geetadarshan vyakaran aur Bhasha Vigyan",
+"paper": "Living Traditions in Ancient India",
 "supp": false,
-"file": "files/ba-sanskrit-literature-y3-2025-3rd-year-sanskrit-lit-geetadarshan-vyakaran-aur-.pdf",
+"file": "files/ba-history-y3-2025-living-traditions-in-ancient-india.pdf",
 "src": "https://www.gkpad.com/davv-ba-question-papers/",
-"drive": "1tpPcbOy5ttMHGyPlcHtGlF6DPd2QSpeT",
-"name": "3rd year Sanskrit Lit Geetadarshan vyakaran aur Bhasha Vigyan"
+"drive": "1nG-PKlTmG-N0Iu-xDxpUEouWtUZ6QcY8"
+},
+{
+"course": "BA",
+"subject": "History",
+"unit": "3",
+"session": "2025",
+"paper": "Main currents of World 1453-1870",
+"supp": false,
+"file": "files/ba-history-y3-2025-main-currents-of-world-1453-1870.pdf",
+"src": "https://www.gkpad.com/davv-ba-question-papers/",
+"drive": "18l4iFYdjVLzrDIdmloAtk5aGHJz-NyoZ"
+},
+{
+"course": "BA",
+"subject": "History",
+"unit": "3",
+"session": "2025",
+"paper": "Main currents of world (1871-1950",
+"supp": false,
+"file": "files/ba-history-y3-2025-main-currents-of-world-1871-1950.pdf",
+"src": "https://www.gkpad.com/davv-ba-question-papers/",
+"drive": "1Jl9HQ67YKVLGF6YKX4DUYk-Gg0Ms253L"
+},
+{
+"course": "BA",
+"subject": "History",
+"unit": "3",
+"session": "2025",
+"paper": "Of Contemporary India 1947 – 2004",
+"supp": false,
+"file": "files/ba-history-y3-2025-of-contemporary-india-1947-2004.pdf",
+"src": "https://www.gkpad.com/davv-ba-question-papers/",
+"drive": "1VhgQy4tZpgSXHKIrY23zDhs9xV2gXitU"
+},
+{
+"course": "BA",
+"subject": "History",
+"unit": "4",
+"session": "2025",
+"paper": "Historical Heritage and Tourism",
+"supp": false,
+"file": "files/ba-history-y4-2025-historical-heritage-and-tourism.pdf",
+"src": "https://www.gkpad.com/davv-ba-question-papers/",
+"drive": "1hyUB-VPzIuMU5APerAPUUFcBypHjtDJj"
+},
+{
+"course": "BA",
+"subject": "History",
+"unit": "4",
+"session": "2025",
+"paper": "Religion and Philosophy",
+"supp": false,
+"file": "files/ba-history-y4-2025-religion-and-philosophy.pdf",
+"src": "https://www.gkpad.com/davv-ba-question-papers/",
+"drive": "1hpocDilfDJOjFVm8TmHDoN4IZWPu3xF-"
+},
+{
+"course": "BA",
+"subject": "History",
+"unit": "",
+"session": "2023",
+"paper": "प्रश्नपत्र 1",
+"supp": false,
+"file": "files/ba-history-yn-2023-1.pdf",
+"src": "https://www.gkpad.com/davv-ba-question-papers/",
+"drive": "167mDLMZhYaIRUrbliDtJtCfzj-qBM_c6"
+},
+{
+"course": "BA",
+"subject": "Political Science",
+"unit": "1",
+"session": "2023",
+"paper": "प्रश्नपत्र 2",
+"supp": true,
+"file": "files/ba-political-science-y1-2023-2.pdf",
+"src": "https://www.gkpad.com/davv-ba-question-papers/",
+"drive": "1BF7wKKpGzyQc4I8c77elyQ8x_ePjhneq"
+},
+{
+"course": "BA",
+"subject": "Political Science",
+"unit": "2",
+"session": "2023",
+"paper": "Indian Thinkers",
+"supp": false,
+"file": "files/ba-political-science-y2-2023-indian-thinkers.pdf",
+"src": "https://www.gkpad.com/davv-ba-question-papers/",
+"drive": "1lIznd0a7FKoxTbAOuoGzFhTcyjJmDWv5"
+},
+{
+"course": "BA",
+"subject": "Political Science",
+"unit": "2",
+"session": "2023",
+"paper": "प्रश्नपत्र 1",
+"supp": false,
+"file": "files/ba-political-science-y2-2023-1.pdf",
+"src": "https://www.gkpad.com/davv-ba-question-papers/",
+"drive": "1wbLepZLWvOsPFnPHFInZoFnsd26i019h"
+},
+{
+"course": "BA",
+"subject": "Political Science",
+"unit": "2",
+"session": "2025",
+"paper": "Indian Thinkers",
+"supp": false,
+"file": "files/ba-political-science-y2-2025-indian-thinkers.pdf",
+"src": "https://www.gkpad.com/davv-ba-question-papers/",
+"drive": "1NCmBUbisqeEz-ENaXRNnKFHVl8nnJN55"
+},
+{
+"course": "BA",
+"subject": "Political Science",
+"unit": "3",
+"session": "2023",
+"paper": "प्रश्नपत्र 1",
+"supp": false,
+"file": "files/ba-political-science-y3-2023-1.pdf",
+"src": "https://www.gkpad.com/davv-ba-question-papers/",
+"drive": "1jKurJcR0redvGICqjEjQKu8zak4U4B-6"
+},
+{
+"course": "BA",
+"subject": "Political Science",
+"unit": "3",
+"session": "2025",
+"paper": "India’s Foreign Policy",
+"supp": false,
+"file": "files/ba-political-science-y3-2025-india-s-foreign-policy.pdf",
+"src": "https://www.gkpad.com/davv-ba-question-papers/",
+"drive": "1FGAlMQkIdKgCG5pocT8ATDn9DI8ymvyD"
+},
+{
+"course": "BA",
+"subject": "Political Science",
+"unit": "3",
+"session": "2025",
+"paper": "Public Administration",
+"supp": false,
+"file": "files/ba-political-science-y3-2025-public-administration.pdf",
+"src": "https://www.gkpad.com/davv-ba-question-papers/",
+"drive": "11ooEcbBRH2hiUp0Wd_lAXD8DwX_K4riP"
+},
+{
+"course": "BA",
+"subject": "Political Science",
+"unit": "4",
+"session": "2025",
+"paper": "Comparative Analysis",
+"supp": false,
+"file": "files/ba-political-science-y4-2025-comparative-analysis.pdf",
+"src": "https://www.gkpad.com/davv-ba-question-papers/",
+"drive": "1n7DVwsSlLDvtpZhZPcRgNi07h9Q3pO9l"
+},
+{
+"course": "BA",
+"subject": "Political Science",
+"unit": "4",
+"session": "2025",
+"paper": "Electoral Process and voting Behaviour in India",
+"supp": false,
+"file": "files/ba-political-science-y4-2025-electoral-process-and-voting-behaviour-in-indi.pdf",
+"src": "https://www.gkpad.com/davv-ba-question-papers/",
+"drive": "1MKI1NIYlabycrWsfn1m3-mkiOt6MQSsm"
+},
+{
+"course": "BA",
+"subject": "Political Science",
+"unit": "4",
+"session": "2025",
+"paper": "Feminism",
+"supp": false,
+"file": "files/ba-political-science-y4-2025-feminism.pdf",
+"src": "https://www.gkpad.com/davv-ba-question-papers/",
+"drive": "12X5HKCrXqgbQqfnnTLy34Tes9NH3DZSs"
+},
+{
+"course": "BA",
+"subject": "Political Science",
+"unit": "",
+"session": "2025",
+"paper": "Advance Theory",
+"supp": false,
+"file": "files/ba-political-science-yn-2025-advance-theory.pdf",
+"src": "https://www.gkpad.com/davv-ba-question-papers/",
+"drive": "1ccCNre-NJuv1Ye_C8PyKhmSozr0G-YLv"
 },
 {
 "course": "BA",
@@ -186,10 +424,9 @@
 "session": "2023",
 "paper": "प्रश्नपत्र 2",
 "supp": true,
-"file": "files/ba-sanskrit-literature-y1-2023-sanskrit-lit-paper-2.pdf",
+"file": "files/ba-sanskrit-literature-y1-2023-2.pdf",
 "src": "https://www.gkpad.com/davv-ba-question-papers/",
-"drive": "1ILrnCednm2h_uMp2_U6Sgtj5-wDZlfuK",
-"name": "प्रश्नपत्र 2"
+"drive": "1ILrnCednm2h_uMp2_U6Sgtj5-wDZlfuK"
 },
 {
 "course": "BA",
@@ -198,10 +435,9 @@
 "session": "2023",
 "paper": "प्रश्नपत्र 1",
 "supp": false,
-"file": "files/ba-sanskrit-literature-y2-2023-sanskrit-lit-paper-1.pdf",
+"file": "files/ba-sanskrit-literature-y2-2023-1.pdf",
 "src": "https://www.gkpad.com/davv-ba-question-papers/",
-"drive": "1HHKhxgr1Yt7TSe4pFZ6I_-hKM9kfBIqW",
-"name": "Sanskrit Lit Paper 1"
+"drive": "1HHKhxgr1Yt7TSe4pFZ6I_-hKM9kfBIqW"
 },
 {
 "course": "BA",
@@ -210,10 +446,9 @@
 "session": "2023",
 "paper": "प्रश्नपत्र 2",
 "supp": false,
-"file": "files/ba-sanskrit-literature-y2-2023-sanskrit-lit-paper-2.pdf",
+"file": "files/ba-sanskrit-literature-y2-2023-2.pdf",
 "src": "https://www.gkpad.com/davv-ba-question-papers/",
-"drive": "1uLUbYY-MYLLUmHBLKJiWowb_lRYhTqTI",
-"name": "प्रश्नपत्र 2"
+"drive": "1uLUbYY-MYLLUmHBLKJiWowb_lRYhTqTI"
 },
 {
 "course": "BA",
@@ -222,10 +457,9 @@
 "session": "2023",
 "paper": "प्रश्नपत्र 1",
 "supp": false,
-"file": "files/ba-sanskrit-literature-y3-2023-3rd-year-sanskrit-literature-paper-i.pdf",
+"file": "files/ba-sanskrit-literature-y3-2023-1.pdf",
 "src": "https://www.gkpad.com/davv-ba-question-papers/",
-"drive": "1eSKqdN_BcLXgsMhPFyou6AF1DipGjhcz",
-"name": "3rd Year Sanskrit Literature Paper I"
+"drive": "1eSKqdN_BcLXgsMhPFyou6AF1DipGjhcz"
 },
 {
 "course": "BA",
@@ -234,22 +468,20 @@
 "session": "2023",
 "paper": "प्रश्नपत्र 2",
 "supp": false,
-"file": "files/ba-sanskrit-literature-y3-2023-3rd-year-sanskrit-literature-paper-ii.pdf",
+"file": "files/ba-sanskrit-literature-y3-2023-2.pdf",
 "src": "https://www.gkpad.com/davv-ba-question-papers/",
-"drive": "1N4vd_2i9j2I1vkNuFk1Wmf37g-NRC7_K",
-"name": "3rd Year Sanskrit Literature Paper II"
+"drive": "1N4vd_2i9j2I1vkNuFk1Wmf37g-NRC7_K"
 },
 {
 "course": "BA",
 "subject": "Sanskrit Literature",
 "unit": "3",
-"session": "2023",
-"paper": "प्रश्नपत्र 1",
+"session": "2025",
+"paper": "Geetadarshan vyakaran aur Bhasha Vigyan",
 "supp": false,
-"file": "files/ba-sanskrit-literature-y3-2023-sanskrit-lit-paper-1.pdf",
+"file": "files/ba-sanskrit-literature-y3-2025-geetadarshan-vyakaran-aur-bhasha-vigyan.pdf",
 "src": "https://www.gkpad.com/davv-ba-question-papers/",
-"drive": "1Mo5WVZdr-DEqgy9htwxciqU5bxLuAYaq",
-"name": "प्रश्नपत्र 1"
+"drive": "1tpPcbOy5ttMHGyPlcHtGlF6DPd2QSpeT"
 },
 {
 "course": "BA",
@@ -258,9 +490,8 @@
 "session": "2025",
 "paper": "Kavya Chhand evam Alankar",
 "supp": false,
-"file": "files/ba-sanskrit-literature-y3-2025-sanskrit-lit-paper-kavya-chhand-evam-alankar.pdf",
+"file": "files/ba-sanskrit-literature-y3-2025-kavya-chhand-evam-alankar.pdf",
 "src": "https://www.gkpad.com/davv-ba-question-papers/",
-"drive": "1zQX641xUz919wRLWlkp3azQtuxWt4V5d",
-"name": "Sanskrit Lit Paper Kavya Chhand evam Alankar"
+"drive": "1zQX641xUz919wRLWlkp3azQtuxWt4V5d"
 }
 ]
