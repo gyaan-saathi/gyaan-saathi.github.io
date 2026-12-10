@@ -400,7 +400,18 @@
     });
   });
 
-  document.querySelector('.gs-library-count').textContent = document.querySelectorAll('.lib-item').length + ' PDFs';
+  var libCount = document.querySelectorAll('.lib-item').length;
+  var libCountEl = document.querySelector('.gs-library-count');
+  if (libCountEl) libCountEl.textContent = libCount + ' PDFs';
+  var libTotalEl = document.getElementById('lib-count-total');
+  if (libTotalEl) libTotalEl.textContent = String(libCount);
+  // A list with no items never leaves an empty heading behind.
+  Object.keys(ITEMS).forEach(function (listId) {
+    if (ITEMS[listId].length) return;
+    var list = document.getElementById(listId);
+    var section = list && list.closest('section');
+    if (section) section.hidden = true;
+  });
 
   // Searchable dashboard. The original catalogue and PDF reader remain the source of truth.
   var courses = {ba1:'बी.ए. प्रथम वर्ष',ba2:'बी.ए. द्वितीय वर्ष',ba3:'बी.ए. तृतीय वर्ष',ma1:'एम.ए. सेमेस्टर 1',ma2:'एम.ए. सेमेस्टर 2',ma3:'एम.ए. सेमेस्टर 3',ma4:'एम.ए. सेमेस्टर 4',maeng1:'एम.ए. अंग्रेज़ी साहित्य, सेमेस्टर 1',baeng1:'बी.ए. प्रथम वर्ष, अंग्रेज़ी साहित्य (Major I)',baeng2:'बी.ए. प्रथम वर्ष, अंग्रेज़ी साहित्य (Major 2)',mahindi1:'एम.ए. हिंदी, सेमेस्टर 1',mahindi2:'एम.ए. हिंदी, सेमेस्टर 2',maps:'संयुक्त / सामान्य अध्ययन',books:'पुस्तक-सारांश',jobs:'पुराना भर्ती-संग्रह'};
@@ -440,7 +451,8 @@
     var record={it:it,course:course,paper:paper,topic:topic,card:card,search:(it.n+' '+it.title+' '+it.detail+' '+it.meta+' '+it.file+' '+courses[course]+' '+course+' '+paper+' '+topic).toLowerCase().normalize('NFKC')};records.push(record);
   });});
   var results=document.getElementById('dashboard-results');records.forEach(function(r){results.appendChild(r.card);});
-  document.querySelector('.gs-library-count').textContent=records.length+' PDFs';
+  var liveCount=document.querySelector('.gs-library-count');if(liveCount)liveCount.textContent=records.length+' PDFs';
+  var totalEl=document.getElementById('lib-count-total');if(totalEl)totalEl.textContent=String(records.length);
   var q=document.getElementById('study-search'),courseEl=document.getElementById('study-course'),paperEl=document.getElementById('study-paper'),topicEl=document.getElementById('study-topic'),formatEl=document.getElementById('study-format'),more=document.getElementById('study-more'),limit=12;
   Object.keys(courses).forEach(function(c){var total=records.filter(function(r){return r.course===c;}).length;if(!total)return;var o=el('option',null,courses[c]+' ('+total+')');o.value=c;courseEl.appendChild(o);if(/^ba|^ma[1-4]$|^maeng1$/.test(c)){var b=el('button','course-tile',courses[c]);b.type='button';b.dataset.course=c;b.appendChild(el('span',null,total+' सामग्री'));b.addEventListener('click',function(){courseEl.value=c;limit=12;updateOptions();update();});document.getElementById('course-tiles').appendChild(b);}});
   function fillOptions(control,values,first){var old=control.value;control.replaceChildren(el('option',null,first));control.options[0].value='';values.forEach(function(v){var o=el('option',null,v);o.value=v;control.appendChild(o);});if(values.indexOf(old)>=0)control.value=old;}
@@ -480,15 +492,37 @@
   var dlg = document.getElementById('reader-dlg');
   var canvas = document.getElementById('r-canvas');
   var scrollBox = document.getElementById('r-scroll');
-  var loadingEl = document.getElementById('r-loading');
-  var failedEl = document.getElementById('r-failed');
+  var statusEl = document.getElementById('r-status');
   var pageEl = document.getElementById('r-page');
   var warningEl = document.getElementById('r-warning');
-  var textLinkEl = document.getElementById('r-text-link');
   var sliderWrap = document.getElementById('r-slider-wrap');
   var slider = document.getElementById('r-slider');
   var state = null; // {pdf, item, page, zoomIdx}
   var renderSeq = 0;
+
+  function setReaderStatus(state, text) {
+    if (!statusEl) return;
+    if (!state) { statusEl.hidden = true; statusEl.textContent = ''; statusEl.removeAttribute('data-state'); statusEl.setAttribute('aria-live', 'polite'); return; }
+    statusEl.hidden = false;
+    statusEl.setAttribute('data-state', state);
+    statusEl.setAttribute('aria-live', state === 'error' ? 'assertive' : 'polite');
+    statusEl.textContent = text;
+  }
+
+  function buildReaderActions(it) {
+    var box = document.getElementById('r-actions');
+    if (!box) return;
+    box.replaceChildren();
+    var dl = el('a', 'btn btn-secondary', 'यह PDF डाउनलोड करें');
+    dl.href = it.file;
+    dl.setAttribute('download', it.file);
+    box.appendChild(dl);
+    if (it.textFile) {
+      var txt = el('a', 'btn btn-secondary', 'यूनिकोड पाठ खोलें');
+      txt.href = it.textFile;
+      box.appendChild(txt);
+    }
+  }
 
   function openReader(it, btn) {
     it._err.hidden = true;
@@ -500,11 +534,8 @@
       state = { pdf: pdf, item: it, page: 1, zoomIdx: 0 };
       warningEl.textContent = it.warning || '';
       warningEl.hidden = !it.warning;
-      textLinkEl.hidden = !it.textFile;
-      textLinkEl.href = it.textFile || '#';
       document.getElementById('r-title').textContent = it.n + '. ' + it.title;
-      document.getElementById('r-download').href = it.file;
-      document.getElementById('r-download').setAttribute('download', it.file);
+      buildReaderActions(it);
       slider.max = pdf.numPages;
       sliderWrap.style.display = pdf.numPages > 3 ? '' : 'none';
       if (!dlg.open) { try { dlg.showModal(); } catch (_) { dlg.setAttribute('open', ''); } }
@@ -518,8 +549,7 @@
   function renderPage() {
     if (!state) return;
     var seq = ++renderSeq;
-    loadingEl.hidden = false;
-    failedEl.hidden = true;
+    setReaderStatus('loading', 'पेज बन रहा है…');
     pageEl.textContent = 'पेज ' + state.page + ' / ' + state.pdf.numPages;
     slider.value = state.page;
     document.getElementById('r-prev').disabled = state.page <= 1;
@@ -539,13 +569,12 @@
       canvas.setAttribute('aria-label', 'पेज ' + state.page);
       return page.render({ canvasContext: canvas.getContext('2d'), viewport: viewport }).promise.then(function () {
         if (seq !== renderSeq) return;
-        loadingEl.hidden = true;
+        setReaderStatus(null);
         scrollBox.scrollTop = 0;
       });
     }).catch(function () {
       if (seq !== renderSeq) return;
-      loadingEl.hidden = true;
-      failedEl.hidden = false;
+      setReaderStatus('error', 'यह पेज नहीं बन पाया। नीचे से PDF डाउनलोड करके देखें, या एक बार फिर टैप करें।');
     });
   }
 
@@ -554,8 +583,9 @@
     state = null;
     warningEl.textContent = '';
     warningEl.hidden = true;
-    textLinkEl.hidden = true;
-    textLinkEl.href = '#';
+    setReaderStatus(null);
+    var acts = document.getElementById('r-actions');
+    if (acts) acts.replaceChildren();
     ++renderSeq;
     try { dlg.close(); } catch (_) { dlg.removeAttribute('open'); }
   }

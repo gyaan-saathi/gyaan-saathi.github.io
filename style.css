@@ -142,3 +142,7 @@ body{background:var(--wash);color:var(--ink)}
 .h-lines ul{font-size:14px;flex-direction:row!important}.head .fact{font-size:18px}.head .h-lines-name{font-size:19px}
 @media(max-width:760px){.h-lines ul{font-size:13px;line-height:1.8}.head .h-lines-name{font-size:18px}.head .fact{font-size:17px}.head .h-lines{margin-top:13px!important;padding-top:11px!important}.h-lines-credit{font-size:12px;margin-top:6px}.head{padding:20px 22px!important}.head .title{font-size:27px}}
 @media(min-width:950px){.gs-portals{grid-template-columns:repeat(4,minmax(0,1fr))}}.gs-news-portal{border-top-color:#8263b2!important}
+
+/* One reader status message at a time: loading, error or nothing. */
+.gs-status { margin: 16px 14px 0; text-align: center; font-size: 15px; line-height: 1.6; color: #5b534c; }
+.gs-status[data-state="error"] { color: #8c1d18; background: #fdecea; border: 1px solid #f3b8b2; border-radius: 10px; padding: 12px 14px; text-align: left; }
