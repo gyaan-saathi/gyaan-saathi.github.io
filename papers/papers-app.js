@@ -69,7 +69,9 @@
   function meta(){
     var es=entries();
     $('meta-total').textContent=PAPERS.length+' पत्र';
-    $('meta-subjects').textContent='BA: '+PAPERS.filter(function(e){return e.course==='BA'}).length+' · MA: '+PAPERS.filter(function(e){return e.course==='MA'}).length;
+    var parts=[];
+    ['BA','MA'].forEach(function(c){var n=PAPERS.filter(function(e){return e.course===c}).length;if(n)parts.push(c+': '+n)});
+    $('meta-subjects').textContent=parts.join(' · ')||'—';
   }
   function switchCourse(c){COURSE=c;SUB='all';UNIT='all';Q='';$('q').value='';
     document.querySelectorAll('.tab').forEach(function(b){var on=b.dataset.course===c;b.classList.toggle('active',on);b.setAttribute('aria-selected',on?'true':'false')});
