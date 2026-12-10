@@ -76,6 +76,19 @@
 
   if (countEl) countEl.textContent = String(total);
 
+  /* Nothing to list: no empty sections, one short line instead. */
+  if (!total) {
+    var note = document.querySelector('#library .section-note');
+    if (note) note.textContent = 'लाइब्रेरी अभी खाली है। सामग्री जल्द जुड़ेगी — पेज रीफ़्रेश करके देखें।';
+    ['search-form', 'tiles', 'filter-toggle', 'filters', 'more'].forEach(function (id) {
+      var n = $(id);
+      if (n) n.hidden = true;
+    });
+    cards.hidden = true;
+    statusEl.textContent = '';
+    return;
+  }
+
   function fill(select, values, first) {
     var keep = select.value;
     select.replaceChildren(el('option', null, first));
@@ -215,9 +228,14 @@
 
   /* ---- course tiles ---- */
   var tileBox = $('tiles');
+  var TILE_COURSES = ['ba1', 'ba2', 'ba3', 'ma1', 'ma2', 'ma3', 'ma4'];
   Object.keys(COURSES).forEach(function (c) {
     var n = records.filter(function (r) { return r.course === c; }).length;
     if (!n) return;
+    var o = el('option', null, COURSES[c] + ' (' + n + ')');
+    o.value = c;
+    courseEl.appendChild(o);
+    if (TILE_COURSES.indexOf(c) < 0) return;
     var b = el('button', 'tile');
     b.type = 'button';
     b.dataset.course = c;

@@ -72,12 +72,12 @@ ul,ol{margin:0;padding:0;list-style:none}
 .help{margin:8px 0 0;font-size:14px;color:var(--muted)}
 
 /* Course tiles */
-.tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:0 0 16px}
-.tile{display:flex;flex-direction:column;gap:2px;min-height:70px;padding:12px 14px;text-align:left;font:inherit;font-size:15px;font-weight:650;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:12px;cursor:pointer}
+.tiles{display:flex;gap:9px;overflow-x:auto;padding:2px 2px 8px;margin:0 0 10px;scroll-snap-type:x proximity;scrollbar-width:thin}
+.tile{flex:0 0 auto;min-width:158px;max-width:220px;display:flex;flex-direction:column;gap:2px;min-height:64px;padding:11px 13px;text-align:left;font:inherit;font-size:15px;font-weight:650;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:12px;cursor:pointer;scroll-snap-align:start}
 .tile span{font-size:13px;font-weight:500;color:var(--muted)}
 .tile:hover{border-color:#b9c2e8}
 .tile[aria-pressed="true"]{background:var(--brand-soft);border-color:var(--brand-2);box-shadow:inset 0 0 0 1px var(--brand-2)}
-@media (min-width:640px){.tiles{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media (min-width:640px){.tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;overflow:visible;padding:0}.tile{min-width:0;max-width:none}}
 @media (min-width:1000px){.tiles{grid-template-columns:repeat(7,minmax(0,1fr))}}
 
 /* Filters: a drawer on phones, a labelled grid above 860px */
@@ -130,6 +130,8 @@ ul,ol{margin:0;padding:0;list-style:none}
 .portal .btn{margin-top:auto;align-self:flex-start}
 
 /* About / trust / privacy */
+.about-hero{margin:0 0 18px}
+.about-hero img{display:block;width:100%;height:auto;border-radius:var(--r);border:1px solid var(--line)}
 .panel{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px}
 .panel h3{font-size:18px;margin-bottom:8px}
 .panel p:last-child,.panel ul:last-child{margin-bottom:0}
@@ -157,6 +159,7 @@ ul,ol{margin:0;padding:0;list-style:none}
 .reader-controls{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:10px 14px;border-bottom:1px solid var(--line);background:#fff}
 .reader-page{margin:0;font-size:15px;color:var(--muted);white-space:nowrap}
 .reader-zoom{display:flex;gap:8px;margin-left:auto}
+.reader-zoom .btn{min-width:48px;padding-left:10px;padding-right:10px}
 .reader-slider{padding:8px 16px 0}
 .reader-slider input{width:100%;height:34px}
 .reader-status{margin:12px 16px 0;font-size:15px;color:var(--muted);text-align:center}
