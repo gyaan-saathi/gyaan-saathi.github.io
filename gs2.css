@@ -172,3 +172,14 @@ ul,ol{margin:0;padding:0;list-style:none}
 
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
 @media print{.topnav,.filter-toggle,.search,.tiles,.more,.card-actions,.preview-note{display:none!important}.card{break-inside:avoid}}
+
+/* Scroll strips keep their swipe behaviour but lose the grey scrollbar bar,
+   with a soft fade at the right edge as the hint that more pills exist. */
+@media (max-width:899px){
+  .topnav ul{scrollbar-width:none;-ms-overflow-style:none;mask-image:linear-gradient(to right,#000 92%,transparent)}
+  .topnav ul::-webkit-scrollbar{display:none}
+}
+@media (max-width:639px){
+  .tiles{scrollbar-width:none;-ms-overflow-style:none;mask-image:linear-gradient(to right,#000 92%,transparent)}
+  .tiles::-webkit-scrollbar{display:none}
+}
