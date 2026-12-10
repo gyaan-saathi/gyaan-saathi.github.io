@@ -5741,7 +5741,7 @@
 {
 "course": "BCOM",
 "stream": "varshik",
-"subject": "Income Tax Law and Practice",
+"subject": "Tax Procedure and Practice",
 "unit": "y2",
 "session": "2022",
 "month": "May",
@@ -6196,7 +6196,7 @@
 {
 "course": "BCOM",
 "stream": "semester",
-"subject": "Moral Values and Language",
+"subject": "Moral Values and Language (English)",
 "unit": "s2",
 "session": "2017",
 "month": "Jun",
@@ -6820,7 +6820,7 @@
 {
 "course": "BCOM",
 "stream": "semester",
-"subject": "Income Tax Law and Practice",
+"subject": "Indirect Taxes",
 "unit": "s6",
 "session": "2019",
 "month": "Mar",
@@ -6885,7 +6885,7 @@
 {
 "course": "BCOM",
 "stream": "semester",
-"subject": "Income Tax Law and Practice",
+"subject": "Indirect Taxes",
 "unit": "s6",
 "session": "2018",
 "month": "May",
@@ -6950,7 +6950,7 @@
 {
 "course": "BCOM",
 "stream": "semester",
-"subject": "Indirect Taxes",
+"subject": "Tax Procedure and Practice",
 "unit": "s6",
 "session": "2018",
 "month": "May",
@@ -7561,7 +7561,7 @@
 {
 "course": "BSC",
 "stream": "varshik",
-"subject": "Biotechnology",
+"subject": "Microbiology",
 "unit": "y1",
 "session": "2023",
 "month": "Jan",
@@ -8042,7 +8042,7 @@
 {
 "course": "BSC",
 "stream": "varshik",
-"subject": "अन्य / मिश्रित",
+"subject": "Microbiology",
 "unit": "y1",
 "session": "2023",
 "month": "Jan",
@@ -8406,7 +8406,7 @@
 {
 "course": "BSC",
 "stream": "varshik",
-"subject": "Zoology",
+"subject": "Seed Technology",
 "unit": "y3",
 "session": "2025",
 "month": "Mar",
@@ -8432,7 +8432,7 @@
 {
 "course": "BSC",
 "stream": "varshik",
-"subject": "Chemistry",
+"subject": "Zoology",
 "unit": "y2",
 "session": "",
 "month": "",
@@ -8484,7 +8484,7 @@
 {
 "course": "BSC",
 "stream": "varshik",
-"subject": "अन्य / मिश्रित",
+"subject": "Computer Science",
 "unit": "y1",
 "session": "2023",
 "month": "May",
@@ -8718,7 +8718,7 @@
 {
 "course": "BSC",
 "stream": "varshik",
-"subject": "Chemistry",
+"subject": "Microbiology",
 "unit": "y1",
 "session": "2019",
 "month": "Apr",
@@ -8757,7 +8757,7 @@
 {
 "course": "BSC",
 "stream": "varshik",
-"subject": "Physics",
+"subject": "Chemistry",
 "unit": "y1",
 "session": "2019",
 "month": "Apr",
@@ -9173,7 +9173,7 @@
 {
 "course": "BSC",
 "stream": "varshik",
-"subject": "Chemistry",
+"subject": "Microbiology",
 "unit": "y2",
 "session": "2022",
 "month": "Apr",
@@ -9433,7 +9433,7 @@
 {
 "course": "BSC",
 "stream": "varshik",
-"subject": "Mathematics",
+"subject": "Biotechnology",
 "unit": "y2",
 "session": "2019",
 "month": "Apr",
@@ -9472,7 +9472,7 @@
 {
 "course": "BSC",
 "stream": "varshik",
-"subject": "Physics",
+"subject": "Chemistry",
 "unit": "y2",
 "session": "2019",
 "month": "",
@@ -9706,7 +9706,7 @@
 {
 "course": "BSC",
 "stream": "varshik",
-"subject": "Chemistry",
+"subject": "Zoology",
 "unit": "y2",
 "session": "2019",
 "month": "Apr",
@@ -9732,7 +9732,7 @@
 {
 "course": "BSC",
 "stream": "varshik",
-"subject": "अन्य / मिश्रित",
+"subject": "Foundation Course",
 "unit": "y2",
 "session": "2017",
 "month": "Apr",
@@ -9836,7 +9836,7 @@
 {
 "course": "BSC",
 "stream": "semester",
-"subject": "Physics",
+"subject": "Chemistry",
 "unit": "s2",
 "session": "2016",
 "month": "Jun",
@@ -9953,7 +9953,7 @@
 {
 "course": "BSC",
 "stream": "varshik",
-"subject": "Physics",
+"subject": "Chemistry",
 "unit": "y3",
 "session": "2023",
 "month": "Apr",
@@ -9979,7 +9979,7 @@
 {
 "course": "BSC",
 "stream": "varshik",
-"subject": "Computer Science",
+"subject": "Home Science",
 "unit": "y3",
 "session": "2023",
 "month": "Mar",
@@ -9992,7 +9992,7 @@
 {
 "course": "BSC",
 "stream": "varshik",
-"subject": "Foundation Course",
+"subject": "Home Science",
 "unit": "y3",
 "session": "2023",
 "month": "",
@@ -10018,7 +10018,7 @@
 {
 "course": "BSC",
 "stream": "varshik",
-"subject": "Chemistry",
+"subject": "Botany",
 "unit": "y3",
 "session": "2023",
 "month": "Apr",
@@ -10031,7 +10031,7 @@
 {
 "course": "BSC",
 "stream": "varshik",
-"subject": "अन्य / मिश्रित",
+"subject": "Computer Science",
 "unit": "y3",
 "session": "2023",
 "month": "Apr",
@@ -10057,7 +10057,7 @@
 {
 "course": "BSC",
 "stream": "varshik",
-"subject": "Foundation Course",
+"subject": "Home Science",
 "unit": "y3",
 "session": "2023",
 "month": "Mar",
@@ -10083,7 +10083,7 @@
 {
 "course": "BSC",
 "stream": "varshik",
-"subject": "अन्य / मिश्रित",
+"subject": "Home Science",
 "unit": "y2",
 "session": "2023",
 "month": "Apr",
@@ -10096,7 +10096,7 @@
 {
 "course": "BSC",
 "stream": "varshik",
-"subject": "अन्य / मिश्रित",
+"subject": "Home Science",
 "unit": "y3",
 "session": "2023",
 "month": "Apr",
@@ -10109,7 +10109,7 @@
 {
 "course": "BSC",
 "stream": "varshik",
-"subject": "अन्य / मिश्रित",
+"subject": "Home Science",
 "unit": "y3",
 "session": "2023",
 "month": "Mar",
@@ -10122,7 +10122,7 @@
 {
 "course": "BSC",
 "stream": "varshik",
-"subject": "अन्य / मिश्रित",
+"subject": "Home Science",
 "unit": "y3",
 "session": "2023",
 "month": "Apr",
@@ -10135,7 +10135,7 @@
 {
 "course": "BSC",
 "stream": "varshik",
-"subject": "अन्य / मिश्रित",
+"subject": "Home Science",
 "unit": "y3",
 "session": "2023",
 "month": "Apr",
@@ -10148,7 +10148,7 @@
 {
 "course": "BSC",
 "stream": "varshik",
-"subject": "अन्य / मिश्रित",
+"subject": "Home Science",
 "unit": "y3",
 "session": "2023",
 "month": "Apr",
@@ -10265,7 +10265,7 @@
 {
 "course": "BSC",
 "stream": "varshik",
-"subject": "अन्य / मिश्रित",
+"subject": "Computer Science",
 "unit": "y3",
 "session": "2022",
 "month": "Mar",
@@ -10395,7 +10395,7 @@
 {
 "course": "BSC",
 "stream": "varshik",
-"subject": "Physics",
+"subject": "Chemistry",
 "unit": "y2",
 "session": "2022",
 "month": "Apr",
@@ -10525,7 +10525,7 @@
 {
 "course": "BSC",
 "stream": "varshik",
-"subject": "Chemistry",
+"subject": "Botany",
 "unit": "y3",
 "session": "2021",
 "month": "Jun",
@@ -10590,7 +10590,7 @@
 {
 "course": "BSC",
 "stream": "varshik",
-"subject": "Physics",
+"subject": "Chemistry",
 "unit": "y2",
 "session": "2021",
 "month": "Jun",
@@ -10616,7 +10616,7 @@
 {
 "course": "BSC",
 "stream": "varshik",
-"subject": "अन्य / मिश्रित",
+"subject": "Computer Science",
 "unit": "y3",
 "session": "2021",
 "month": "Jun",
@@ -10876,7 +10876,7 @@
 {
 "course": "BSC",
 "stream": "varshik",
-"subject": "Mathematics",
+"subject": "Microbiology",
 "unit": "y3",
 "session": "2021",
 "month": "Jun",
@@ -10915,7 +10915,7 @@
 {
 "course": "BSC",
 "stream": "varshik",
-"subject": "Zoology",
+"subject": "Microbiology",
 "unit": "y3",
 "session": "2021",
 "month": "Jun",
@@ -11058,7 +11058,7 @@
 {
 "course": "BSC",
 "stream": "varshik",
-"subject": "अन्य / मिश्रित",
+"subject": "Chemistry",
 "unit": "y3",
 "session": "2021",
 "month": "Jun",
@@ -11162,7 +11162,7 @@
 {
 "course": "BSC",
 "stream": "varshik",
-"subject": "Zoology",
+"subject": "Seed Technology",
 "unit": "y3",
 "session": "2021",
 "month": "Jun",
@@ -11227,7 +11227,7 @@
 {
 "course": "BSC",
 "stream": "varshik",
-"subject": "अन्य / मिश्रित",
+"subject": "Home Science",
 "unit": "y3",
 "session": "2021",
 "month": "Jun",
@@ -11240,7 +11240,7 @@
 {
 "course": "BSC",
 "stream": "varshik",
-"subject": "अन्य / मिश्रित",
+"subject": "Home Science",
 "unit": "y3",
 "session": "2021",
 "month": "Jun",
@@ -11253,7 +11253,7 @@
 {
 "course": "BSC",
 "stream": "varshik",
-"subject": "अन्य / मिश्रित",
+"subject": "Home Science",
 "unit": "y3",
 "session": "2021",
 "month": "Jun",
@@ -11266,7 +11266,7 @@
 {
 "course": "BSC",
 "stream": "varshik",
-"subject": "अन्य / मिश्रित",
+"subject": "Home Science",
 "unit": "y3",
 "session": "2021",
 "month": "Jun",
@@ -11292,7 +11292,7 @@
 {
 "course": "BSC",
 "stream": "varshik",
-"subject": "अन्य / मिश्रित",
+"subject": "Home Science",
 "unit": "y3",
 "session": "2021",
 "month": "Jun",
@@ -11305,7 +11305,7 @@
 {
 "course": "BSC",
 "stream": "varshik",
-"subject": "Computer Science",
+"subject": "Home Science",
 "unit": "y3",
 "session": "2021",
 "month": "Jun",
@@ -11318,7 +11318,7 @@
 {
 "course": "BSC",
 "stream": "varshik",
-"subject": "Foundation Course",
+"subject": "Home Science",
 "unit": "y3",
 "session": "2021",
 "month": "Jun",
@@ -11331,7 +11331,7 @@
 {
 "course": "BSC",
 "stream": "varshik",
-"subject": "Foundation Course",
+"subject": "Home Science",
 "unit": "y3",
 "session": "2021",
 "month": "Jun",
@@ -11344,7 +11344,7 @@
 {
 "course": "BSC",
 "stream": "varshik",
-"subject": "अन्य / मिश्रित",
+"subject": "Home Science",
 "unit": "y3",
 "session": "2021",
 "month": "Jun",
@@ -11357,7 +11357,7 @@
 {
 "course": "BSC",
 "stream": "varshik",
-"subject": "अन्य / मिश्रित",
+"subject": "Home Science",
 "unit": "y3",
 "session": "2021",
 "month": "Jun",
@@ -11370,7 +11370,7 @@
 {
 "course": "BSC",
 "stream": "varshik",
-"subject": "अन्य / मिश्रित",
+"subject": "Home Science",
 "unit": "y3",
 "session": "2021",
 "month": "Jun",
@@ -11383,7 +11383,7 @@
 {
 "course": "BSC",
 "stream": "varshik",
-"subject": "अन्य / मिश्रित",
+"subject": "Home Science",
 "unit": "y3",
 "session": "2021",
 "month": "Jun",
@@ -11396,7 +11396,7 @@
 {
 "course": "BSC",
 "stream": "varshik",
-"subject": "अन्य / मिश्रित",
+"subject": "Home Science",
 "unit": "y3",
 "session": "2021",
 "month": "Jun",
@@ -11422,7 +11422,7 @@
 {
 "course": "BSC",
 "stream": "varshik",
-"subject": "Chemistry",
+"subject": "Botany",
 "unit": "y3",
 "session": "",
 "month": "",
@@ -11435,7 +11435,7 @@
 {
 "course": "BSC",
 "stream": "varshik",
-"subject": "Chemistry",
+"subject": "Botany",
 "unit": "y3",
 "session": "2020",
 "month": "Apr",
@@ -11604,7 +11604,7 @@
 {
 "course": "BSC",
 "stream": "semester",
-"subject": "Physics",
+"subject": "Chemistry",
 "unit": "s1",
 "session": "2016",
 "month": "Dec",
@@ -11617,7 +11617,7 @@
 {
 "course": "BSC",
 "stream": "semester",
-"subject": "Physics",
+"subject": "Chemistry",
 "unit": "s1",
 "session": "2015",
 "month": "Dec",
@@ -11630,7 +11630,7 @@
 {
 "course": "BSC",
 "stream": "semester",
-"subject": "अन्य / मिश्रित",
+"subject": "Foundation Course",
 "unit": "s1",
 "session": "2016",
 "month": "Nov",
@@ -11721,7 +11721,7 @@
 {
 "course": "BSC",
 "stream": "semester",
-"subject": "Physics",
+"subject": "Chemistry",
 "unit": "s1",
 "session": "2014",
 "month": "Dec",
@@ -11786,7 +11786,7 @@
 {
 "course": "BSC",
 "stream": "semester",
-"subject": "Physics",
+"subject": "Chemistry",
 "unit": "s1",
 "session": "2014",
 "month": "Jan",
@@ -11968,7 +11968,7 @@
 {
 "course": "BSC",
 "stream": "semester",
-"subject": "Physics",
+"subject": "Chemistry",
 "unit": "s3",
 "session": "2015",
 "month": "Dec",
@@ -11981,7 +11981,7 @@
 {
 "course": "BSC",
 "stream": "semester",
-"subject": "Physics",
+"subject": "Chemistry",
 "unit": "s3",
 "session": "2016",
 "month": "Nov",
@@ -12098,7 +12098,7 @@
 {
 "course": "BSC",
 "stream": "semester",
-"subject": "Physics",
+"subject": "Chemistry",
 "unit": "s3",
 "session": "2013",
 "month": "Oct",
@@ -12150,7 +12150,7 @@
 {
 "course": "BSC",
 "stream": "semester",
-"subject": "Physics",
+"subject": "Chemistry",
 "unit": "s5",
 "session": "2018",
 "month": "May",
@@ -12163,7 +12163,7 @@
 {
 "course": "BSC",
 "stream": "semester",
-"subject": "अन्य / मिश्रित",
+"subject": "Computer Science",
 "unit": "s4",
 "session": "2018",
 "month": "Jun",
@@ -12306,7 +12306,7 @@
 {
 "course": "BSC",
 "stream": "semester",
-"subject": "अन्य / मिश्रित",
+"subject": "Computer Science",
 "unit": "s4",
 "session": "2017",
 "month": "Jun",
@@ -12319,7 +12319,7 @@
 {
 "course": "BSC",
 "stream": "semester",
-"subject": "अन्य / मिश्रित",
+"subject": "Computer Science",
 "unit": "s4",
 "session": "2017",
 "month": "Jun",
@@ -12462,7 +12462,7 @@
 {
 "course": "BSC",
 "stream": "semester",
-"subject": "Physics",
+"subject": "Chemistry",
 "unit": "s5",
 "session": "2016",
 "month": "Jun",
@@ -12488,7 +12488,7 @@
 {
 "course": "BSC",
 "stream": "semester",
-"subject": "अन्य / मिश्रित",
+"subject": "Computer Science",
 "unit": "s4",
 "session": "2016",
 "month": "Jun",
@@ -12501,7 +12501,7 @@
 {
 "course": "BSC",
 "stream": "semester",
-"subject": "अन्य / मिश्रित",
+"subject": "Computer Science",
 "unit": "s4",
 "session": "2016",
 "month": "Jun",
@@ -12527,7 +12527,7 @@
 {
 "course": "BSC",
 "stream": "semester",
-"subject": "अन्य / मिश्रित",
+"subject": "Physics",
 "unit": "s4",
 "session": "2016",
 "month": "",
@@ -12670,7 +12670,7 @@
 {
 "course": "BSC",
 "stream": "semester",
-"subject": "अन्य / मिश्रित",
+"subject": "Computer Science",
 "unit": "s4",
 "session": "2015",
 "month": "Jun",
@@ -12683,7 +12683,7 @@
 {
 "course": "BSC",
 "stream": "semester",
-"subject": "अन्य / मिश्रित",
+"subject": "Computer Science",
 "unit": "s4",
 "session": "2015",
 "month": "Jun",
@@ -12748,7 +12748,7 @@
 {
 "course": "BSC",
 "stream": "semester",
-"subject": "अन्य / मिश्रित",
+"subject": "Computer Science",
 "unit": "s4",
 "session": "2014",
 "month": "May",
@@ -12761,7 +12761,7 @@
 {
 "course": "BSC",
 "stream": "semester",
-"subject": "अन्य / मिश्रित",
+"subject": "Computer Science",
 "unit": "s5",
 "session": "2014",
 "month": "May",
@@ -12813,7 +12813,7 @@
 {
 "course": "BSC",
 "stream": "semester",
-"subject": "Physics",
+"subject": "Chemistry",
 "unit": "s4",
 "session": "2013",
 "month": "Apr",
@@ -12826,7 +12826,7 @@
 {
 "course": "BSC",
 "stream": "semester",
-"subject": "अन्य / मिश्रित",
+"subject": "Computer Science",
 "unit": "s4",
 "session": "2013",
 "month": "Apr",
@@ -12839,7 +12839,7 @@
 {
 "course": "BSC",
 "stream": "semester",
-"subject": "अन्य / मिश्रित",
+"subject": "Computer Science",
 "unit": "s5",
 "session": "2013",
 "month": "Apr",
@@ -12878,7 +12878,7 @@
 {
 "course": "BSC",
 "stream": "semester",
-"subject": "Physics",
+"subject": "Chemistry",
 "unit": "s5",
 "session": "2019",
 "month": "Aug",
@@ -13060,7 +13060,7 @@
 {
 "course": "BSC",
 "stream": "semester",
-"subject": "Physics",
+"subject": "Chemistry",
 "unit": "s5",
 "session": "",
 "month": "",
@@ -13073,7 +13073,7 @@
 {
 "course": "BSC",
 "stream": "semester",
-"subject": "Physics",
+"subject": "Chemistry",
 "unit": "s5",
 "session": "",
 "month": "",
@@ -13125,7 +13125,7 @@
 {
 "course": "BSC",
 "stream": "semester",
-"subject": "Physics",
+"subject": "Chemistry",
 "unit": "s5",
 "session": "",
 "month": "",
@@ -13177,7 +13177,7 @@
 {
 "course": "BSC",
 "stream": "semester",
-"subject": "Physics",
+"subject": "Chemistry",
 "unit": "s5",
 "session": "",
 "month": "",
@@ -13190,7 +13190,7 @@
 {
 "course": "BSC",
 "stream": "semester",
-"subject": "Physics",
+"subject": "Chemistry",
 "unit": "s5",
 "session": "",
 "month": "",
@@ -13203,7 +13203,7 @@
 {
 "course": "BSC",
 "stream": "semester",
-"subject": "Physics",
+"subject": "Chemistry",
 "unit": "s5",
 "session": "",
 "month": "",
@@ -13255,7 +13255,7 @@
 {
 "course": "BSC",
 "stream": "semester",
-"subject": "Zoology",
+"subject": "Microbiology",
 "unit": "s5",
 "session": "",
 "month": "",
@@ -13268,7 +13268,7 @@
 {
 "course": "BSC",
 "stream": "semester",
-"subject": "Physics",
+"subject": "Chemistry",
 "unit": "s5",
 "session": "",
 "month": "",
@@ -13281,7 +13281,7 @@
 {
 "course": "BSC",
 "stream": "semester",
-"subject": "Physics",
+"subject": "Chemistry",
 "unit": "s5",
 "session": "",
 "month": "",
@@ -13307,7 +13307,7 @@
 {
 "course": "BSC",
 "stream": "semester",
-"subject": "Physics",
+"subject": "Chemistry",
 "unit": "s6",
 "session": "",
 "month": "",
