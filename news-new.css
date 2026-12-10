@@ -1,0 +1,70 @@
+/* news.html — page-specific styles. Shared shell lives in pages.css. */
+
+main{max-width:var(--wrap);margin:0 auto;padding:0 20px}
+.eyebrow{color:var(--green);letter-spacing:.04em}
+.topnav{padding:16px 0 0}
+.topnav ul{margin:0;padding:2px 0 10px;max-width:none}
+
+/* Masthead */
+main>header{margin:0 0 22px;padding:26px 28px 28px;border-radius:20px;color:#fff;
+  background:linear-gradient(155deg,#1b2450 0%,#243469 62%,#2d3f7d 100%)}
+main>header h1{font-size:clamp(28px,4.6vw,40px);line-height:1.24;margin:8px 0 0}
+main>header h1 span{color:#ffd479}
+main>header .dek{margin:12px 0 0;font-size:17px;color:#e6e9f7;max-width:60ch}
+main>header .edition{display:inline-block;margin:16px 0 0;padding:5px 13px;border:1px solid rgba(255,255,255,.22);border-radius:999px;background:rgba(255,255,255,.08);color:#ffd479;font-size:14px;font-weight:700}
+main>header .eyebrow{color:#cfd6f5}
+
+/* Audio block */
+.listen{margin:26px 0 18px;padding:22px;background:var(--card);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow)}
+.listen-top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}
+.listen h2{font-size:clamp(20px,3vw,25px);margin:4px 0 0}
+.listen .eyebrow{color:var(--green);margin:0 0 4px}
+.duration{white-space:nowrap;padding:6px 13px;border:1px solid #ccd3ef;border-radius:999px;background:var(--brand-soft);color:var(--brand);font-size:14px;font-weight:700}
+.listen>p{color:var(--ink-soft);font-size:15px;margin:8px 0 0}
+.listen audio{display:block;width:100%;margin:16px 0}
+.actions{display:flex;flex-wrap:wrap;gap:9px;margin-top:10px}
+.button{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 16px;border:1px solid var(--brand);border-radius:10px;background:var(--brand);color:#fff;font-size:15px;font-weight:650;text-decoration:none}
+.button:hover{background:#162045;color:#fff}
+.button.secondary{background:#fff;border-color:var(--line-2);color:var(--brand)}
+.button.secondary:hover{background:var(--brand-soft);border-color:#b9c2e8;color:var(--brand)}
+
+/* Scope / freshness note */
+.scope{padding:16px 18px;margin:0 0 20px;border-left:4px solid var(--brand-2);border-radius:0 10px 10px 0;background:var(--brand-soft);color:var(--ink-soft);font-size:15px}
+.scope strong{color:var(--ink)}
+.scope p{margin:6px 0}
+
+/* In-page jump chips */
+.contents{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 30px}
+.contents a{padding:8px 14px;border:1px solid var(--line);border-radius:999px;background:#fff;color:var(--brand);font-size:14px;font-weight:600;text-decoration:none}
+.contents a:hover{background:var(--brand-soft);border-color:#c3cbf0;color:var(--brand)}
+
+/* Transcript + sources */
+.read-section{margin:32px 0;scroll-margin-top:20px}
+.section-heading{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 14px;margin-bottom:12px;padding-bottom:10px;border-bottom:1px solid var(--line)}
+.section-heading h2{font-size:clamp(21px,3vw,26px)}
+.section-heading>a{font-size:14px;font-weight:650}
+details{background:var(--card);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow)}
+summary{padding:16px 20px;color:var(--brand);font-size:16px;font-weight:650;cursor:pointer;min-height:48px;display:flex;align-items:center}
+article.prose{padding:4px 22px 22px;font-size:17px;line-height:1.85;overflow-wrap:anywhere;color:var(--ink-soft)}
+.prose h1{font-size:22px;line-height:1.5;letter-spacing:0;margin:0 0 12px;color:var(--ink)}
+.prose h2{font-size:19px;margin:24px 0 10px}
+.prose p{margin:14px 0}
+.source-list{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px;font-size:15px;box-shadow:var(--shadow)}
+.source-list h1{font-size:20px}
+.source-list h2{font-size:18px;margin-top:18px}
+.source-list li{margin:12px 0;color:var(--ink-soft)}
+.source-list a{overflow-wrap:anywhere}
+
+footer{margin-top:32px}
+
+@media (max-width:760px){
+  main{padding:0 16px}
+  main>header{padding:20px 18px 22px;border-radius:16px}
+  .listen{padding:18px 16px}
+  main>header h1{font-size:clamp(26px,7vw,34px)}
+  main>header .dek{font-size:16px}
+  .contents a{font-size:13px;padding:7px 12px}
+  article.prose{padding:2px 16px 18px;font-size:16px}
+  .source-list{padding:16px;font-size:14px}
+  .section-heading>a{font-size:13px}
+}
