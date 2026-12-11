@@ -304,5 +304,23 @@
   "path": "bcom/business-economics/bcom-1year-business-economics-core-guide.pdf",
   "src": "https://www.rccmindore.com/wp-content/uploads/2021/11/Business_Economics.pdf",
   "order": 104
+ },
+ {
+  "course": "BCOM",
+  "stream": "",
+  "subject": "Indian Economy",
+  "title": "बी.कॉम. / बी.कॉम. (ऑनर्स) प्रथम वर्ष — भारतीय अर्थव्यवस्था (Indian Economy, Core): अध्ययन-सामग्री",
+  "path": "bcom/indian-economy/bcom-1year-indian-economy-core-guide.pdf",
+  "src": "https://www.rccmindore.com/wp-content/uploads/2025/10/NEW-Indian-Eco-BCom-I-Year.pdf",
+  "order": 105
+ },
+ {
+  "course": "BCOM",
+  "stream": "",
+  "subject": "Business Mathematics",
+  "title": "बी.कॉम. प्रथम वर्ष — व्यावसायिक गणित (Business Mathematics, Core): अध्ययन-सामग्री",
+  "path": "bcom/business-mathematics/bcom-1year-business-mathematics-core-guide.pdf",
+  "src": "https://www.rccmindore.com/wp-content/uploads/2023/02/Business-Mathematics-1.pdf",
+  "order": 106
  }
 ]
