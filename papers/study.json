@@ -340,5 +340,14 @@
   "path": "bcom/advertising/bcom-sem1-advertising-vocational-guide.pdf",
   "src": "https://www.dauniv.ac.in/frontassets/syllabus/B.ComSyllabus2014.pdf",
   "order": 101
+ },
+ {
+  "course": "BCOM",
+  "stream": "",
+  "subject": "Life Insurance",
+  "title": "बी.कॉम. प्रथम सेमेस्टर — जीवन बीमा (Life Insurance, Vocational Option): अध्ययन-सामग्री",
+  "path": "bcom/life-insurance/bcom-sem1-life-insurance-vocational-guide.pdf",
+  "src": "https://www.dauniv.ac.in/frontassets/syllabus/B.ComSyllabus2014.pdf",
+  "order": 102
  }
 ]
