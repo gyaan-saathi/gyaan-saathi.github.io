@@ -529,5 +529,14 @@
   "path": "msc/physics-sem1-phy505-quantum-mechanics-nuclear/msc-physics-sem1-phy505-quantum-mechanics-nuclear-guide.pdf",
   "src": "https://physics.dauniv.ac.in/files/MSc_Physics_Syllabus_2026-27_1_Year.pdf",
   "order": 103
+ },
+ {
+  "course": "MSC",
+  "stream": "",
+  "subject": "Physics",
+  "title": "एम.एस-सी. भौतिकी, सेमेस्टर 2 (सत्र 2026-27) — PHY-510 डिजिटल इलेक्ट्रॉनिक्स एवं कम्प्यूटेशनल विधियाँ (Digital Electronics and Computational Methods): अध्ययन-सामग्री",
+  "path": "msc/physics-sem2-phy510-digital-electronics/msc-physics-sem2-phy510-digital-electronics-computational-methods-guide.pdf",
+  "src": "https://physics.dauniv.ac.in/files/MSc_Physics_Syllabus_2026-27_1_Year.pdf",
+  "order": 201
  }
 ]
