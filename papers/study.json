@@ -502,5 +502,14 @@
   "path": "bsc/hons-physics-sem8-quantum-mechanics/bsc-hons-physics-sem8-quantum-mechanics-guide.pdf",
   "src": "https://physics.dauniv.ac.in/files/BSc%20Hons%20Physics%202024-2028.pdf",
   "order": 108
+ },
+ {
+  "course": "MSC",
+  "stream": "",
+  "subject": "Physics",
+  "title": "एम.एस-सी. भौतिकी, सेमेस्टर 1 (सत्र 2026-27, एक वर्षीय कार्यक्रम) — PHY-501 ठोस अवस्था भौतिकी (Solid State Physics): अध्ययन-सामग्री",
+  "path": "msc/physics-sem1-phy501-solid-state/msc-physics-sem1-phy501-solid-state-guide.pdf",
+  "src": "https://physics.dauniv.ac.in/files/MSc_Physics_Syllabus_2026-27_1_Year.pdf",
+  "order": 101
  }
 ]
