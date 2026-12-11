@@ -286,5 +286,23 @@
   "path": "bcom/business-organization-and-communication/bcom-1year-business-organization-and-communication-core-guide.pdf",
   "src": "https://www.rccmindore.com/wp-content/uploads/2026/04/Business-Organization-and-Communication-B.Com-I-Year1.pdf",
   "order": 102
+ },
+ {
+  "course": "BCOM",
+  "stream": "",
+  "subject": "Cost Accounting",
+  "title": "बी.कॉम. प्रथम वर्ष — लागत लेखांकन (Cost Accounting, Core): अध्ययन-सामग्री",
+  "path": "bcom/cost-accounting/bcom-1year-cost-accounting-core-guide.pdf",
+  "src": "https://www.rccmindore.com/wp-content/uploads/2026/04/Cost-Accounting-B.Com-I-Year.pdf",
+  "order": 103
+ },
+ {
+  "course": "BCOM",
+  "stream": "",
+  "subject": "Business Economics",
+  "title": "बी.कॉम. प्रथम वर्ष — व्यावसायिक अर्थशास्त्र (Business Economics, Core): अध्ययन-सामग्री",
+  "path": "bcom/business-economics/bcom-1year-business-economics-core-guide.pdf",
+  "src": "https://www.rccmindore.com/wp-content/uploads/2021/11/Business_Economics.pdf",
+  "order": 104
  }
 ]
