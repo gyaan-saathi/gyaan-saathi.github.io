@@ -385,5 +385,14 @@
   "path": "bcom/foreign-trade/bcom-sem1-foreign-trade-vocational-guide.pdf",
   "src": "https://www.dauniv.ac.in/frontassets/syllabus/B.ComSyllabus2014.pdf",
   "order": 101
+ },
+ {
+  "course": "BCOM",
+  "stream": "",
+  "subject": "Foreign Trade",
+  "title": "बी.कॉम. द्वितीय सेमेस्टर — भारत का विदेशी व्यापार (Indian Foreign Trade, Vocational Option): अध्ययन-सामग्री",
+  "path": "bcom/indian-foreign-trade/bcom-sem2-indian-foreign-trade-vocational-guide.pdf",
+  "src": "https://www.dauniv.ac.in/frontassets/syllabus/B.ComSyllabus2014.pdf",
+  "order": 102
  }
 ]
