@@ -556,5 +556,14 @@
   "path": "msc/physics-sem2-phy514-plasma-physics/msc-physics-sem2-phy514-plasma-physics-guide.pdf",
   "src": "https://physics.dauniv.ac.in/files/MSc_Physics_Syllabus_2026-27_1_Year.pdf",
   "order": 203
+ },
+ {
+  "course": "MSC",
+  "stream": "",
+  "subject": "Physics",
+  "title": "एम.एस-सी. भौतिकी, सेमेस्टर 2 (सत्र 2026-27) — PHY-518 पाइथन से संख्यात्मक विधियाँ (Numerical Methods using Python), VAC/EESC 2 क्रेडिट: अध्ययन-सामग्री",
+  "path": "msc/physics-sem2-phy518-numerical-methods-python/msc-physics-sem2-phy518-numerical-methods-python-guide.pdf",
+  "src": "https://physics.dauniv.ac.in/files/MSc_Physics_Syllabus_2026-27_1_Year.pdf",
+  "order": 204
  }
 ]
