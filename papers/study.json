@@ -421,5 +421,14 @@
   "path": "bcom/office-practice-communication/bcom-sem1-office-practice-and-communication-vocational-guide.pdf",
   "src": "https://www.dauniv.ac.in/frontassets/syllabus/B.ComSyllabus2014.pdf",
   "order": 101
+ },
+ {
+  "course": "BSC",
+  "stream": "",
+  "subject": "Biochemistry",
+  "title": "बी.एस-सी. प्रथम सेमेस्टर — बायोकेमिस्ट्री: बायोमॉलिक्यूल्स (2015-2018 पाठ्यक्रम): अध्ययन-सामग्री",
+  "path": "bsc/biochemistry-sem1-biomolecules/bsc-sem1-biochemistry-biomolecules-guide.pdf",
+  "src": "https://www.dauniv.ac.in/frontassets/syllabus/B.Sc.BiochemistrySem.pdf",
+  "order": 101
  }
 ]
