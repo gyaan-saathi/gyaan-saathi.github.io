@@ -439,5 +439,14 @@
   "path": "bsc/hons-physics-sem1-mechanics/bsc-hons-physics-sem1-mechanics-guide.pdf",
   "src": "https://physics.dauniv.ac.in/files/BSc%20Hons%20Physics%202024-2028.pdf",
   "order": 101
+ },
+ {
+  "course": "BSC",
+  "stream": "",
+  "subject": "Physics (Honours)",
+  "title": "बी.एस-सी. (ऑनर्स) भौतिकी, सेमेस्टर 2 — एन.ई.पी. 2020, सत्र 2024-28: DSC II विद्युत एवं चुम्बकत्व (Electricity and Magnetism): अध्ययन-सामग्री",
+  "path": "bsc/hons-physics-sem2-electricity-magnetism/bsc-hons-physics-sem2-electricity-magnetism-guide.pdf",
+  "src": "https://physics.dauniv.ac.in/files/BSc%20Hons%20Physics%202024-2028.pdf",
+  "order": 102
  }
 ]
