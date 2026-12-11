@@ -1,0 +1,25 @@
+/* /study/ browse layer — sits on top of gs2.css */
+.study-hero{padding:28px 0 6px}
+.study-hero h1{font-size:clamp(26px,4.2vw,38px);margin:6px 0 10px}
+.study-hero .lede{max-width:68ch}
+.study-total{margin:14px 0 0;color:var(--muted,#565367);font-size:15px}
+.study-src{margin:10px 0 0;color:var(--muted,#565367);font-size:13px;word-break:break-word}
+.crumb{margin:0 0 10px;font-size:14px}
+.course-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px;margin-top:16px}
+.course-card{display:block;border:1px solid var(--line,#e4dfd6);border-radius:16px;padding:16px 18px;background:var(--card,#fff);color:inherit;text-decoration:none}
+.course-card:hover{border-color:var(--line-2,#cec7ba);background:var(--brand-soft,#eceffa);color:inherit}
+.course-code{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--brand-2,#2f3f8f)}
+.course-card h2{font-size:19px;margin:6px 0 4px}
+.course-sub{margin:0;font-size:14px;color:var(--muted,#565367)}
+.course-count{margin:8px 0 0;font-size:14px}
+.group-head{font-size:20px;margin:34px 0 12px;padding-bottom:8px;border-bottom:1px solid var(--line,#e4dfd6)}
+ul.guides{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+ul.guides li{border:1px solid var(--line,#e4dfd6);border-radius:14px;padding:12px 14px;background:var(--card,#fff)}
+ul.guides li a{font-weight:600;line-height:1.45;text-decoration:none;color:var(--brand,#1f2a56)}
+ul.guides li a:hover{text-decoration:underline}
+.guide-meta{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:8px 0 0}
+.chip{font-size:12px;padding:3px 9px;border-radius:999px;background:var(--brand-soft,#eceffa);color:var(--brand,#1f2a56);border:1px solid transparent}
+.chip-code{font-weight:700;letter-spacing:.03em}
+.chip-quiet{background:#f4f2ee;color:var(--muted,#565367);border-color:var(--line,#e4dfd6)}
+li.no-guide{background:#faf9f6;border-style:dashed}
+.guide-none{font-weight:600;color:var(--ink-soft,#3a3846)}
