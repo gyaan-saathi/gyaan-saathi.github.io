@@ -484,5 +484,23 @@
   "path": "bsc/hons-physics-sem6-elements-modern-physics/bsc-hons-physics-sem6-elements-modern-physics-guide.pdf",
   "src": "https://physics.dauniv.ac.in/files/BSc%20Hons%20Physics%202024-2028.pdf",
   "order": 106
+ },
+ {
+  "course": "BSC",
+  "stream": "",
+  "subject": "Physics (Honours)",
+  "title": "बी.एस-सी. (ऑनर्स) भौतिकी, सेमेस्टर 7 — एन.ई.पी. 2020, सत्र 2024-28: DSC VII गणितीय भौतिकी — सम्मिश्र विश्लेषण एवं समाकल रूपांतरण (Mathematical Physics): अध्ययन-सामग्री",
+  "path": "bsc/hons-physics-sem7-mathematical-physics/bsc-hons-physics-sem7-mathematical-physics-guide.pdf",
+  "src": "https://physics.dauniv.ac.in/files/BSc%20Hons%20Physics%202024-2028.pdf",
+  "order": 107
+ },
+ {
+  "course": "BSC",
+  "stream": "",
+  "subject": "Physics (Honours)",
+  "title": "बी.एस-सी. (ऑनर्स) भौतिकी, सेमेस्टर 8 — एन.ई.पी. 2020, सत्र 2024-28: DSC VIII क्वांटम यांत्रिकी एवं अनुप्रयोग (Quantum Mechanics and Applications): अध्ययन-सामग्री",
+  "path": "bsc/hons-physics-sem8-quantum-mechanics/bsc-hons-physics-sem8-quantum-mechanics-guide.pdf",
+  "src": "https://physics.dauniv.ac.in/files/BSc%20Hons%20Physics%202024-2028.pdf",
+  "order": 108
  }
 ]
