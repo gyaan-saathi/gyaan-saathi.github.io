@@ -466,5 +466,23 @@
   "path": "bsc/hons-physics-sem4-analog-systems/bsc-hons-physics-sem4-analog-systems-guide.pdf",
   "src": "https://physics.dauniv.ac.in/files/BSc%20Hons%20Physics%202024-2028.pdf",
   "order": 104
+ },
+ {
+  "course": "BSC",
+  "stream": "",
+  "subject": "Physics (Honours)",
+  "title": "बी.एस-सी. (ऑनर्स) भौतिकी, सेमेस्टर 5 — एन.ई.पी. 2020, सत्र 2024-28: DSC V विद्युत-चुम्बकीय सिद्धांत (Electromagnetic Theory): अध्ययन-सामग्री",
+  "path": "bsc/hons-physics-sem5-electromagnetic-theory/bsc-hons-physics-sem5-electromagnetic-theory-guide.pdf",
+  "src": "https://physics.dauniv.ac.in/files/BSc%20Hons%20Physics%202024-2028.pdf",
+  "order": 105
+ },
+ {
+  "course": "BSC",
+  "stream": "",
+  "subject": "Physics (Honours)",
+  "title": "बी.एस-सी. (ऑनर्स) भौतिकी, सेमेस्टर 6 — एन.ई.पी. 2020, सत्र 2024-28: DSC VI आधुनिक भौतिकी के तत्व (Elements of Modern Physics): अध्ययन-सामग्री",
+  "path": "bsc/hons-physics-sem6-elements-modern-physics/bsc-hons-physics-sem6-elements-modern-physics-guide.pdf",
+  "src": "https://physics.dauniv.ac.in/files/BSc%20Hons%20Physics%202024-2028.pdf",
+  "order": 106
  }
 ]
