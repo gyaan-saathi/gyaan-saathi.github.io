@@ -322,5 +322,23 @@
   "path": "bcom/business-mathematics/bcom-1year-business-mathematics-core-guide.pdf",
   "src": "https://www.rccmindore.com/wp-content/uploads/2023/02/Business-Mathematics-1.pdf",
   "order": 106
+ },
+ {
+  "course": "BCOM",
+  "stream": "",
+  "subject": "Business Regulatory Framework",
+  "title": "बी.कॉम. प्रथम वर्ष — व्यावसायिक नियामक ढाँचा (Business Regulatory Framework, Core; जिसे \"बिजनेस लॉ\" भी कहा जाता है): अध्ययन-सामग्री",
+  "path": "bcom/business-regulatory-framework/bcom-1year-business-regulatory-framework-core-guide.pdf",
+  "src": "https://www.rccmindore.com/wp-content/uploads/2025/01/Business-Regulatory-Framework.pdf",
+  "order": 107
+ },
+ {
+  "course": "BCOM",
+  "stream": "",
+  "subject": "Advertising",
+  "title": "बी.कॉम. प्रथम सेमेस्टर — विज्ञापन, विक्रय एवं विक्रय प्रबंधन (Advertising, Vocational Option): अध्ययन-सामग्री",
+  "path": "bcom/advertising/bcom-sem1-advertising-vocational-guide.pdf",
+  "src": "https://www.dauniv.ac.in/frontassets/syllabus/B.ComSyllabus2014.pdf",
+  "order": 101
  }
 ]
