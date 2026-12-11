@@ -23,3 +23,7 @@ ul.guides li a:hover{text-decoration:underline}
 .chip-quiet{background:#f4f2ee;color:var(--muted,#565367);border-color:var(--line,#e4dfd6)}
 li.no-guide{background:#faf9f6;border-style:dashed}
 .guide-none{font-weight:600;color:var(--ink-soft,#3a3846)}
+.subject-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:10px;font-size:23px;margin:34px 0 4px;padding-bottom:8px;border-bottom:2px solid var(--line-2,#cec7ba)}
+.subject-meta{font-size:14px;font-weight:500;color:var(--muted,#565367)}
+.group-head{font-size:19px;margin:22px 0 10px;border-bottom:0;padding-bottom:0}
+.chip-session{background:#eef6ef;color:#1f5a33;border-color:#d6e8da}
