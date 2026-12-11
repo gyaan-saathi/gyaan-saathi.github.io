@@ -1,5 +1,5 @@
 /* /study/ browse layer — sits on top of gs2.css */
-.study-hero{padding:28px 0 6px}
+.study-hero{padding-top:28px;padding-bottom:6px}
 .study-hero h1{font-size:clamp(26px,4.2vw,38px);margin:6px 0 10px}
 .study-hero .lede{max-width:68ch}
 .study-total{margin:14px 0 0;color:var(--muted,#565367);font-size:15px}
