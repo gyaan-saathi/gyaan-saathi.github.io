@@ -376,5 +376,14 @@
   "path": "bcom/computer-application-sem2/bcom-sem2-computer-application-it-ecommerce-vocational-guide.pdf",
   "src": "https://www.dauniv.ac.in/frontassets/syllabus/B.ComSyllabus2014.pdf",
   "order": 102
+ },
+ {
+  "course": "BCOM",
+  "stream": "",
+  "subject": "Foreign Trade",
+  "title": "बी.कॉम. प्रथम सेमेस्टर — विदेश व्यापार (Foreign Trade, Vocational Option): अध्ययन-सामग्री",
+  "path": "bcom/foreign-trade/bcom-sem1-foreign-trade-vocational-guide.pdf",
+  "src": "https://www.dauniv.ac.in/frontassets/syllabus/B.ComSyllabus2014.pdf",
+  "order": 101
  }
 ]
