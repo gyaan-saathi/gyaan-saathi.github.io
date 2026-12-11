@@ -511,5 +511,14 @@
   "path": "msc/physics-sem1-phy501-solid-state/msc-physics-sem1-phy501-solid-state-guide.pdf",
   "src": "https://physics.dauniv.ac.in/files/MSc_Physics_Syllabus_2026-27_1_Year.pdf",
   "order": 101
+ },
+ {
+  "course": "MSC",
+  "stream": "",
+  "subject": "Physics",
+  "title": "एम.एस-सी. भौतिकी, सेमेस्टर 1 (सत्र 2026-27) — PHY-503 परमाणु, आण्विक एवं लेज़र भौतिकी (Atomic, Molecular and Laser Physics): अध्ययन-सामग्री",
+  "path": "msc/physics-sem1-phy503-atomic-molecular-laser/msc-physics-sem1-phy503-atomic-molecular-laser-guide.pdf",
+  "src": "https://physics.dauniv.ac.in/files/MSc_Physics_Syllabus_2026-27_1_Year.pdf",
+  "order": 102
  }
 ]
