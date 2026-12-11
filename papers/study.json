@@ -268,5 +268,23 @@
   "title": "एम.कॉम., चतुर्थ सेमेस्टर — प्रश्नपत्र IV (D-404): अंतर्राष्ट्रीय विपणन (International Marketing)",
   "path": "mcom/international-marketing/mcom-sem4-paper4-d404-international-marketing-guide.pdf",
   "src": "https://www.dauniv.ac.in/frontassets/syllabus/M.Com.IIIIII&IV201617.pdf"
+ },
+ {
+  "course": "BCOM",
+  "stream": "",
+  "subject": "Financial Accounting",
+  "title": "बी.कॉम. प्रथम वर्ष — वित्तीय लेखांकन (Financial Accounting, Core): अध्ययन-सामग्री",
+  "path": "bcom/financial-accounting/bcom-1year-financial-accounting-core-guide.pdf",
+  "src": "https://www.rccmindore.com/wp-content/uploads/2025/10/Financial-Accounting-B.com-1st-year-2025-Unit-I-or-II.pdf",
+  "order": 101
+ },
+ {
+  "course": "BCOM",
+  "stream": "",
+  "subject": "Business Organization and Communication",
+  "title": "बी.कॉम. प्रथम वर्ष — व्यावसायिक संगठन एवं संप्रेषण (Business Organization and Communication, Core): अध्ययन-सामग्री",
+  "path": "bcom/business-organization-and-communication/bcom-1year-business-organization-and-communication-core-guide.pdf",
+  "src": "https://www.rccmindore.com/wp-content/uploads/2026/04/Business-Organization-and-Communication-B.Com-I-Year1.pdf",
+  "order": 102
  }
 ]
