@@ -367,5 +367,14 @@
   "path": "bcom/computer-application/bcom-sem1-computer-application-vocational-guide.pdf",
   "src": "https://www.dauniv.ac.in/frontassets/syllabus/B.ComSyllabus2014.pdf",
   "order": 101
+ },
+ {
+  "course": "BCOM",
+  "stream": "",
+  "subject": "Computer Application",
+  "title": "बी.कॉम. द्वितीय सेमेस्टर — कम्प्यूटर एप्लीकेशन: सूचना तकनीक तथा इंटरनेट ई-कॉमर्स (Computer Application, Vocational Option): अध्ययन-सामग्री",
+  "path": "bcom/computer-application-sem2/bcom-sem2-computer-application-it-ecommerce-vocational-guide.pdf",
+  "src": "https://www.dauniv.ac.in/frontassets/syllabus/B.ComSyllabus2014.pdf",
+  "order": 102
  }
 ]
