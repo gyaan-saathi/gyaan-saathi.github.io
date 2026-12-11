@@ -349,5 +349,23 @@
   "path": "bcom/life-insurance/bcom-sem1-life-insurance-vocational-guide.pdf",
   "src": "https://www.dauniv.ac.in/frontassets/syllabus/B.ComSyllabus2014.pdf",
   "order": 102
+ },
+ {
+  "course": "BCOM",
+  "stream": "",
+  "subject": "General Insurance",
+  "title": "बी.कॉम. द्वितीय सेमेस्टर — सामान्य बीमा (General Insurance, Vocational Option): अध्ययन-सामग्री",
+  "path": "bcom/general-insurance/bcom-sem2-general-insurance-vocational-guide.pdf",
+  "src": "https://www.dauniv.ac.in/frontassets/syllabus/B.ComSyllabus2014.pdf",
+  "order": 103
+ },
+ {
+  "course": "BCOM",
+  "stream": "",
+  "subject": "Computer Application",
+  "title": "बी.कॉम. प्रथम सेमेस्टर — कम्प्यूटर एप्लीकेशन (Computer Application, Vocational Option): अध्ययन-सामग्री",
+  "path": "bcom/computer-application/bcom-sem1-computer-application-vocational-guide.pdf",
+  "src": "https://www.dauniv.ac.in/frontassets/syllabus/B.ComSyllabus2014.pdf",
+  "order": 101
  }
 ]
