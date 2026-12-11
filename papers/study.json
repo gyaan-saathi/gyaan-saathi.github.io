@@ -547,5 +547,14 @@
   "path": "msc/physics-sem2-phy512-materials-physics-nanoscience/msc-physics-sem2-phy512-materials-physics-nanoscience-guide.pdf",
   "src": "https://physics.dauniv.ac.in/files/MSc_Physics_Syllabus_2026-27_1_Year.pdf",
   "order": 202
+ },
+ {
+  "course": "MSC",
+  "stream": "",
+  "subject": "Physics",
+  "title": "एम.एस-सी. भौतिकी, सेमेस्टर 2 (सत्र 2026-27) — PHY-514 प्लाज़्मा भौतिकी (Plasma Physics): अध्ययन-सामग्री",
+  "path": "msc/physics-sem2-phy514-plasma-physics/msc-physics-sem2-phy514-plasma-physics-guide.pdf",
+  "src": "https://physics.dauniv.ac.in/files/MSc_Physics_Syllabus_2026-27_1_Year.pdf",
+  "order": 203
  }
 ]
