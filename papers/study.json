@@ -637,5 +637,23 @@
   "path": "msc/biochemistry-sem3-pc31-concepts-physiology-immunology-practical/msc-biochemistry-sem3-pc31-concepts-physiology-immunology-practical-guide.pdf",
   "src": "https://www.dauniv.ac.in/public/frontassets/syllabus/M.Sc.-Biochemistry-2-Year.pdf",
   "order": 302
+ },
+ {
+  "course": "MSC",
+  "stream": "",
+  "subject": "Biochemistry",
+  "title": "एम.एस-सी. बायोकेमिस्ट्री, सेमेस्टर 3 (सत्र 2025-26, दो वर्षीय पी.जी. कार्यक्रम) — CC-32 माइक्रोबियल बायोकेमिस्ट्री एंड एंजाइमोलॉजी (Microbial Biochemistry and Enzymology): अध्ययन-सामग्री",
+  "path": "study/msc/biochemistry-sem3-cc32-microbial-biochemistry-enzymology/msc-biochemistry-sem3-cc32-microbial-biochemistry-enzymology-guide.pdf",
+  "src": "https://www.dauniv.ac.in/public/frontassets/syllabus/M.Sc.-Biochemistry-2-Year.pdf",
+  "order": 302
+ },
+ {
+  "course": "MSC",
+  "stream": "",
+  "subject": "Biochemistry",
+  "title": "एम.एस-सी. बायोकेमिस्ट्री, सेमेस्टर 3 (सत्र 2025-26) — PC-32 माइक्रोबियल बायोकेमिस्ट्री एंड एंजाइमोलॉजी प्रैक्टिकल (Microbial Biochemistry and Enzymology Practical), प्रायोगिक पत्र: अध्ययन-सामग्री",
+  "path": "study/msc/biochemistry-sem3-pc32-microbial-biochemistry-enzymology-practical/msc-biochemistry-sem3-pc32-microbial-biochemistry-enzymology-practical-guide.pdf",
+  "src": "https://www.dauniv.ac.in/public/frontassets/syllabus/M.Sc.-Biochemistry-2-Year.pdf",
+  "order": 303
  }
 ]
