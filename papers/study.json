@@ -1,686 +1,695 @@
 [
- {
-  "course": "MA",
-  "stream": "",
-  "subject": "History",
-  "title": "एम.ए. इतिहास, प्रथम सेमेस्टर — प्रश्नपत्र I: इतिहास-लेखन, अवधारणाएँ, प्रणालियाँ एवं उपकरण",
-  "path": "ma/history/ma-history-sem1-paper1-historiography-guide.pdf",
-  "src": "https://www.dauniv.ac.in/frontassets/syllabus/MAHistoryI&II&III&IVSemester2015.pdf",
-  "order": 101
- },
- {
-  "course": "MA",
-  "stream": "",
-  "subject": "History",
-  "title": "एम.ए. इतिहास, प्रथम सेमेस्टर — प्रश्नपत्र II: बीसवीं सदी का विश्व",
-  "path": "ma/history/ma-history-sem1-paper2-twentieth-century-world-guide.pdf",
-  "src": "https://www.dauniv.ac.in/frontassets/syllabus/MAHistoryI&II&III&IVSemester2015.pdf",
-  "order": 102
- },
- {
-  "course": "MA",
-  "stream": "",
-  "subject": "History",
-  "title": "एम.ए. इतिहास, प्रथम सेमेस्टर — प्रश्नपत्र III (समूह अ): प्राचीन भारत का इतिहास, आरंभ से 650 ई. तक",
-  "path": "ma/history/ma-history-sem1-paper3a-ancient-india-guide.pdf",
-  "src": "https://www.dauniv.ac.in/frontassets/syllabus/MAHistoryI&II&III&IVSemester2015.pdf",
-  "order": 103
- },
- {
-  "course": "MA",
-  "stream": "",
-  "subject": "History",
-  "title": "एम.ए. इतिहास, प्रथम सेमेस्टर — प्रश्नपत्र III (समूह ब): मध्यकालीन भारत, राजनीति और अर्थव्यवस्था 1200-1750 ई.",
-  "path": "ma/history/ma-history-sem1-paper3b-medieval-india-guide.pdf",
-  "src": "https://www.dauniv.ac.in/frontassets/syllabus/MAHistoryI&II&III&IVSemester2015.pdf",
-  "order": 104
- },
- {
-  "course": "MA",
-  "stream": "",
-  "subject": "History",
-  "title": "एम.ए. इतिहास, प्रथम सेमेस्टर — प्रश्नपत्र III (समूह स): आधुनिक भारत, 1757-1857 ई.",
-  "path": "ma/history/ma-history-sem1-paper3c-modern-india-guide.pdf",
-  "src": "https://www.dauniv.ac.in/frontassets/syllabus/MAHistoryI&II&III&IVSemester2015.pdf",
-  "order": 105
- },
- {
-  "course": "MA",
-  "stream": "",
-  "subject": "History",
-  "title": "एम.ए. इतिहास, प्रथम सेमेस्टर — प्रश्नपत्र IV (वैकल्पिक 1): विश्व इतिहास, 18वीं और 19वीं सदी",
-  "path": "ma/history/ma-history-sem1-paper4-opt1-world-history-guide.pdf",
-  "src": "https://www.dauniv.ac.in/frontassets/syllabus/MAHistoryI&II&III&IVSemester2015.pdf",
-  "order": 106
- },
- {
-  "course": "MA",
-  "stream": "",
-  "subject": "History",
-  "title": "एम.ए. इतिहास, प्रथम सेमेस्टर — प्रश्नपत्र IV (वैकल्पिक 2): भारत का स्थापत्य इतिहास",
-  "path": "ma/history/ma-history-sem1-paper4-opt2-architecture-guide.pdf",
-  "src": "https://www.dauniv.ac.in/frontassets/syllabus/MAHistoryI&II&III&IVSemester2015.pdf",
-  "order": 107
- },
- {
-  "course": "MA",
-  "stream": "",
-  "subject": "History",
-  "order": 201,
-  "title": "एम.ए. इतिहास, द्वितीय सेमेस्टर — प्रश्नपत्र I: इतिहास-लेखन, अवधारणा, प्रणाली एवं उपकरण",
-  "path": "ma/history/ma-history-sem2-paper1-historiography-guide.pdf",
-  "src": "https://www.dauniv.ac.in/frontassets/syllabus/MAHistoryI&II&III&IVSemester2015.pdf"
- },
- {
-  "course": "MA",
-  "stream": "",
-  "subject": "History",
-  "order": 202,
-  "title": "एम.ए. इतिहास, द्वितीय सेमेस्टर — प्रश्नपत्र II: बीसवीं सदी का विश्व",
-  "path": "ma/history/ma-history-sem2-paper2-twentieth-century-world-guide.pdf",
-  "src": "https://www.dauniv.ac.in/frontassets/syllabus/MAHistoryI&II&III&IVSemester2015.pdf"
- },
- {
-  "course": "MA",
-  "stream": "",
-  "subject": "History",
-  "order": 203,
-  "title": "एम.ए. इतिहास, द्वितीय सेमेस्टर — प्रश्नपत्र III (समूह अ): प्राचीन भारतीय इतिहास",
-  "path": "ma/history/ma-history-sem2-paper3a-ancient-india-guide.pdf",
-  "src": "https://www.dauniv.ac.in/frontassets/syllabus/MAHistoryI&II&III&IVSemester2015.pdf"
- },
- {
-  "course": "MA",
-  "stream": "",
-  "subject": "History",
-  "order": 204,
-  "title": "एम.ए. इतिहास, द्वितीय सेमेस्टर — प्रश्नपत्र III (समूह ब): मध्यकालीन भारत, राजनीति और अर्थव्यवस्था 1200-1750 ई.",
-  "path": "ma/history/ma-history-sem2-paper3b-medieval-india-guide.pdf",
-  "src": "https://www.dauniv.ac.in/frontassets/syllabus/MAHistoryI&II&III&IVSemester2015.pdf"
- },
- {
-  "course": "MA",
-  "stream": "",
-  "subject": "History",
-  "order": 205,
-  "title": "एम.ए. इतिहास, द्वितीय सेमेस्टर — प्रश्नपत्र III (समूह स): आधुनिक भारत, 1757-1857 ई.",
-  "path": "ma/history/ma-history-sem2-paper3c-modern-india-guide.pdf",
-  "src": "https://www.dauniv.ac.in/frontassets/syllabus/MAHistoryI&II&III&IVSemester2015.pdf"
- },
- {
-  "course": "MA",
-  "stream": "",
-  "subject": "History",
-  "order": 206,
-  "title": "एम.ए. इतिहास, द्वितीय सेमेस्टर — प्रश्नपत्र IV (वैकल्पिक 1): विश्व इतिहास, 18वीं और 19वीं सदी",
-  "path": "ma/history/ma-history-sem2-paper4-opt1-world-history-guide.pdf",
-  "src": "https://www.dauniv.ac.in/frontassets/syllabus/MAHistoryI&II&III&IVSemester2015.pdf"
- },
- {
-  "course": "MA",
-  "stream": "",
-  "subject": "History",
-  "order": 207,
-  "title": "एम.ए. इतिहास, द्वितीय सेमेस्टर — प्रश्नपत्र IV (वैकल्पिक 2): भारतीय स्थापत्य का इतिहास",
-  "path": "ma/history/ma-history-sem2-paper4-opt2-architecture-guide.pdf",
-  "src": "https://www.dauniv.ac.in/frontassets/syllabus/MAHistoryI&II&III&IVSemester2015.pdf"
- },
- {
-  "course": "MCOM",
-  "stream": "",
-  "subject": "Management Concepts",
-  "order": 101,
-  "title": "एम.कॉम., प्रथम सेमेस्टर — प्रश्नपत्र I (A-101): प्रबंध की अवधारणाएँ",
-  "path": "mcom/management-concepts/mcom-sem1-paper1-a101-management-concepts-guide.pdf",
-  "src": "https://www.dauniv.ac.in/frontassets/syllabus/M.Com.IIIIII&IV201617.pdf"
- },
- {
-  "course": "MCOM",
-  "stream": "",
-  "subject": "Business Environment",
-  "order": 102,
-  "title": "एम.कॉम., प्रथम सेमेस्टर — प्रश्नपत्र II (A-102): व्यावसायिक पर्यावरण",
-  "path": "mcom/business-environment/mcom-sem1-paper2-a102-business-environment-guide.pdf",
-  "src": "https://www.dauniv.ac.in/frontassets/syllabus/M.Com.IIIIII&IV201617.pdf"
- },
- {
-  "course": "MCOM",
-  "stream": "",
-  "subject": "Advanced Accounting",
-  "order": 103,
-  "title": "एम.कॉम., प्रथम सेमेस्टर — प्रश्नपत्र III (A-103): उन्नत लेखांकन",
-  "path": "mcom/advanced-accounting/mcom-sem1-paper3-a103-advanced-accounting-guide.pdf",
-  "src": "https://www.dauniv.ac.in/frontassets/syllabus/M.Com.IIIIII&IV201617.pdf"
- },
- {
-  "course": "MCOM",
-  "stream": "",
-  "subject": "Cost Analysis and Control",
-  "order": 104,
-  "title": "एम.कॉम., प्रथम सेमेस्टर — प्रश्नपत्र IV (A-104): लागत विश्लेषण एवं नियंत्रण",
-  "path": "mcom/cost-analysis-and-control/mcom-sem1-paper4-a104-cost-analysis-and-control-guide.pdf",
-  "src": "https://www.dauniv.ac.in/frontassets/syllabus/M.Com.IIIIII&IV201617.pdf"
- },
- {
-  "course": "MCOM",
-  "stream": "",
-  "subject": "Corporate Legal Framework",
-  "order": 201,
-  "title": "एम.कॉम., द्वितीय सेमेस्टर — प्रश्नपत्र I (B-201): निगमीय विधिक संरचना",
-  "path": "mcom/corporate-legal-framework/mcom-sem2-paper1-b201-corporate-legal-framework-guide.pdf",
-  "src": "https://www.dauniv.ac.in/frontassets/syllabus/M.Com.IIIIII&IV201617.pdf"
- },
- {
-  "course": "MCOM",
-  "stream": "",
-  "subject": "Organizational Behaviour",
-  "order": 202,
-  "title": "एम.कॉम., द्वितीय सेमेस्टर — प्रश्नपत्र II (B-202): समगठनात्मक व्यवहार (Organisational Behaviour)",
-  "path": "mcom/organizational-behaviour/mcom-sem2-paper2-b202-organizational-behaviour-guide.pdf",
-  "src": "https://www.dauniv.ac.in/frontassets/syllabus/M.Com.IIIIII&IV201617.pdf"
- },
- {
-  "course": "MCOM",
-  "stream": "",
-  "subject": "Advanced Statistical Analysis",
-  "order": 203,
-  "title": "एम.कॉम., द्वितीय सेमेस्टर — प्रश्नपत्र III (B-203): उच्चतर सांख्यिकीय विश्लेषण (Advanced Statistical Analysis)",
-  "path": "mcom/advanced-statistical-analysis/mcom-sem2-paper3-b203-advanced-statistical-analysis-guide.pdf",
-  "src": "https://www.dauniv.ac.in/frontassets/syllabus/M.Com.IIIIII&IV201617.pdf"
- },
- {
-  "course": "MCOM",
-  "stream": "",
-  "subject": "Functional Management",
-  "order": 204,
-  "title": "एम.कॉम., द्वितीय सेमेस्टर — प्रश्नपत्र IV (B-204): कार्यात्मक प्रबंध (Functional Management)",
-  "path": "mcom/functional-management/mcom-sem2-paper4-b204-functional-management-guide.pdf",
-  "src": "https://www.dauniv.ac.in/frontassets/syllabus/M.Com.IIIIII&IV201617.pdf"
- },
- {
-  "course": "MCOM",
-  "stream": "",
-  "subject": "Managerial Economics",
-  "order": 301,
-  "title": "एम.कॉम., तृतीय सेमेस्टर — प्रश्नपत्र I (C-301): प्रबंधकीय अर्थशास्त्र (Managerial Economics)",
-  "path": "mcom/managerial-economics/mcom-sem3-paper1-c301-managerial-economics-guide.pdf",
-  "src": "https://www.dauniv.ac.in/frontassets/syllabus/M.Com.IIIIII&IV201617.pdf"
- },
- {
-  "course": "MCOM",
-  "stream": "",
-  "subject": "Tax Planning and Management",
-  "order": 302,
-  "title": "एम.कॉम., तृतीय सेमेस्टर — प्रश्नपत्र II (C-302): कर नियोजन एवं प्रबंध (Tax Planning and Management)",
-  "path": "mcom/tax-planning-and-management/mcom-sem3-paper2-c302-tax-planning-and-management-guide.pdf",
-  "src": "https://www.dauniv.ac.in/frontassets/syllabus/M.Com.IIIIII&IV201617.pdf"
- },
- {
-  "course": "MCOM",
-  "stream": "",
-  "subject": "Entrepreneurship Skill Development",
-  "order": 303,
-  "title": "एम.कॉम., तृतीय सेमेस्टर — प्रश्नपत्र III (C-303): उद्यमिता कौशल विकास (Entrepreneurship Skill Development)",
-  "path": "mcom/entrepreneurship-skill-development/mcom-sem3-paper3-c303-entrepreneurship-skill-development-guide.pdf",
-  "src": "https://www.dauniv.ac.in/frontassets/syllabus/M.Com.IIIIII&IV201617.pdf"
- },
- {
-  "course": "MCOM",
-  "stream": "",
-  "subject": "Accounting for Managerial Decisions",
-  "order": 304,
-  "title": "एम.कॉम., तृतीय सेमेस्टर — प्रश्नपत्र IV (C-304): प्रबंधकीय निर्णयन के लिए लेखांकन (Accounting for Managerial Decisions)",
-  "path": "mcom/accounting-for-managerial-decisions/mcom-sem3-paper4-c304-accounting-for-managerial-decisions-guide.pdf",
-  "src": "https://www.dauniv.ac.in/frontassets/syllabus/M.Com.IIIIII&IV201617.pdf"
- },
- {
-  "course": "MCOM",
-  "stream": "",
-  "subject": "Advertising and Sales Management",
-  "order": 401,
-  "title": "एम.कॉम., चतुर्थ सेमेस्टर — प्रश्नपत्र I (D-401): विज्ञापन एवं विक्रय प्रबंध (Advertising and Sales Management)",
-  "path": "mcom/advertising-and-sales-management/mcom-sem4-paper1-d401-advertising-and-sales-management-guide.pdf",
-  "src": "https://www.dauniv.ac.in/frontassets/syllabus/M.Com.IIIIII&IV201617.pdf"
- },
- {
-  "course": "MCOM",
-  "stream": "",
-  "subject": "Consumer Behaviour",
-  "order": 402,
-  "title": "एम.कॉम., चतुर्थ सेमेस्टर — प्रश्नपत्र II (D-402): उपभोक्ता व्यवहार (Consumer Behaviour)",
-  "path": "mcom/consumer-behaviour/mcom-sem4-paper2-d402-consumer-behaviour-guide.pdf",
-  "src": "https://www.dauniv.ac.in/frontassets/syllabus/M.Com.IIIIII&IV201617.pdf"
- },
- {
-  "course": "MCOM",
-  "stream": "",
-  "subject": "Rural and Agricultural Marketing",
-  "order": 403,
-  "title": "एम.कॉम., चतुर्थ सेमेस्टर — प्रश्नपत्र III (D-403): ग्रामीण एवं कृषि विपणन (Rural & Agricultural Marketing)",
-  "path": "mcom/rural-and-agricultural-marketing/mcom-sem4-paper3-d403-rural-and-agricultural-marketing-guide.pdf",
-  "src": "https://www.dauniv.ac.in/frontassets/syllabus/M.Com.IIIIII&IV201617.pdf"
- },
- {
-  "course": "MCOM",
-  "stream": "",
-  "subject": "International Marketing",
-  "order": 404,
-  "title": "एम.कॉम., चतुर्थ सेमेस्टर — प्रश्नपत्र IV (D-404): अंतर्राष्ट्रीय विपणन (International Marketing)",
-  "path": "mcom/international-marketing/mcom-sem4-paper4-d404-international-marketing-guide.pdf",
-  "src": "https://www.dauniv.ac.in/frontassets/syllabus/M.Com.IIIIII&IV201617.pdf"
- },
- {
-  "course": "BCOM",
-  "stream": "",
-  "subject": "Financial Accounting",
-  "title": "बी.कॉम. प्रथम वर्ष — वित्तीय लेखांकन (Financial Accounting, Core): अध्ययन-सामग्री",
-  "path": "bcom/financial-accounting/bcom-1year-financial-accounting-core-guide.pdf",
-  "src": "https://www.rccmindore.com/wp-content/uploads/2025/10/Financial-Accounting-B.com-1st-year-2025-Unit-I-or-II.pdf",
-  "order": 101
- },
- {
-  "course": "BCOM",
-  "stream": "",
-  "subject": "Business Organization and Communication",
-  "title": "बी.कॉम. प्रथम वर्ष — व्यावसायिक संगठन एवं संप्रेषण (Business Organization and Communication, Core): अध्ययन-सामग्री",
-  "path": "bcom/business-organization-and-communication/bcom-1year-business-organization-and-communication-core-guide.pdf",
-  "src": "https://www.rccmindore.com/wp-content/uploads/2026/04/Business-Organization-and-Communication-B.Com-I-Year1.pdf",
-  "order": 102
- },
- {
-  "course": "BCOM",
-  "stream": "",
-  "subject": "Cost Accounting",
-  "title": "बी.कॉम. प्रथम वर्ष — लागत लेखांकन (Cost Accounting, Core): अध्ययन-सामग्री",
-  "path": "bcom/cost-accounting/bcom-1year-cost-accounting-core-guide.pdf",
-  "src": "https://www.rccmindore.com/wp-content/uploads/2026/04/Cost-Accounting-B.Com-I-Year.pdf",
-  "order": 103
- },
- {
-  "course": "BCOM",
-  "stream": "",
-  "subject": "Business Economics",
-  "title": "बी.कॉम. प्रथम वर्ष — व्यावसायिक अर्थशास्त्र (Business Economics, Core): अध्ययन-सामग्री",
-  "path": "bcom/business-economics/bcom-1year-business-economics-core-guide.pdf",
-  "src": "https://www.rccmindore.com/wp-content/uploads/2021/11/Business_Economics.pdf",
-  "order": 104
- },
- {
-  "course": "BCOM",
-  "stream": "",
-  "subject": "Indian Economy",
-  "title": "बी.कॉम. / बी.कॉम. (ऑनर्स) प्रथम वर्ष — भारतीय अर्थव्यवस्था (Indian Economy, Core): अध्ययन-सामग्री",
-  "path": "bcom/indian-economy/bcom-1year-indian-economy-core-guide.pdf",
-  "src": "https://www.rccmindore.com/wp-content/uploads/2025/10/NEW-Indian-Eco-BCom-I-Year.pdf",
-  "order": 105
- },
- {
-  "course": "BCOM",
-  "stream": "",
-  "subject": "Business Mathematics",
-  "title": "बी.कॉम. प्रथम वर्ष — व्यावसायिक गणित (Business Mathematics, Core): अध्ययन-सामग्री",
-  "path": "bcom/business-mathematics/bcom-1year-business-mathematics-core-guide.pdf",
-  "src": "https://www.rccmindore.com/wp-content/uploads/2023/02/Business-Mathematics-1.pdf",
-  "order": 106
- },
- {
-  "course": "BCOM",
-  "stream": "",
-  "subject": "Business Regulatory Framework",
-  "title": "बी.कॉम. प्रथम वर्ष — व्यावसायिक नियामक ढाँचा (Business Regulatory Framework, Core; जिसे \"बिजनेस लॉ\" भी कहा जाता है): अध्ययन-सामग्री",
-  "path": "bcom/business-regulatory-framework/bcom-1year-business-regulatory-framework-core-guide.pdf",
-  "src": "https://www.rccmindore.com/wp-content/uploads/2025/01/Business-Regulatory-Framework.pdf",
-  "order": 107
- },
- {
-  "course": "BCOM",
-  "stream": "",
-  "subject": "Advertising",
-  "title": "बी.कॉम. प्रथम सेमेस्टर — विज्ञापन, विक्रय एवं विक्रय प्रबंधन (Advertising, Vocational Option): अध्ययन-सामग्री",
-  "path": "bcom/advertising/bcom-sem1-advertising-vocational-guide.pdf",
-  "src": "https://www.dauniv.ac.in/frontassets/syllabus/B.ComSyllabus2014.pdf",
-  "order": 101
- },
- {
-  "course": "BCOM",
-  "stream": "",
-  "subject": "Life Insurance",
-  "title": "बी.कॉम. प्रथम सेमेस्टर — जीवन बीमा (Life Insurance, Vocational Option): अध्ययन-सामग्री",
-  "path": "bcom/life-insurance/bcom-sem1-life-insurance-vocational-guide.pdf",
-  "src": "https://www.dauniv.ac.in/frontassets/syllabus/B.ComSyllabus2014.pdf",
-  "order": 102
- },
- {
-  "course": "BCOM",
-  "stream": "",
-  "subject": "General Insurance",
-  "title": "बी.कॉम. द्वितीय सेमेस्टर — सामान्य बीमा (General Insurance, Vocational Option): अध्ययन-सामग्री",
-  "path": "bcom/general-insurance/bcom-sem2-general-insurance-vocational-guide.pdf",
-  "src": "https://www.dauniv.ac.in/frontassets/syllabus/B.ComSyllabus2014.pdf",
-  "order": 103
- },
- {
-  "course": "BCOM",
-  "stream": "",
-  "subject": "Computer Application",
-  "title": "बी.कॉम. प्रथम सेमेस्टर — कम्प्यूटर एप्लीकेशन (Computer Application, Vocational Option): अध्ययन-सामग्री",
-  "path": "bcom/computer-application/bcom-sem1-computer-application-vocational-guide.pdf",
-  "src": "https://www.dauniv.ac.in/frontassets/syllabus/B.ComSyllabus2014.pdf",
-  "order": 101
- },
- {
-  "course": "BCOM",
-  "stream": "",
-  "subject": "Computer Application",
-  "title": "बी.कॉम. द्वितीय सेमेस्टर — कम्प्यूटर एप्लीकेशन: सूचना तकनीक तथा इंटरनेट ई-कॉमर्स (Computer Application, Vocational Option): अध्ययन-सामग्री",
-  "path": "bcom/computer-application-sem2/bcom-sem2-computer-application-it-ecommerce-vocational-guide.pdf",
-  "src": "https://www.dauniv.ac.in/frontassets/syllabus/B.ComSyllabus2014.pdf",
-  "order": 102
- },
- {
-  "course": "BCOM",
-  "stream": "",
-  "subject": "Foreign Trade",
-  "title": "बी.कॉम. प्रथम सेमेस्टर — विदेश व्यापार (Foreign Trade, Vocational Option): अध्ययन-सामग्री",
-  "path": "bcom/foreign-trade/bcom-sem1-foreign-trade-vocational-guide.pdf",
-  "src": "https://www.dauniv.ac.in/frontassets/syllabus/B.ComSyllabus2014.pdf",
-  "order": 101
- },
- {
-  "course": "BCOM",
-  "stream": "",
-  "subject": "Foreign Trade",
-  "title": "बी.कॉम. द्वितीय सेमेस्टर — भारत का विदेशी व्यापार (Indian Foreign Trade, Vocational Option): अध्ययन-सामग्री",
-  "path": "bcom/indian-foreign-trade/bcom-sem2-indian-foreign-trade-vocational-guide.pdf",
-  "src": "https://www.dauniv.ac.in/frontassets/syllabus/B.ComSyllabus2014.pdf",
-  "order": 102
- },
- {
-  "course": "BCOM",
-  "stream": "",
-  "subject": "Marketing Communication",
-  "title": "बी.कॉम. द्वितीय सेमेस्टर — विपणन संप्रेषण (Marketing Communication, Vocational Option): अध्ययन-सामग्री",
-  "path": "bcom/marketing-communication/bcom-sem2-marketing-communication-vocational-guide.pdf",
-  "src": "https://www.dauniv.ac.in/frontassets/syllabus/B.ComSyllabus2014.pdf",
-  "order": 101
- },
- {
-  "course": "BCOM",
-  "stream": "",
-  "subject": "Tax Procedure and Practice",
-  "title": "बी.कॉम. प्रथम सेमेस्टर — टैक्स प्रोसीजर एण्ड प्रैक्टिस (एम.पी. वैट एवं सेंट्रल सेल्स टैक्स), 2014-15 पाठ्यक्रम (वोकेशनल विकल्प): अध्ययन-सामग्री",
-  "path": "bcom/tax-procedure/bcom-sem1-tax-procedure-mp-vat-cst-vocational-guide.pdf",
-  "src": "https://www.dauniv.ac.in/frontassets/syllabus/B.ComSyllabus2014.pdf",
-  "order": 101
- },
- {
-  "course": "BCOM",
-  "stream": "",
-  "subject": "Office Management and Secretarial Practice",
-  "title": "बी.कॉम. प्रथम सेमेस्टर — कार्यालय प्रबंध एवं सचिवीय पद्धति: कार्यालय व्यवहार एवं सम्प्रेषण, 2014-15 पाठ्यक्रम (वोकेशनल विकल्प): अध्ययन-सामग्री",
-  "path": "bcom/office-practice-communication/bcom-sem1-office-practice-and-communication-vocational-guide.pdf",
-  "src": "https://www.dauniv.ac.in/frontassets/syllabus/B.ComSyllabus2014.pdf",
-  "order": 101
- },
- {
-  "course": "BSC",
-  "stream": "",
-  "subject": "Biochemistry",
-  "title": "बी.एस-सी. प्रथम सेमेस्टर — बायोकेमिस्ट्री: बायोमॉलिक्यूल्स (2015-2018 पाठ्यक्रम): अध्ययन-सामग्री",
-  "path": "bsc/biochemistry-sem1-biomolecules/bsc-sem1-biochemistry-biomolecules-guide.pdf",
-  "src": "https://www.dauniv.ac.in/frontassets/syllabus/B.Sc.BiochemistrySem.pdf",
-  "order": 101
- },
- {
-  "course": "BSC",
-  "stream": "",
-  "subject": "Physics (Honours)",
-  "title": "बी.एस-सी. (ऑनर्स) भौतिकी, सेमेस्टर 1 — एन.ई.पी. 2020, सत्र 2024-28: DSC I यांत्रिकी (Mechanics): अध्ययन-सामग्री",
-  "path": "bsc/hons-physics-sem1-mechanics/bsc-hons-physics-sem1-mechanics-guide.pdf",
-  "src": "https://physics.dauniv.ac.in/files/BSc%20Hons%20Physics%202024-2028.pdf",
-  "order": 101
- },
- {
-  "course": "BSC",
-  "stream": "",
-  "subject": "Physics (Honours)",
-  "title": "बी.एस-सी. (ऑनर्स) भौतिकी, सेमेस्टर 2 — एन.ई.पी. 2020, सत्र 2024-28: DSC II विद्युत एवं चुम्बकत्व (Electricity and Magnetism): अध्ययन-सामग्री",
-  "path": "bsc/hons-physics-sem2-electricity-magnetism/bsc-hons-physics-sem2-electricity-magnetism-guide.pdf",
-  "src": "https://physics.dauniv.ac.in/files/BSc%20Hons%20Physics%202024-2028.pdf",
-  "order": 102
- },
- {
-  "course": "BSC",
-  "stream": "",
-  "subject": "Physics (Honours)",
-  "title": "बी.एस-सी. (ऑनर्स) भौतिकी, सेमेस्टर 3 — एन.ई.पी. 2020, सत्र 2024-28: DSC III तापीय भौतिकी (Thermal Physics): अध्ययन-सामग्री",
-  "path": "bsc/hons-physics-sem3-thermal-physics/bsc-hons-physics-sem3-thermal-physics-guide.pdf",
-  "src": "https://physics.dauniv.ac.in/files/BSc%20Hons%20Physics%202024-2028.pdf",
-  "order": 103
- },
- {
-  "course": "BSC",
-  "stream": "",
-  "subject": "Physics (Honours)",
-  "title": "बी.एस-सी. (ऑनर्स) भौतिकी, सेमेस्टर 4 — एन.ई.पी. 2020, सत्र 2024-28: DSC IV एनालॉग प्रणालियाँ एवं अनुप्रयोग (Analog Systems and Applications): अध्ययन-सामग्री",
-  "path": "bsc/hons-physics-sem4-analog-systems/bsc-hons-physics-sem4-analog-systems-guide.pdf",
-  "src": "https://physics.dauniv.ac.in/files/BSc%20Hons%20Physics%202024-2028.pdf",
-  "order": 104
- },
- {
-  "course": "BSC",
-  "stream": "",
-  "subject": "Physics (Honours)",
-  "title": "बी.एस-सी. (ऑनर्स) भौतिकी, सेमेस्टर 5 — एन.ई.पी. 2020, सत्र 2024-28: DSC V विद्युत-चुम्बकीय सिद्धांत (Electromagnetic Theory): अध्ययन-सामग्री",
-  "path": "bsc/hons-physics-sem5-electromagnetic-theory/bsc-hons-physics-sem5-electromagnetic-theory-guide.pdf",
-  "src": "https://physics.dauniv.ac.in/files/BSc%20Hons%20Physics%202024-2028.pdf",
-  "order": 105
- },
- {
-  "course": "BSC",
-  "stream": "",
-  "subject": "Physics (Honours)",
-  "title": "बी.एस-सी. (ऑनर्स) भौतिकी, सेमेस्टर 6 — एन.ई.पी. 2020, सत्र 2024-28: DSC VI आधुनिक भौतिकी के तत्व (Elements of Modern Physics): अध्ययन-सामग्री",
-  "path": "bsc/hons-physics-sem6-elements-modern-physics/bsc-hons-physics-sem6-elements-modern-physics-guide.pdf",
-  "src": "https://physics.dauniv.ac.in/files/BSc%20Hons%20Physics%202024-2028.pdf",
-  "order": 106
- },
- {
-  "course": "BSC",
-  "stream": "",
-  "subject": "Physics (Honours)",
-  "title": "बी.एस-सी. (ऑनर्स) भौतिकी, सेमेस्टर 7 — एन.ई.पी. 2020, सत्र 2024-28: DSC VII गणितीय भौतिकी — सम्मिश्र विश्लेषण एवं समाकल रूपांतरण (Mathematical Physics): अध्ययन-सामग्री",
-  "path": "bsc/hons-physics-sem7-mathematical-physics/bsc-hons-physics-sem7-mathematical-physics-guide.pdf",
-  "src": "https://physics.dauniv.ac.in/files/BSc%20Hons%20Physics%202024-2028.pdf",
-  "order": 107
- },
- {
-  "course": "BSC",
-  "stream": "",
-  "subject": "Physics (Honours)",
-  "title": "बी.एस-सी. (ऑनर्स) भौतिकी, सेमेस्टर 8 — एन.ई.पी. 2020, सत्र 2024-28: DSC VIII क्वांटम यांत्रिकी एवं अनुप्रयोग (Quantum Mechanics and Applications): अध्ययन-सामग्री",
-  "path": "bsc/hons-physics-sem8-quantum-mechanics/bsc-hons-physics-sem8-quantum-mechanics-guide.pdf",
-  "src": "https://physics.dauniv.ac.in/files/BSc%20Hons%20Physics%202024-2028.pdf",
-  "order": 108
- },
- {
-  "course": "MSC",
-  "stream": "",
-  "subject": "Physics",
-  "title": "एम.एस-सी. भौतिकी, सेमेस्टर 1 (सत्र 2026-27, एक वर्षीय कार्यक्रम) — PHY-501 ठोस अवस्था भौतिकी (Solid State Physics): अध्ययन-सामग्री",
-  "path": "msc/physics-sem1-phy501-solid-state/msc-physics-sem1-phy501-solid-state-guide.pdf",
-  "src": "https://physics.dauniv.ac.in/files/MSc_Physics_Syllabus_2026-27_1_Year.pdf",
-  "order": 101
- },
- {
-  "course": "MSC",
-  "stream": "",
-  "subject": "Physics",
-  "title": "एम.एस-सी. भौतिकी, सेमेस्टर 1 (सत्र 2026-27) — PHY-503 परमाणु, आण्विक एवं लेज़र भौतिकी (Atomic, Molecular and Laser Physics): अध्ययन-सामग्री",
-  "path": "msc/physics-sem1-phy503-atomic-molecular-laser/msc-physics-sem1-phy503-atomic-molecular-laser-guide.pdf",
-  "src": "https://physics.dauniv.ac.in/files/MSc_Physics_Syllabus_2026-27_1_Year.pdf",
-  "order": 102
- },
- {
-  "course": "MSC",
-  "stream": "",
-  "subject": "Physics",
-  "title": "एम.एस-सी. भौतिकी, सेमेस्टर 1 (सत्र 2026-27) — PHY-505 क्वांटम यांत्रिकी एवं नाभिकीय भौतिकी (Quantum Mechanics and Nuclear Physics): अध्ययन-सामग्री",
-  "path": "msc/physics-sem1-phy505-quantum-mechanics-nuclear/msc-physics-sem1-phy505-quantum-mechanics-nuclear-guide.pdf",
-  "src": "https://physics.dauniv.ac.in/files/MSc_Physics_Syllabus_2026-27_1_Year.pdf",
-  "order": 103
- },
- {
-  "course": "MSC",
-  "stream": "",
-  "subject": "Physics",
-  "title": "एम.एस-सी. भौतिकी, सेमेस्टर 2 (सत्र 2026-27) — PHY-510 डिजिटल इलेक्ट्रॉनिक्स एवं कम्प्यूटेशनल विधियाँ (Digital Electronics and Computational Methods): अध्ययन-सामग्री",
-  "path": "msc/physics-sem2-phy510-digital-electronics/msc-physics-sem2-phy510-digital-electronics-computational-methods-guide.pdf",
-  "src": "https://physics.dauniv.ac.in/files/MSc_Physics_Syllabus_2026-27_1_Year.pdf",
-  "order": 201
- },
- {
-  "course": "MSC",
-  "stream": "",
-  "subject": "Physics",
-  "title": "एम.एस-सी. भौतिकी, सेमेस्टर 2 (सत्र 2026-27) — PHY-512 पदार्थ भौतिकी एवं नैनोविज्ञान (Materials Physics and Nanoscience): अध्ययन-सामग्री",
-  "path": "msc/physics-sem2-phy512-materials-physics-nanoscience/msc-physics-sem2-phy512-materials-physics-nanoscience-guide.pdf",
-  "src": "https://physics.dauniv.ac.in/files/MSc_Physics_Syllabus_2026-27_1_Year.pdf",
-  "order": 202
- },
- {
-  "course": "MSC",
-  "stream": "",
-  "subject": "Physics",
-  "title": "एम.एस-सी. भौतिकी, सेमेस्टर 2 (सत्र 2026-27) — PHY-514 प्लाज़्मा भौतिकी (Plasma Physics): अध्ययन-सामग्री",
-  "path": "msc/physics-sem2-phy514-plasma-physics/msc-physics-sem2-phy514-plasma-physics-guide.pdf",
-  "src": "https://physics.dauniv.ac.in/files/MSc_Physics_Syllabus_2026-27_1_Year.pdf",
-  "order": 203
- },
- {
-  "course": "MSC",
-  "stream": "",
-  "subject": "Physics",
-  "title": "एम.एस-सी. भौतिकी, सेमेस्टर 2 (सत्र 2026-27) — PHY-518 पाइथन से संख्यात्मक विधियाँ (Numerical Methods using Python), VAC/EESC 2 क्रेडिट: अध्ययन-सामग्री",
-  "path": "msc/physics-sem2-phy518-numerical-methods-python/msc-physics-sem2-phy518-numerical-methods-python-guide.pdf",
-  "src": "https://physics.dauniv.ac.in/files/MSc_Physics_Syllabus_2026-27_1_Year.pdf",
-  "order": 204
- },
- {
-  "course": "MSC",
-  "stream": "",
-  "subject": "Biochemistry",
-  "title": "एम.एस-सी. बायोकेमिस्ट्री, सेमेस्टर 1 (सत्र 2025-26, दो वर्षीय पी.जी. कार्यक्रम) — CC-11 जैव-अणु एवं कोशिका जीवविज्ञान (Biomolecules and Cell Biology): अध्ययन-सामग्री",
-  "path": "msc/biochemistry-sem1-cc11-biomolecules-cell-biology/msc-biochemistry-sem1-cc11-biomolecules-cell-biology-guide.pdf",
-  "src": "https://www.dauniv.ac.in/public/frontassets/syllabus/M.Sc.-Biochemistry-2-Year.pdf",
-  "order": 101
- },
- {
-  "course": "MA",
-  "stream": "",
-  "subject": "History",
-  "title": "एम.ए. इतिहास — मूल्य वर्धित पाठ्यक्रम (Value Added Course, VAC), सेमेस्टर II एवं IV (सत्र 2025-26) — संवैधानिक, मानवीय एवं नैतिक मूल्य (Constitutional Human and Moral Values), 2 क्रेडिट: अध्ययन-सामग्री",
-  "path": "ma/history/vac-constitutional-human-moral-values/ma-history-vac-constitutional-human-moral-values-guide.pdf",
-  "src": "https://www.dauniv.ac.in/public/frontassets/syllabus/MA-History-II-IV-Semester.pdf",
-  "order": 208
- },
- {
-  "course": "MSC",
-  "stream": "",
-  "subject": "Biochemistry",
-  "title": "एम.एस-सी. बायोकेमिस्ट्री, सेमेस्टर 2 (सत्र 2025-26, दो वर्षीय पी.जी. कार्यक्रम) — CC-21 एडवांस्ड इंटरमीडियरी मेटाबोलिज्म (Advanced Intermediary Metabolism): अध्ययन-सामग्री",
-  "path": "msc/biochemistry-sem2-cc21-advanced-intermediary-metabolism/msc-biochemistry-sem2-cc21-advanced-intermediary-metabolism-guide.pdf",
-  "src": "https://www.dauniv.ac.in/public/frontassets/syllabus/M.Sc.-Biochemistry-2-Year.pdf",
-  "order": 201
- },
- {
-  "course": "MSC",
-  "stream": "",
-  "subject": "Biochemistry",
-  "title": "एम.एस-सी. बायोकेमिस्ट्री, सेमेस्टर 2 (सत्र 2025-26) — PC-21 एडवांस्ड इंटरमीडियरी मेटाबोलिज्म प्रैक्टिकल (Advanced Intermediary Metabolism Practical), प्रायोगिक पत्र: अध्ययन-सामग्री",
-  "path": "msc/biochemistry-sem2-pc21-advanced-intermediary-metabolism-practical/msc-biochemistry-sem2-pc21-advanced-intermediary-metabolism-practical-guide.pdf",
-  "src": "https://www.dauniv.ac.in/public/frontassets/syllabus/M.Sc.-Biochemistry-2-Year.pdf",
-  "order": 202
- },
- {
-  "course": "MSC",
-  "stream": "",
-  "subject": "Biochemistry",
-  "title": "एम.एस-सी. बायोकेमिस्ट्री, सेमेस्टर 2 (सत्र 2025-26, दो वर्षीय पी.जी. कार्यक्रम) — CC-22 न्यूट्रिशनल एंड क्लिनिकल बायोकेमिस्ट्री (Nutritional and Clinical Biochemistry): अध्ययन-सामग्री",
-  "path": "msc/biochemistry-sem2-cc22-nutritional-clinical-biochemistry/msc-biochemistry-sem2-cc22-nutritional-clinical-biochemistry-guide.pdf",
-  "src": "https://www.dauniv.ac.in/public/frontassets/syllabus/M.Sc.-Biochemistry-2-Year.pdf",
-  "order": 203
- },
- {
-  "course": "MSC",
-  "stream": "",
-  "subject": "Biochemistry",
-  "title": "एम.एस-सी. बायोकेमिस्ट्री, सेमेस्टर 2 (सत्र 2025-26) — PC-22 न्यूट्रिशनल एंड क्लिनिकल बायोकेमिस्ट्री प्रैक्टिकल (Nutritional and Clinical Biochemistry Practical), प्रायोगिक पत्र: अध्ययन-सामग्री",
-  "path": "msc/biochemistry-sem2-pc22-nutritional-clinical-biochemistry-practical/msc-biochemistry-sem2-pc22-nutritional-clinical-biochemistry-practical-guide.pdf",
-  "src": "https://www.dauniv.ac.in/public/frontassets/syllabus/M.Sc.-Biochemistry-2-Year.pdf",
-  "order": 204
- },
- {
-  "course": "MSC",
-  "stream": "",
-  "subject": "Biochemistry",
-  "title": "एम.एस-सी. बायोकेमिस्ट्री, सेमेस्टर 3 (सत्र 2025-26, दो वर्षीय पी.जी. कार्यक्रम) — CC-31 कॉन्सेप्ट्स इन फिज़ियोलॉजी एंड इम्युनोलॉजी (Concepts in Physiology and Immunology): अध्ययन-सामग्री",
-  "path": "msc/biochemistry-sem3-cc31-concepts-physiology-immunology/msc-biochemistry-sem3-cc31-concepts-physiology-immunology-guide.pdf",
-  "src": "https://www.dauniv.ac.in/public/frontassets/syllabus/M.Sc.-Biochemistry-2-Year.pdf",
-  "order": 301
- },
- {
-  "course": "MSC",
-  "stream": "",
-  "subject": "Biochemistry",
-  "title": "एम.एस-सी. बायोकेमिस्ट्री, सेमेस्टर 3 (सत्र 2025-26) — PC-31 कॉन्सेप्ट्स इन फिज़ियोलॉजी एंड इम्युनोलॉजी प्रैक्टिकल (Concepts in Physiology and Immunology Practical), प्रायोगिक पत्र: अध्ययन-सामग्री",
-  "path": "msc/biochemistry-sem3-pc31-concepts-physiology-immunology-practical/msc-biochemistry-sem3-pc31-concepts-physiology-immunology-practical-guide.pdf",
-  "src": "https://www.dauniv.ac.in/public/frontassets/syllabus/M.Sc.-Biochemistry-2-Year.pdf",
-  "order": 302
- },
- {
-  "course": "MSC",
-  "stream": "",
-  "subject": "Biochemistry",
-  "title": "एम.एस-सी. बायोकेमिस्ट्री, सेमेस्टर 3 (सत्र 2025-26, दो वर्षीय पी.जी. कार्यक्रम) — CC-32 माइक्रोबियल बायोकेमिस्ट्री एंड एंजाइमोलॉजी (Microbial Biochemistry and Enzymology): अध्ययन-सामग्री",
-  "path": "study/msc/biochemistry-sem3-cc32-microbial-biochemistry-enzymology/msc-biochemistry-sem3-cc32-microbial-biochemistry-enzymology-guide.pdf",
-  "src": "https://www.dauniv.ac.in/public/frontassets/syllabus/M.Sc.-Biochemistry-2-Year.pdf",
-  "order": 302
- },
- {
-  "course": "MSC",
-  "stream": "",
-  "subject": "Biochemistry",
-  "title": "एम.एस-सी. बायोकेमिस्ट्री, सेमेस्टर 3 (सत्र 2025-26) — PC-32 माइक्रोबियल बायोकेमिस्ट्री एंड एंजाइमोलॉजी प्रैक्टिकल (Microbial Biochemistry and Enzymology Practical), प्रायोगिक पत्र: अध्ययन-सामग्री",
-  "path": "study/msc/biochemistry-sem3-pc32-microbial-biochemistry-enzymology-practical/msc-biochemistry-sem3-pc32-microbial-biochemistry-enzymology-practical-guide.pdf",
-  "src": "https://www.dauniv.ac.in/public/frontassets/syllabus/M.Sc.-Biochemistry-2-Year.pdf",
-  "order": 303
- },
- {
-  "course": "MSC",
-  "stream": "",
-  "subject": "Biochemistry",
-  "title": "एम.एस-सी. बायोकेमिस्ट्री, सेमेस्टर 4 (सत्र 2025-26, दो वर्षीय पी.जी. कार्यक्रम) — CC-41 प्रिंसिपल्स ऑफ़ मॉलिक्युलर बायोलॉजी एंड जेनेटिक्स (Principles of Molecular Biology and Genetics): अध्ययन-सामग्री",
-  "path": "study/msc/biochemistry-sem4-cc41-molecular-biology-genetics/msc-biochemistry-sem4-cc41-molecular-biology-genetics-guide.pdf",
-  "src": "https://www.dauniv.ac.in/public/frontassets/syllabus/M.Sc.-Biochemistry-2-Year.pdf",
-  "order": 401
- },
- {
-  "course": "MSC",
-  "stream": "",
-  "subject": "Biochemistry",
-  "title": "एम.एस-सी. बायोकेमिस्ट्री, सेमेस्टर 4 (सत्र 2025-26) — PC-41 प्रिंसिपल्स ऑफ़ मॉलिक्युलर बायोलॉजी एंड जेनेटिक्स प्रैक्टिकल (Principles of Molecular Biology and Genetics Practical), प्रायोगिक पत्र: अध्ययन-सामग्री",
-  "path": "study/msc/biochemistry-sem4-pc41-molecular-biology-genetics-practical/msc-biochemistry-sem4-pc41-molecular-biology-genetics-practical-guide.pdf",
-  "src": "https://www.dauniv.ac.in/public/frontassets/syllabus/M.Sc.-Biochemistry-2-Year.pdf",
-  "order": 402
- },
- {
-  "course": "MSC",
-  "stream": "",
-  "subject": "Biochemistry",
-  "title": "एम.एस-सी. बायोकेमिस्ट्री, सेमेस्टर 4 (सत्र 2025-26, दो वर्षीय पी.जी. कार्यक्रम) — CC-42 बायोटेक्नोलॉजी एंड प्लांट बायोकेमिस्ट्री (Biotechnology and Plant Biochemistry): अध्ययन-सामग्री",
-  "path": "study/msc/biochemistry-sem4-cc42-biotechnology-plant-biochemistry/msc-biochemistry-sem4-cc42-biotechnology-plant-biochemistry-guide.pdf",
-  "src": "https://www.dauniv.ac.in/public/frontassets/syllabus/M.Sc.-Biochemistry-2-Year.pdf",
-  "order": 403
- }
+  {
+    "course": "MA",
+    "stream": "",
+    "subject": "History",
+    "title": "एम.ए. इतिहास, प्रथम सेमेस्टर — प्रश्नपत्र I: इतिहास-लेखन, अवधारणाएँ, प्रणालियाँ एवं उपकरण",
+    "path": "ma/history/ma-history-sem1-paper1-historiography-guide.pdf",
+    "src": "https://www.dauniv.ac.in/frontassets/syllabus/MAHistoryI&II&III&IVSemester2015.pdf",
+    "order": 101
+  },
+  {
+    "course": "MA",
+    "stream": "",
+    "subject": "History",
+    "title": "एम.ए. इतिहास, प्रथम सेमेस्टर — प्रश्नपत्र II: बीसवीं सदी का विश्व",
+    "path": "ma/history/ma-history-sem1-paper2-twentieth-century-world-guide.pdf",
+    "src": "https://www.dauniv.ac.in/frontassets/syllabus/MAHistoryI&II&III&IVSemester2015.pdf",
+    "order": 102
+  },
+  {
+    "course": "MA",
+    "stream": "",
+    "subject": "History",
+    "title": "एम.ए. इतिहास, प्रथम सेमेस्टर — प्रश्नपत्र III (समूह अ): प्राचीन भारत का इतिहास, आरंभ से 650 ई. तक",
+    "path": "ma/history/ma-history-sem1-paper3a-ancient-india-guide.pdf",
+    "src": "https://www.dauniv.ac.in/frontassets/syllabus/MAHistoryI&II&III&IVSemester2015.pdf",
+    "order": 103
+  },
+  {
+    "course": "MA",
+    "stream": "",
+    "subject": "History",
+    "title": "एम.ए. इतिहास, प्रथम सेमेस्टर — प्रश्नपत्र III (समूह ब): मध्यकालीन भारत, राजनीति और अर्थव्यवस्था 1200-1750 ई.",
+    "path": "ma/history/ma-history-sem1-paper3b-medieval-india-guide.pdf",
+    "src": "https://www.dauniv.ac.in/frontassets/syllabus/MAHistoryI&II&III&IVSemester2015.pdf",
+    "order": 104
+  },
+  {
+    "course": "MA",
+    "stream": "",
+    "subject": "History",
+    "title": "एम.ए. इतिहास, प्रथम सेमेस्टर — प्रश्नपत्र III (समूह स): आधुनिक भारत, 1757-1857 ई.",
+    "path": "ma/history/ma-history-sem1-paper3c-modern-india-guide.pdf",
+    "src": "https://www.dauniv.ac.in/frontassets/syllabus/MAHistoryI&II&III&IVSemester2015.pdf",
+    "order": 105
+  },
+  {
+    "course": "MA",
+    "stream": "",
+    "subject": "History",
+    "title": "एम.ए. इतिहास, प्रथम सेमेस्टर — प्रश्नपत्र IV (वैकल्पिक 1): विश्व इतिहास, 18वीं और 19वीं सदी",
+    "path": "ma/history/ma-history-sem1-paper4-opt1-world-history-guide.pdf",
+    "src": "https://www.dauniv.ac.in/frontassets/syllabus/MAHistoryI&II&III&IVSemester2015.pdf",
+    "order": 106
+  },
+  {
+    "course": "MA",
+    "stream": "",
+    "subject": "History",
+    "title": "एम.ए. इतिहास, प्रथम सेमेस्टर — प्रश्नपत्र IV (वैकल्पिक 2): भारत का स्थापत्य इतिहास",
+    "path": "ma/history/ma-history-sem1-paper4-opt2-architecture-guide.pdf",
+    "src": "https://www.dauniv.ac.in/frontassets/syllabus/MAHistoryI&II&III&IVSemester2015.pdf",
+    "order": 107
+  },
+  {
+    "course": "MA",
+    "stream": "",
+    "subject": "History",
+    "order": 201,
+    "title": "एम.ए. इतिहास, द्वितीय सेमेस्टर — प्रश्नपत्र I: इतिहास-लेखन, अवधारणा, प्रणाली एवं उपकरण",
+    "path": "ma/history/ma-history-sem2-paper1-historiography-guide.pdf",
+    "src": "https://www.dauniv.ac.in/frontassets/syllabus/MAHistoryI&II&III&IVSemester2015.pdf"
+  },
+  {
+    "course": "MA",
+    "stream": "",
+    "subject": "History",
+    "order": 202,
+    "title": "एम.ए. इतिहास, द्वितीय सेमेस्टर — प्रश्नपत्र II: बीसवीं सदी का विश्व",
+    "path": "ma/history/ma-history-sem2-paper2-twentieth-century-world-guide.pdf",
+    "src": "https://www.dauniv.ac.in/frontassets/syllabus/MAHistoryI&II&III&IVSemester2015.pdf"
+  },
+  {
+    "course": "MA",
+    "stream": "",
+    "subject": "History",
+    "order": 203,
+    "title": "एम.ए. इतिहास, द्वितीय सेमेस्टर — प्रश्नपत्र III (समूह अ): प्राचीन भारतीय इतिहास",
+    "path": "ma/history/ma-history-sem2-paper3a-ancient-india-guide.pdf",
+    "src": "https://www.dauniv.ac.in/frontassets/syllabus/MAHistoryI&II&III&IVSemester2015.pdf"
+  },
+  {
+    "course": "MA",
+    "stream": "",
+    "subject": "History",
+    "order": 204,
+    "title": "एम.ए. इतिहास, द्वितीय सेमेस्टर — प्रश्नपत्र III (समूह ब): मध्यकालीन भारत, राजनीति और अर्थव्यवस्था 1200-1750 ई.",
+    "path": "ma/history/ma-history-sem2-paper3b-medieval-india-guide.pdf",
+    "src": "https://www.dauniv.ac.in/frontassets/syllabus/MAHistoryI&II&III&IVSemester2015.pdf"
+  },
+  {
+    "course": "MA",
+    "stream": "",
+    "subject": "History",
+    "order": 205,
+    "title": "एम.ए. इतिहास, द्वितीय सेमेस्टर — प्रश्नपत्र III (समूह स): आधुनिक भारत, 1757-1857 ई.",
+    "path": "ma/history/ma-history-sem2-paper3c-modern-india-guide.pdf",
+    "src": "https://www.dauniv.ac.in/frontassets/syllabus/MAHistoryI&II&III&IVSemester2015.pdf"
+  },
+  {
+    "course": "MA",
+    "stream": "",
+    "subject": "History",
+    "order": 206,
+    "title": "एम.ए. इतिहास, द्वितीय सेमेस्टर — प्रश्नपत्र IV (वैकल्पिक 1): विश्व इतिहास, 18वीं और 19वीं सदी",
+    "path": "ma/history/ma-history-sem2-paper4-opt1-world-history-guide.pdf",
+    "src": "https://www.dauniv.ac.in/frontassets/syllabus/MAHistoryI&II&III&IVSemester2015.pdf"
+  },
+  {
+    "course": "MA",
+    "stream": "",
+    "subject": "History",
+    "order": 207,
+    "title": "एम.ए. इतिहास, द्वितीय सेमेस्टर — प्रश्नपत्र IV (वैकल्पिक 2): भारतीय स्थापत्य का इतिहास",
+    "path": "ma/history/ma-history-sem2-paper4-opt2-architecture-guide.pdf",
+    "src": "https://www.dauniv.ac.in/frontassets/syllabus/MAHistoryI&II&III&IVSemester2015.pdf"
+  },
+  {
+    "course": "MCOM",
+    "stream": "",
+    "subject": "Management Concepts",
+    "order": 101,
+    "title": "एम.कॉम., प्रथम सेमेस्टर — प्रश्नपत्र I (A-101): प्रबंध की अवधारणाएँ",
+    "path": "mcom/management-concepts/mcom-sem1-paper1-a101-management-concepts-guide.pdf",
+    "src": "https://www.dauniv.ac.in/frontassets/syllabus/M.Com.IIIIII&IV201617.pdf"
+  },
+  {
+    "course": "MCOM",
+    "stream": "",
+    "subject": "Business Environment",
+    "order": 102,
+    "title": "एम.कॉम., प्रथम सेमेस्टर — प्रश्नपत्र II (A-102): व्यावसायिक पर्यावरण",
+    "path": "mcom/business-environment/mcom-sem1-paper2-a102-business-environment-guide.pdf",
+    "src": "https://www.dauniv.ac.in/frontassets/syllabus/M.Com.IIIIII&IV201617.pdf"
+  },
+  {
+    "course": "MCOM",
+    "stream": "",
+    "subject": "Advanced Accounting",
+    "order": 103,
+    "title": "एम.कॉम., प्रथम सेमेस्टर — प्रश्नपत्र III (A-103): उन्नत लेखांकन",
+    "path": "mcom/advanced-accounting/mcom-sem1-paper3-a103-advanced-accounting-guide.pdf",
+    "src": "https://www.dauniv.ac.in/frontassets/syllabus/M.Com.IIIIII&IV201617.pdf"
+  },
+  {
+    "course": "MCOM",
+    "stream": "",
+    "subject": "Cost Analysis and Control",
+    "order": 104,
+    "title": "एम.कॉम., प्रथम सेमेस्टर — प्रश्नपत्र IV (A-104): लागत विश्लेषण एवं नियंत्रण",
+    "path": "mcom/cost-analysis-and-control/mcom-sem1-paper4-a104-cost-analysis-and-control-guide.pdf",
+    "src": "https://www.dauniv.ac.in/frontassets/syllabus/M.Com.IIIIII&IV201617.pdf"
+  },
+  {
+    "course": "MCOM",
+    "stream": "",
+    "subject": "Corporate Legal Framework",
+    "order": 201,
+    "title": "एम.कॉम., द्वितीय सेमेस्टर — प्रश्नपत्र I (B-201): निगमीय विधिक संरचना",
+    "path": "mcom/corporate-legal-framework/mcom-sem2-paper1-b201-corporate-legal-framework-guide.pdf",
+    "src": "https://www.dauniv.ac.in/frontassets/syllabus/M.Com.IIIIII&IV201617.pdf"
+  },
+  {
+    "course": "MCOM",
+    "stream": "",
+    "subject": "Organizational Behaviour",
+    "order": 202,
+    "title": "एम.कॉम., द्वितीय सेमेस्टर — प्रश्नपत्र II (B-202): समगठनात्मक व्यवहार (Organisational Behaviour)",
+    "path": "mcom/organizational-behaviour/mcom-sem2-paper2-b202-organizational-behaviour-guide.pdf",
+    "src": "https://www.dauniv.ac.in/frontassets/syllabus/M.Com.IIIIII&IV201617.pdf"
+  },
+  {
+    "course": "MCOM",
+    "stream": "",
+    "subject": "Advanced Statistical Analysis",
+    "order": 203,
+    "title": "एम.कॉम., द्वितीय सेमेस्टर — प्रश्नपत्र III (B-203): उच्चतर सांख्यिकीय विश्लेषण (Advanced Statistical Analysis)",
+    "path": "mcom/advanced-statistical-analysis/mcom-sem2-paper3-b203-advanced-statistical-analysis-guide.pdf",
+    "src": "https://www.dauniv.ac.in/frontassets/syllabus/M.Com.IIIIII&IV201617.pdf"
+  },
+  {
+    "course": "MCOM",
+    "stream": "",
+    "subject": "Functional Management",
+    "order": 204,
+    "title": "एम.कॉम., द्वितीय सेमेस्टर — प्रश्नपत्र IV (B-204): कार्यात्मक प्रबंध (Functional Management)",
+    "path": "mcom/functional-management/mcom-sem2-paper4-b204-functional-management-guide.pdf",
+    "src": "https://www.dauniv.ac.in/frontassets/syllabus/M.Com.IIIIII&IV201617.pdf"
+  },
+  {
+    "course": "MCOM",
+    "stream": "",
+    "subject": "Managerial Economics",
+    "order": 301,
+    "title": "एम.कॉम., तृतीय सेमेस्टर — प्रश्नपत्र I (C-301): प्रबंधकीय अर्थशास्त्र (Managerial Economics)",
+    "path": "mcom/managerial-economics/mcom-sem3-paper1-c301-managerial-economics-guide.pdf",
+    "src": "https://www.dauniv.ac.in/frontassets/syllabus/M.Com.IIIIII&IV201617.pdf"
+  },
+  {
+    "course": "MCOM",
+    "stream": "",
+    "subject": "Tax Planning and Management",
+    "order": 302,
+    "title": "एम.कॉम., तृतीय सेमेस्टर — प्रश्नपत्र II (C-302): कर नियोजन एवं प्रबंध (Tax Planning and Management)",
+    "path": "mcom/tax-planning-and-management/mcom-sem3-paper2-c302-tax-planning-and-management-guide.pdf",
+    "src": "https://www.dauniv.ac.in/frontassets/syllabus/M.Com.IIIIII&IV201617.pdf"
+  },
+  {
+    "course": "MCOM",
+    "stream": "",
+    "subject": "Entrepreneurship Skill Development",
+    "order": 303,
+    "title": "एम.कॉम., तृतीय सेमेस्टर — प्रश्नपत्र III (C-303): उद्यमिता कौशल विकास (Entrepreneurship Skill Development)",
+    "path": "mcom/entrepreneurship-skill-development/mcom-sem3-paper3-c303-entrepreneurship-skill-development-guide.pdf",
+    "src": "https://www.dauniv.ac.in/frontassets/syllabus/M.Com.IIIIII&IV201617.pdf"
+  },
+  {
+    "course": "MCOM",
+    "stream": "",
+    "subject": "Accounting for Managerial Decisions",
+    "order": 304,
+    "title": "एम.कॉम., तृतीय सेमेस्टर — प्रश्नपत्र IV (C-304): प्रबंधकीय निर्णयन के लिए लेखांकन (Accounting for Managerial Decisions)",
+    "path": "mcom/accounting-for-managerial-decisions/mcom-sem3-paper4-c304-accounting-for-managerial-decisions-guide.pdf",
+    "src": "https://www.dauniv.ac.in/frontassets/syllabus/M.Com.IIIIII&IV201617.pdf"
+  },
+  {
+    "course": "MCOM",
+    "stream": "",
+    "subject": "Advertising and Sales Management",
+    "order": 401,
+    "title": "एम.कॉम., चतुर्थ सेमेस्टर — प्रश्नपत्र I (D-401): विज्ञापन एवं विक्रय प्रबंध (Advertising and Sales Management)",
+    "path": "mcom/advertising-and-sales-management/mcom-sem4-paper1-d401-advertising-and-sales-management-guide.pdf",
+    "src": "https://www.dauniv.ac.in/frontassets/syllabus/M.Com.IIIIII&IV201617.pdf"
+  },
+  {
+    "course": "MCOM",
+    "stream": "",
+    "subject": "Consumer Behaviour",
+    "order": 402,
+    "title": "एम.कॉम., चतुर्थ सेमेस्टर — प्रश्नपत्र II (D-402): उपभोक्ता व्यवहार (Consumer Behaviour)",
+    "path": "mcom/consumer-behaviour/mcom-sem4-paper2-d402-consumer-behaviour-guide.pdf",
+    "src": "https://www.dauniv.ac.in/frontassets/syllabus/M.Com.IIIIII&IV201617.pdf"
+  },
+  {
+    "course": "MCOM",
+    "stream": "",
+    "subject": "Rural and Agricultural Marketing",
+    "order": 403,
+    "title": "एम.कॉम., चतुर्थ सेमेस्टर — प्रश्नपत्र III (D-403): ग्रामीण एवं कृषि विपणन (Rural & Agricultural Marketing)",
+    "path": "mcom/rural-and-agricultural-marketing/mcom-sem4-paper3-d403-rural-and-agricultural-marketing-guide.pdf",
+    "src": "https://www.dauniv.ac.in/frontassets/syllabus/M.Com.IIIIII&IV201617.pdf"
+  },
+  {
+    "course": "MCOM",
+    "stream": "",
+    "subject": "International Marketing",
+    "order": 404,
+    "title": "एम.कॉम., चतुर्थ सेमेस्टर — प्रश्नपत्र IV (D-404): अंतर्राष्ट्रीय विपणन (International Marketing)",
+    "path": "mcom/international-marketing/mcom-sem4-paper4-d404-international-marketing-guide.pdf",
+    "src": "https://www.dauniv.ac.in/frontassets/syllabus/M.Com.IIIIII&IV201617.pdf"
+  },
+  {
+    "course": "BCOM",
+    "stream": "",
+    "subject": "Financial Accounting",
+    "title": "बी.कॉम. प्रथम वर्ष — वित्तीय लेखांकन (Financial Accounting, Core): अध्ययन-सामग्री",
+    "path": "bcom/financial-accounting/bcom-1year-financial-accounting-core-guide.pdf",
+    "src": "https://www.rccmindore.com/wp-content/uploads/2025/10/Financial-Accounting-B.com-1st-year-2025-Unit-I-or-II.pdf",
+    "order": 101
+  },
+  {
+    "course": "BCOM",
+    "stream": "",
+    "subject": "Business Organization and Communication",
+    "title": "बी.कॉम. प्रथम वर्ष — व्यावसायिक संगठन एवं संप्रेषण (Business Organization and Communication, Core): अध्ययन-सामग्री",
+    "path": "bcom/business-organization-and-communication/bcom-1year-business-organization-and-communication-core-guide.pdf",
+    "src": "https://www.rccmindore.com/wp-content/uploads/2026/04/Business-Organization-and-Communication-B.Com-I-Year1.pdf",
+    "order": 102
+  },
+  {
+    "course": "BCOM",
+    "stream": "",
+    "subject": "Cost Accounting",
+    "title": "बी.कॉम. प्रथम वर्ष — लागत लेखांकन (Cost Accounting, Core): अध्ययन-सामग्री",
+    "path": "bcom/cost-accounting/bcom-1year-cost-accounting-core-guide.pdf",
+    "src": "https://www.rccmindore.com/wp-content/uploads/2026/04/Cost-Accounting-B.Com-I-Year.pdf",
+    "order": 103
+  },
+  {
+    "course": "BCOM",
+    "stream": "",
+    "subject": "Business Economics",
+    "title": "बी.कॉम. प्रथम वर्ष — व्यावसायिक अर्थशास्त्र (Business Economics, Core): अध्ययन-सामग्री",
+    "path": "bcom/business-economics/bcom-1year-business-economics-core-guide.pdf",
+    "src": "https://www.rccmindore.com/wp-content/uploads/2021/11/Business_Economics.pdf",
+    "order": 104
+  },
+  {
+    "course": "BCOM",
+    "stream": "",
+    "subject": "Indian Economy",
+    "title": "बी.कॉम. / बी.कॉम. (ऑनर्स) प्रथम वर्ष — भारतीय अर्थव्यवस्था (Indian Economy, Core): अध्ययन-सामग्री",
+    "path": "bcom/indian-economy/bcom-1year-indian-economy-core-guide.pdf",
+    "src": "https://www.rccmindore.com/wp-content/uploads/2025/10/NEW-Indian-Eco-BCom-I-Year.pdf",
+    "order": 105
+  },
+  {
+    "course": "BCOM",
+    "stream": "",
+    "subject": "Business Mathematics",
+    "title": "बी.कॉम. प्रथम वर्ष — व्यावसायिक गणित (Business Mathematics, Core): अध्ययन-सामग्री",
+    "path": "bcom/business-mathematics/bcom-1year-business-mathematics-core-guide.pdf",
+    "src": "https://www.rccmindore.com/wp-content/uploads/2023/02/Business-Mathematics-1.pdf",
+    "order": 106
+  },
+  {
+    "course": "BCOM",
+    "stream": "",
+    "subject": "Business Regulatory Framework",
+    "title": "बी.कॉम. प्रथम वर्ष — व्यावसायिक नियामक ढाँचा (Business Regulatory Framework, Core; जिसे \"बिजनेस लॉ\" भी कहा जाता है): अध्ययन-सामग्री",
+    "path": "bcom/business-regulatory-framework/bcom-1year-business-regulatory-framework-core-guide.pdf",
+    "src": "https://www.rccmindore.com/wp-content/uploads/2025/01/Business-Regulatory-Framework.pdf",
+    "order": 107
+  },
+  {
+    "course": "BCOM",
+    "stream": "",
+    "subject": "Advertising",
+    "title": "बी.कॉम. प्रथम सेमेस्टर — विज्ञापन, विक्रय एवं विक्रय प्रबंधन (Advertising, Vocational Option): अध्ययन-सामग्री",
+    "path": "bcom/advertising/bcom-sem1-advertising-vocational-guide.pdf",
+    "src": "https://www.dauniv.ac.in/frontassets/syllabus/B.ComSyllabus2014.pdf",
+    "order": 101
+  },
+  {
+    "course": "BCOM",
+    "stream": "",
+    "subject": "Life Insurance",
+    "title": "बी.कॉम. प्रथम सेमेस्टर — जीवन बीमा (Life Insurance, Vocational Option): अध्ययन-सामग्री",
+    "path": "bcom/life-insurance/bcom-sem1-life-insurance-vocational-guide.pdf",
+    "src": "https://www.dauniv.ac.in/frontassets/syllabus/B.ComSyllabus2014.pdf",
+    "order": 102
+  },
+  {
+    "course": "BCOM",
+    "stream": "",
+    "subject": "General Insurance",
+    "title": "बी.कॉम. द्वितीय सेमेस्टर — सामान्य बीमा (General Insurance, Vocational Option): अध्ययन-सामग्री",
+    "path": "bcom/general-insurance/bcom-sem2-general-insurance-vocational-guide.pdf",
+    "src": "https://www.dauniv.ac.in/frontassets/syllabus/B.ComSyllabus2014.pdf",
+    "order": 103
+  },
+  {
+    "course": "BCOM",
+    "stream": "",
+    "subject": "Computer Application",
+    "title": "बी.कॉम. प्रथम सेमेस्टर — कम्प्यूटर एप्लीकेशन (Computer Application, Vocational Option): अध्ययन-सामग्री",
+    "path": "bcom/computer-application/bcom-sem1-computer-application-vocational-guide.pdf",
+    "src": "https://www.dauniv.ac.in/frontassets/syllabus/B.ComSyllabus2014.pdf",
+    "order": 101
+  },
+  {
+    "course": "BCOM",
+    "stream": "",
+    "subject": "Computer Application",
+    "title": "बी.कॉम. द्वितीय सेमेस्टर — कम्प्यूटर एप्लीकेशन: सूचना तकनीक तथा इंटरनेट ई-कॉमर्स (Computer Application, Vocational Option): अध्ययन-सामग्री",
+    "path": "bcom/computer-application-sem2/bcom-sem2-computer-application-it-ecommerce-vocational-guide.pdf",
+    "src": "https://www.dauniv.ac.in/frontassets/syllabus/B.ComSyllabus2014.pdf",
+    "order": 102
+  },
+  {
+    "course": "BCOM",
+    "stream": "",
+    "subject": "Foreign Trade",
+    "title": "बी.कॉम. प्रथम सेमेस्टर — विदेश व्यापार (Foreign Trade, Vocational Option): अध्ययन-सामग्री",
+    "path": "bcom/foreign-trade/bcom-sem1-foreign-trade-vocational-guide.pdf",
+    "src": "https://www.dauniv.ac.in/frontassets/syllabus/B.ComSyllabus2014.pdf",
+    "order": 101
+  },
+  {
+    "course": "BCOM",
+    "stream": "",
+    "subject": "Foreign Trade",
+    "title": "बी.कॉम. द्वितीय सेमेस्टर — भारत का विदेशी व्यापार (Indian Foreign Trade, Vocational Option): अध्ययन-सामग्री",
+    "path": "bcom/indian-foreign-trade/bcom-sem2-indian-foreign-trade-vocational-guide.pdf",
+    "src": "https://www.dauniv.ac.in/frontassets/syllabus/B.ComSyllabus2014.pdf",
+    "order": 102
+  },
+  {
+    "course": "BCOM",
+    "stream": "",
+    "subject": "Marketing Communication",
+    "title": "बी.कॉम. द्वितीय सेमेस्टर — विपणन संप्रेषण (Marketing Communication, Vocational Option): अध्ययन-सामग्री",
+    "path": "bcom/marketing-communication/bcom-sem2-marketing-communication-vocational-guide.pdf",
+    "src": "https://www.dauniv.ac.in/frontassets/syllabus/B.ComSyllabus2014.pdf",
+    "order": 101
+  },
+  {
+    "course": "BCOM",
+    "stream": "",
+    "subject": "Tax Procedure and Practice",
+    "title": "बी.कॉम. प्रथम सेमेस्टर — टैक्स प्रोसीजर एण्ड प्रैक्टिस (एम.पी. वैट एवं सेंट्रल सेल्स टैक्स), 2014-15 पाठ्यक्रम (वोकेशनल विकल्प): अध्ययन-सामग्री",
+    "path": "bcom/tax-procedure/bcom-sem1-tax-procedure-mp-vat-cst-vocational-guide.pdf",
+    "src": "https://www.dauniv.ac.in/frontassets/syllabus/B.ComSyllabus2014.pdf",
+    "order": 101
+  },
+  {
+    "course": "BCOM",
+    "stream": "",
+    "subject": "Office Management and Secretarial Practice",
+    "title": "बी.कॉम. प्रथम सेमेस्टर — कार्यालय प्रबंध एवं सचिवीय पद्धति: कार्यालय व्यवहार एवं सम्प्रेषण, 2014-15 पाठ्यक्रम (वोकेशनल विकल्प): अध्ययन-सामग्री",
+    "path": "bcom/office-practice-communication/bcom-sem1-office-practice-and-communication-vocational-guide.pdf",
+    "src": "https://www.dauniv.ac.in/frontassets/syllabus/B.ComSyllabus2014.pdf",
+    "order": 101
+  },
+  {
+    "course": "BSC",
+    "stream": "",
+    "subject": "Biochemistry",
+    "title": "बी.एस-सी. प्रथम सेमेस्टर — बायोकेमिस्ट्री: बायोमॉलिक्यूल्स (2015-2018 पाठ्यक्रम): अध्ययन-सामग्री",
+    "path": "bsc/biochemistry-sem1-biomolecules/bsc-sem1-biochemistry-biomolecules-guide.pdf",
+    "src": "https://www.dauniv.ac.in/frontassets/syllabus/B.Sc.BiochemistrySem.pdf",
+    "order": 101
+  },
+  {
+    "course": "BSC",
+    "stream": "",
+    "subject": "Physics (Honours)",
+    "title": "बी.एस-सी. (ऑनर्स) भौतिकी, सेमेस्टर 1 — एन.ई.पी. 2020, सत्र 2024-28: DSC I यांत्रिकी (Mechanics): अध्ययन-सामग्री",
+    "path": "bsc/hons-physics-sem1-mechanics/bsc-hons-physics-sem1-mechanics-guide.pdf",
+    "src": "https://physics.dauniv.ac.in/files/BSc%20Hons%20Physics%202024-2028.pdf",
+    "order": 101
+  },
+  {
+    "course": "BSC",
+    "stream": "",
+    "subject": "Physics (Honours)",
+    "title": "बी.एस-सी. (ऑनर्स) भौतिकी, सेमेस्टर 2 — एन.ई.पी. 2020, सत्र 2024-28: DSC II विद्युत एवं चुम्बकत्व (Electricity and Magnetism): अध्ययन-सामग्री",
+    "path": "bsc/hons-physics-sem2-electricity-magnetism/bsc-hons-physics-sem2-electricity-magnetism-guide.pdf",
+    "src": "https://physics.dauniv.ac.in/files/BSc%20Hons%20Physics%202024-2028.pdf",
+    "order": 102
+  },
+  {
+    "course": "BSC",
+    "stream": "",
+    "subject": "Physics (Honours)",
+    "title": "बी.एस-सी. (ऑनर्स) भौतिकी, सेमेस्टर 3 — एन.ई.पी. 2020, सत्र 2024-28: DSC III तापीय भौतिकी (Thermal Physics): अध्ययन-सामग्री",
+    "path": "bsc/hons-physics-sem3-thermal-physics/bsc-hons-physics-sem3-thermal-physics-guide.pdf",
+    "src": "https://physics.dauniv.ac.in/files/BSc%20Hons%20Physics%202024-2028.pdf",
+    "order": 103
+  },
+  {
+    "course": "BSC",
+    "stream": "",
+    "subject": "Physics (Honours)",
+    "title": "बी.एस-सी. (ऑनर्स) भौतिकी, सेमेस्टर 4 — एन.ई.पी. 2020, सत्र 2024-28: DSC IV एनालॉग प्रणालियाँ एवं अनुप्रयोग (Analog Systems and Applications): अध्ययन-सामग्री",
+    "path": "bsc/hons-physics-sem4-analog-systems/bsc-hons-physics-sem4-analog-systems-guide.pdf",
+    "src": "https://physics.dauniv.ac.in/files/BSc%20Hons%20Physics%202024-2028.pdf",
+    "order": 104
+  },
+  {
+    "course": "BSC",
+    "stream": "",
+    "subject": "Physics (Honours)",
+    "title": "बी.एस-सी. (ऑनर्स) भौतिकी, सेमेस्टर 5 — एन.ई.पी. 2020, सत्र 2024-28: DSC V विद्युत-चुम्बकीय सिद्धांत (Electromagnetic Theory): अध्ययन-सामग्री",
+    "path": "bsc/hons-physics-sem5-electromagnetic-theory/bsc-hons-physics-sem5-electromagnetic-theory-guide.pdf",
+    "src": "https://physics.dauniv.ac.in/files/BSc%20Hons%20Physics%202024-2028.pdf",
+    "order": 105
+  },
+  {
+    "course": "BSC",
+    "stream": "",
+    "subject": "Physics (Honours)",
+    "title": "बी.एस-सी. (ऑनर्स) भौतिकी, सेमेस्टर 6 — एन.ई.पी. 2020, सत्र 2024-28: DSC VI आधुनिक भौतिकी के तत्व (Elements of Modern Physics): अध्ययन-सामग्री",
+    "path": "bsc/hons-physics-sem6-elements-modern-physics/bsc-hons-physics-sem6-elements-modern-physics-guide.pdf",
+    "src": "https://physics.dauniv.ac.in/files/BSc%20Hons%20Physics%202024-2028.pdf",
+    "order": 106
+  },
+  {
+    "course": "BSC",
+    "stream": "",
+    "subject": "Physics (Honours)",
+    "title": "बी.एस-सी. (ऑनर्स) भौतिकी, सेमेस्टर 7 — एन.ई.पी. 2020, सत्र 2024-28: DSC VII गणितीय भौतिकी — सम्मिश्र विश्लेषण एवं समाकल रूपांतरण (Mathematical Physics): अध्ययन-सामग्री",
+    "path": "bsc/hons-physics-sem7-mathematical-physics/bsc-hons-physics-sem7-mathematical-physics-guide.pdf",
+    "src": "https://physics.dauniv.ac.in/files/BSc%20Hons%20Physics%202024-2028.pdf",
+    "order": 107
+  },
+  {
+    "course": "BSC",
+    "stream": "",
+    "subject": "Physics (Honours)",
+    "title": "बी.एस-सी. (ऑनर्स) भौतिकी, सेमेस्टर 8 — एन.ई.पी. 2020, सत्र 2024-28: DSC VIII क्वांटम यांत्रिकी एवं अनुप्रयोग (Quantum Mechanics and Applications): अध्ययन-सामग्री",
+    "path": "bsc/hons-physics-sem8-quantum-mechanics/bsc-hons-physics-sem8-quantum-mechanics-guide.pdf",
+    "src": "https://physics.dauniv.ac.in/files/BSc%20Hons%20Physics%202024-2028.pdf",
+    "order": 108
+  },
+  {
+    "course": "MSC",
+    "stream": "",
+    "subject": "Physics",
+    "title": "एम.एस-सी. भौतिकी, सेमेस्टर 1 (सत्र 2026-27, एक वर्षीय कार्यक्रम) — PHY-501 ठोस अवस्था भौतिकी (Solid State Physics): अध्ययन-सामग्री",
+    "path": "msc/physics-sem1-phy501-solid-state/msc-physics-sem1-phy501-solid-state-guide.pdf",
+    "src": "https://physics.dauniv.ac.in/files/MSc_Physics_Syllabus_2026-27_1_Year.pdf",
+    "order": 101
+  },
+  {
+    "course": "MSC",
+    "stream": "",
+    "subject": "Physics",
+    "title": "एम.एस-सी. भौतिकी, सेमेस्टर 1 (सत्र 2026-27) — PHY-503 परमाणु, आण्विक एवं लेज़र भौतिकी (Atomic, Molecular and Laser Physics): अध्ययन-सामग्री",
+    "path": "msc/physics-sem1-phy503-atomic-molecular-laser/msc-physics-sem1-phy503-atomic-molecular-laser-guide.pdf",
+    "src": "https://physics.dauniv.ac.in/files/MSc_Physics_Syllabus_2026-27_1_Year.pdf",
+    "order": 102
+  },
+  {
+    "course": "MSC",
+    "stream": "",
+    "subject": "Physics",
+    "title": "एम.एस-सी. भौतिकी, सेमेस्टर 1 (सत्र 2026-27) — PHY-505 क्वांटम यांत्रिकी एवं नाभिकीय भौतिकी (Quantum Mechanics and Nuclear Physics): अध्ययन-सामग्री",
+    "path": "msc/physics-sem1-phy505-quantum-mechanics-nuclear/msc-physics-sem1-phy505-quantum-mechanics-nuclear-guide.pdf",
+    "src": "https://physics.dauniv.ac.in/files/MSc_Physics_Syllabus_2026-27_1_Year.pdf",
+    "order": 103
+  },
+  {
+    "course": "MSC",
+    "stream": "",
+    "subject": "Physics",
+    "title": "एम.एस-सी. भौतिकी, सेमेस्टर 2 (सत्र 2026-27) — PHY-510 डिजिटल इलेक्ट्रॉनिक्स एवं कम्प्यूटेशनल विधियाँ (Digital Electronics and Computational Methods): अध्ययन-सामग्री",
+    "path": "msc/physics-sem2-phy510-digital-electronics/msc-physics-sem2-phy510-digital-electronics-computational-methods-guide.pdf",
+    "src": "https://physics.dauniv.ac.in/files/MSc_Physics_Syllabus_2026-27_1_Year.pdf",
+    "order": 201
+  },
+  {
+    "course": "MSC",
+    "stream": "",
+    "subject": "Physics",
+    "title": "एम.एस-सी. भौतिकी, सेमेस्टर 2 (सत्र 2026-27) — PHY-512 पदार्थ भौतिकी एवं नैनोविज्ञान (Materials Physics and Nanoscience): अध्ययन-सामग्री",
+    "path": "msc/physics-sem2-phy512-materials-physics-nanoscience/msc-physics-sem2-phy512-materials-physics-nanoscience-guide.pdf",
+    "src": "https://physics.dauniv.ac.in/files/MSc_Physics_Syllabus_2026-27_1_Year.pdf",
+    "order": 202
+  },
+  {
+    "course": "MSC",
+    "stream": "",
+    "subject": "Physics",
+    "title": "एम.एस-सी. भौतिकी, सेमेस्टर 2 (सत्र 2026-27) — PHY-514 प्लाज़्मा भौतिकी (Plasma Physics): अध्ययन-सामग्री",
+    "path": "msc/physics-sem2-phy514-plasma-physics/msc-physics-sem2-phy514-plasma-physics-guide.pdf",
+    "src": "https://physics.dauniv.ac.in/files/MSc_Physics_Syllabus_2026-27_1_Year.pdf",
+    "order": 203
+  },
+  {
+    "course": "MSC",
+    "stream": "",
+    "subject": "Physics",
+    "title": "एम.एस-सी. भौतिकी, सेमेस्टर 2 (सत्र 2026-27) — PHY-518 पाइथन से संख्यात्मक विधियाँ (Numerical Methods using Python), VAC/EESC 2 क्रेडिट: अध्ययन-सामग्री",
+    "path": "msc/physics-sem2-phy518-numerical-methods-python/msc-physics-sem2-phy518-numerical-methods-python-guide.pdf",
+    "src": "https://physics.dauniv.ac.in/files/MSc_Physics_Syllabus_2026-27_1_Year.pdf",
+    "order": 204
+  },
+  {
+    "course": "MSC",
+    "stream": "",
+    "subject": "Biochemistry",
+    "title": "एम.एस-सी. बायोकेमिस्ट्री, सेमेस्टर 1 (सत्र 2025-26, दो वर्षीय पी.जी. कार्यक्रम) — CC-11 जैव-अणु एवं कोशिका जीवविज्ञान (Biomolecules and Cell Biology): अध्ययन-सामग्री",
+    "path": "msc/biochemistry-sem1-cc11-biomolecules-cell-biology/msc-biochemistry-sem1-cc11-biomolecules-cell-biology-guide.pdf",
+    "src": "https://www.dauniv.ac.in/public/frontassets/syllabus/M.Sc.-Biochemistry-2-Year.pdf",
+    "order": 101
+  },
+  {
+    "course": "MA",
+    "stream": "",
+    "subject": "History",
+    "title": "एम.ए. इतिहास — मूल्य वर्धित पाठ्यक्रम (Value Added Course, VAC), सेमेस्टर II एवं IV (सत्र 2025-26) — संवैधानिक, मानवीय एवं नैतिक मूल्य (Constitutional Human and Moral Values), 2 क्रेडिट: अध्ययन-सामग्री",
+    "path": "ma/history/vac-constitutional-human-moral-values/ma-history-vac-constitutional-human-moral-values-guide.pdf",
+    "src": "https://www.dauniv.ac.in/public/frontassets/syllabus/MA-History-II-IV-Semester.pdf",
+    "order": 208
+  },
+  {
+    "course": "MSC",
+    "stream": "",
+    "subject": "Biochemistry",
+    "title": "एम.एस-सी. बायोकेमिस्ट्री, सेमेस्टर 2 (सत्र 2025-26, दो वर्षीय पी.जी. कार्यक्रम) — CC-21 एडवांस्ड इंटरमीडियरी मेटाबोलिज्म (Advanced Intermediary Metabolism): अध्ययन-सामग्री",
+    "path": "msc/biochemistry-sem2-cc21-advanced-intermediary-metabolism/msc-biochemistry-sem2-cc21-advanced-intermediary-metabolism-guide.pdf",
+    "src": "https://www.dauniv.ac.in/public/frontassets/syllabus/M.Sc.-Biochemistry-2-Year.pdf",
+    "order": 201
+  },
+  {
+    "course": "MSC",
+    "stream": "",
+    "subject": "Biochemistry",
+    "title": "एम.एस-सी. बायोकेमिस्ट्री, सेमेस्टर 2 (सत्र 2025-26) — PC-21 एडवांस्ड इंटरमीडियरी मेटाबोलिज्म प्रैक्टिकल (Advanced Intermediary Metabolism Practical), प्रायोगिक पत्र: अध्ययन-सामग्री",
+    "path": "msc/biochemistry-sem2-pc21-advanced-intermediary-metabolism-practical/msc-biochemistry-sem2-pc21-advanced-intermediary-metabolism-practical-guide.pdf",
+    "src": "https://www.dauniv.ac.in/public/frontassets/syllabus/M.Sc.-Biochemistry-2-Year.pdf",
+    "order": 202
+  },
+  {
+    "course": "MSC",
+    "stream": "",
+    "subject": "Biochemistry",
+    "title": "एम.एस-सी. बायोकेमिस्ट्री, सेमेस्टर 2 (सत्र 2025-26, दो वर्षीय पी.जी. कार्यक्रम) — CC-22 न्यूट्रिशनल एंड क्लिनिकल बायोकेमिस्ट्री (Nutritional and Clinical Biochemistry): अध्ययन-सामग्री",
+    "path": "msc/biochemistry-sem2-cc22-nutritional-clinical-biochemistry/msc-biochemistry-sem2-cc22-nutritional-clinical-biochemistry-guide.pdf",
+    "src": "https://www.dauniv.ac.in/public/frontassets/syllabus/M.Sc.-Biochemistry-2-Year.pdf",
+    "order": 203
+  },
+  {
+    "course": "MSC",
+    "stream": "",
+    "subject": "Biochemistry",
+    "title": "एम.एस-सी. बायोकेमिस्ट्री, सेमेस्टर 2 (सत्र 2025-26) — PC-22 न्यूट्रिशनल एंड क्लिनिकल बायोकेमिस्ट्री प्रैक्टिकल (Nutritional and Clinical Biochemistry Practical), प्रायोगिक पत्र: अध्ययन-सामग्री",
+    "path": "msc/biochemistry-sem2-pc22-nutritional-clinical-biochemistry-practical/msc-biochemistry-sem2-pc22-nutritional-clinical-biochemistry-practical-guide.pdf",
+    "src": "https://www.dauniv.ac.in/public/frontassets/syllabus/M.Sc.-Biochemistry-2-Year.pdf",
+    "order": 204
+  },
+  {
+    "course": "MSC",
+    "stream": "",
+    "subject": "Biochemistry",
+    "title": "एम.एस-सी. बायोकेमिस्ट्री, सेमेस्टर 3 (सत्र 2025-26, दो वर्षीय पी.जी. कार्यक्रम) — CC-31 कॉन्सेप्ट्स इन फिज़ियोलॉजी एंड इम्युनोलॉजी (Concepts in Physiology and Immunology): अध्ययन-सामग्री",
+    "path": "msc/biochemistry-sem3-cc31-concepts-physiology-immunology/msc-biochemistry-sem3-cc31-concepts-physiology-immunology-guide.pdf",
+    "src": "https://www.dauniv.ac.in/public/frontassets/syllabus/M.Sc.-Biochemistry-2-Year.pdf",
+    "order": 301
+  },
+  {
+    "course": "MSC",
+    "stream": "",
+    "subject": "Biochemistry",
+    "title": "एम.एस-सी. बायोकेमिस्ट्री, सेमेस्टर 3 (सत्र 2025-26) — PC-31 कॉन्सेप्ट्स इन फिज़ियोलॉजी एंड इम्युनोलॉजी प्रैक्टिकल (Concepts in Physiology and Immunology Practical), प्रायोगिक पत्र: अध्ययन-सामग्री",
+    "path": "msc/biochemistry-sem3-pc31-concepts-physiology-immunology-practical/msc-biochemistry-sem3-pc31-concepts-physiology-immunology-practical-guide.pdf",
+    "src": "https://www.dauniv.ac.in/public/frontassets/syllabus/M.Sc.-Biochemistry-2-Year.pdf",
+    "order": 302
+  },
+  {
+    "course": "MSC",
+    "stream": "",
+    "subject": "Biochemistry",
+    "title": "एम.एस-सी. बायोकेमिस्ट्री, सेमेस्टर 3 (सत्र 2025-26, दो वर्षीय पी.जी. कार्यक्रम) — CC-32 माइक्रोबियल बायोकेमिस्ट्री एंड एंजाइमोलॉजी (Microbial Biochemistry and Enzymology): अध्ययन-सामग्री",
+    "path": "study/msc/biochemistry-sem3-cc32-microbial-biochemistry-enzymology/msc-biochemistry-sem3-cc32-microbial-biochemistry-enzymology-guide.pdf",
+    "src": "https://www.dauniv.ac.in/public/frontassets/syllabus/M.Sc.-Biochemistry-2-Year.pdf",
+    "order": 302
+  },
+  {
+    "course": "MSC",
+    "stream": "",
+    "subject": "Biochemistry",
+    "title": "एम.एस-सी. बायोकेमिस्ट्री, सेमेस्टर 3 (सत्र 2025-26) — PC-32 माइक्रोबियल बायोकेमिस्ट्री एंड एंजाइमोलॉजी प्रैक्टिकल (Microbial Biochemistry and Enzymology Practical), प्रायोगिक पत्र: अध्ययन-सामग्री",
+    "path": "study/msc/biochemistry-sem3-pc32-microbial-biochemistry-enzymology-practical/msc-biochemistry-sem3-pc32-microbial-biochemistry-enzymology-practical-guide.pdf",
+    "src": "https://www.dauniv.ac.in/public/frontassets/syllabus/M.Sc.-Biochemistry-2-Year.pdf",
+    "order": 303
+  },
+  {
+    "course": "MSC",
+    "stream": "",
+    "subject": "Biochemistry",
+    "title": "एम.एस-सी. बायोकेमिस्ट्री, सेमेस्टर 4 (सत्र 2025-26, दो वर्षीय पी.जी. कार्यक्रम) — CC-41 प्रिंसिपल्स ऑफ़ मॉलिक्युलर बायोलॉजी एंड जेनेटिक्स (Principles of Molecular Biology and Genetics): अध्ययन-सामग्री",
+    "path": "study/msc/biochemistry-sem4-cc41-molecular-biology-genetics/msc-biochemistry-sem4-cc41-molecular-biology-genetics-guide.pdf",
+    "src": "https://www.dauniv.ac.in/public/frontassets/syllabus/M.Sc.-Biochemistry-2-Year.pdf",
+    "order": 401
+  },
+  {
+    "course": "MSC",
+    "stream": "",
+    "subject": "Biochemistry",
+    "title": "एम.एस-सी. बायोकेमिस्ट्री, सेमेस्टर 4 (सत्र 2025-26) — PC-41 प्रिंसिपल्स ऑफ़ मॉलिक्युलर बायोलॉजी एंड जेनेटिक्स प्रैक्टिकल (Principles of Molecular Biology and Genetics Practical), प्रायोगिक पत्र: अध्ययन-सामग्री",
+    "path": "study/msc/biochemistry-sem4-pc41-molecular-biology-genetics-practical/msc-biochemistry-sem4-pc41-molecular-biology-genetics-practical-guide.pdf",
+    "src": "https://www.dauniv.ac.in/public/frontassets/syllabus/M.Sc.-Biochemistry-2-Year.pdf",
+    "order": 402
+  },
+  {
+    "course": "MSC",
+    "stream": "",
+    "subject": "Biochemistry",
+    "title": "एम.एस-सी. बायोकेमिस्ट्री, सेमेस्टर 4 (सत्र 2025-26, दो वर्षीय पी.जी. कार्यक्रम) — CC-42 बायोटेक्नोलॉजी एंड प्लांट बायोकेमिस्ट्री (Biotechnology and Plant Biochemistry): अध्ययन-सामग्री",
+    "path": "study/msc/biochemistry-sem4-cc42-biotechnology-plant-biochemistry/msc-biochemistry-sem4-cc42-biotechnology-plant-biochemistry-guide.pdf",
+    "src": "https://www.dauniv.ac.in/public/frontassets/syllabus/M.Sc.-Biochemistry-2-Year.pdf",
+    "order": 403
+  },
+  {
+    "course": "MSC",
+    "stream": "",
+    "subject": "Biochemistry",
+    "title": "एम.एस-सी. बायोकेमिस्ट्री, सेमेस्टर 4 (सत्र 2025-26) — PC-42 बायोटेक्नोलॉजी एंड प्लांट बायोकेमिस्ट्री प्रैक्टिकल (Biotechnology and Plant Biochemistry Practical), प्रायोगिक पत्र: अध्ययन-सामग्री",
+    "path": "study/msc/biochemistry-sem4-pc42-biotechnology-plant-biochemistry-practical/msc-biochemistry-sem4-pc42-biotechnology-plant-biochemistry-practical-guide.pdf",
+    "src": "https://www.dauniv.ac.in/public/frontassets/syllabus/M.Sc.-Biochemistry-2-Year.pdf",
+    "order": 404
+  }
 ]
