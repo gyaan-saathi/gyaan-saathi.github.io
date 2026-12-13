@@ -1006,5 +1006,23 @@
   "path": "study/msc/biochem1-sem2-pc22-clinical-hormone-biochemistry-practical/biochem1-sem2-pc22-clinical-hormone-biochemistry-practical-guide.pdf",
   "src": "https://www.dauniv.ac.in/public/frontassets/syllabus/M.Sc.-Biochemistry-1-Year.pdf",
   "order": 108
+ },
+ {
+  "course": "MSC",
+  "stream": "",
+  "subject": "Textile and Clothing (1-Year)",
+  "title": "एम.एस-सी. (गृह विज्ञान) टेक्सटाइल एंड क्लोदिंग (1-वर्षीय), सेमेस्टर 1 (सत्र 2025-26) — CC-31 टेक्सटाइल केमिस्ट्री एंड टेक्सटाइल टेस्टिंग (Textile Chemistry and Textile Testing): अध्ययन-सामग्री",
+  "path": "study/msc/textile1-sem1-cc31-textile-chemistry-textile-testing/textile1-sem1-cc31-textile-chemistry-textile-testing-guide.pdf",
+  "src": "https://www.dauniv.ac.in/public/frontassets/syllabus/M.Sc.-Textile-1-Year.pdf",
+  "order": 201
+ },
+ {
+  "course": "MSC",
+  "stream": "",
+  "subject": "Textile and Clothing (1-Year)",
+  "title": "एम.एस-सी. (गृह विज्ञान) टेक्सटाइल एंड क्लोदिंग (1-वर्षीय), सेमेस्टर 1 (सत्र 2025-26) — PC-31 प्रैक्टिकल-01 (Textile Chemistry and Textile Testing, Practical-1): अध्ययन-सामग्री",
+  "path": "study/msc/textile1-sem1-pc31-textile-chemistry-textile-testing-practical/textile1-sem1-pc31-textile-chemistry-textile-testing-practical-guide.pdf",
+  "src": "https://www.dauniv.ac.in/public/frontassets/syllabus/M.Sc.-Textile-1-Year.pdf",
+  "order": 202
  }
 ]
