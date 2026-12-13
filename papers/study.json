@@ -898,5 +898,23 @@
   "path": "study/msc/pharmachem-2yr-sem3-pc32-practical6/msc-pharmachem-2yr-sem3-pc32-practical6-guide.pdf",
   "src": "https://www.dauniv.ac.in/public/frontassets/syllabus/M.Sc.-Pharma.-Chemistry-PG-2-Year.pdf",
   "order": 304
+ },
+ {
+  "course": "MSC",
+  "stream": "",
+  "subject": "Pharmaceutical Chemistry (2-Year)",
+  "title": "एम.एस-सी. फार्मास्युटिकल केमिस्ट्री (2-वर्षीय), सेमेस्टर 4 (सत्र 2025-26, स्कीम B-1) — CC-41 (T) औषध विज्ञान-I (Pharmacology-I): अध्ययन-सामग्री",
+  "path": "study/msc/pharmachem-2yr-sem4-cc41-pharmacology1/pharmachem-2yr-sem4-cc41-pharmacology1-guide.pdf",
+  "src": "https://www.dauniv.ac.in/public/frontassets/syllabus/M.Sc.-Pharma.-Chemistry-PG-2-Year.pdf",
+  "order": 401
+ },
+ {
+  "course": "MSC",
+  "stream": "",
+  "subject": "Pharmaceutical Chemistry (2-Year)",
+  "title": "एम.एस-सी. फार्मास्युटिकल केमिस्ट्री (2-वर्षीय), सेमेस्टर 4 (सत्र 2025-26, स्कीम B-1) — CC-42 (T) आधुनिक विश्लेषण तकनीक-I (Modern Analytical Techniques-I): अध्ययन-सामग्री",
+  "path": "study/msc/pharmachem-2yr-sem4-cc42-analyticaltechniques1/pharmachem-2yr-sem4-cc42-analyticaltechniques1-guide.pdf",
+  "src": "https://www.dauniv.ac.in/public/frontassets/syllabus/M.Sc.-Pharma.-Chemistry-PG-2-Year.pdf",
+  "order": 402
  }
 ]
