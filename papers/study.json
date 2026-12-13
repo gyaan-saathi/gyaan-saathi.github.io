@@ -970,5 +970,41 @@
   "path": "study/msc/biochem1-sem1-pc12-practical-02-biochemical-technique-biostatistics/biochem1-sem1-pc12-practical-02-biochemical-technique-biostatistics-guide.pdf",
   "src": "https://www.dauniv.ac.in/public/frontassets/syllabus/M.Sc.-Biochemistry-1-Year.pdf",
   "order": 104
+ },
+ {
+  "course": "MSC",
+  "stream": "",
+  "subject": "Biochemistry (1-Year)",
+  "title": "एम.एस-सी. जीव रसायन (1-वर्षीय), सेमेस्टर 2 (सत्र 2025-26) — CC-21 एडवांस्ड इंटरमीडियरी मेटाबॉलिज़्म (Advanced Intermediary Metabolism): अध्ययन-सामग्री",
+  "path": "study/msc/biochem1-sem2-cc21-advanced-intermediary-metabolism/biochem1-sem2-cc21-advanced-intermediary-metabolism-guide.pdf",
+  "src": "https://www.dauniv.ac.in/public/frontassets/syllabus/M.Sc.-Biochemistry-1-Year.pdf",
+  "order": 105
+ },
+ {
+  "course": "MSC",
+  "stream": "",
+  "subject": "Biochemistry (1-Year)",
+  "title": "एम.एस-सी. जीव रसायन (1-वर्षीय), सेमेस्टर 2 (सत्र 2025-26) — PC-21 प्रैक्टिकल-03 (Practical 03, Advanced Intermediary Metabolism): अध्ययन-सामग्री",
+  "path": "study/msc/biochem1-sem2-pc21-advanced-intermediary-metabolism-practical/biochem1-sem2-pc21-advanced-intermediary-metabolism-practical-guide.pdf",
+  "src": "https://www.dauniv.ac.in/public/frontassets/syllabus/M.Sc.-Biochemistry-1-Year.pdf",
+  "order": 106
+ },
+ {
+  "course": "MSC",
+  "stream": "",
+  "subject": "Biochemistry (1-Year)",
+  "title": "एम.एस-सी. जीव रसायन (1-वर्षीय), सेमेस्टर 2 (सत्र 2025-26) — CC-22 क्लिनिकल एंड हॉर्मोन बायोकेमिस्ट्री (Advanced Concepts in Clinical & Hormone Biochemistry): अध्ययन-सामग्री",
+  "path": "study/msc/biochem1-sem2-cc22-clinical-hormone-biochemistry/biochem1-sem2-cc22-clinical-hormone-biochemistry-guide.pdf",
+  "src": "https://www.dauniv.ac.in/public/frontassets/syllabus/M.Sc.-Biochemistry-1-Year.pdf",
+  "order": 107
+ },
+ {
+  "course": "MSC",
+  "stream": "",
+  "subject": "Biochemistry (1-Year)",
+  "title": "एम.एस-सी. जीव रसायन (1-वर्षीय), सेमेस्टर 2 (सत्र 2025-26) — PC-22 प्रैक्टिकल-04 (Practical 04, Advanced Concepts in Clinical & Hormone Biochemistry): अध्ययन-सामग्री",
+  "path": "study/msc/biochem1-sem2-pc22-clinical-hormone-biochemistry-practical/biochem1-sem2-pc22-clinical-hormone-biochemistry-practical-guide.pdf",
+  "src": "https://www.dauniv.ac.in/public/frontassets/syllabus/M.Sc.-Biochemistry-1-Year.pdf",
+  "order": 108
  }
 ]
