@@ -862,5 +862,23 @@
     "path": "study/msc/pharmachem-2yr-sem2-pc22-practical-4/msc-pharmachem-2yr-sem2-pc22-practical-4-guide.pdf",
     "src": "https://www.dauniv.ac.in/public/frontassets/syllabus/M.Sc.-Pharma.-Chemistry-PG-2-Year.pdf",
     "order": 204
+  },
+  {
+    "course": "MSC",
+    "stream": "",
+    "subject": "Pharmaceutical Chemistry (2-Year)",
+    "title": "एम.एस-सी. फार्मास्युटिकल केमिस्ट्री (2-वर्षीय), सेमेस्टर 3 (सत्र 2025-26, स्कीम B-1) — CC-32 (T) फ़ार्मास्युटिक्स (Pharmaceutics): अध्ययन-सामग्री",
+    "path": "study/msc/pharmachem-2yr-sem3-cc32-pharmaceutics/msc-pharmachem-2yr-sem3-cc32-pharmaceutics-guide.pdf",
+    "src": "https://www.dauniv.ac.in/public/frontassets/syllabus/M.Sc.-Pharma.-Chemistry-PG-2-Year.pdf",
+    "order": 302
+  },
+  {
+    "course": "MSC",
+    "stream": "",
+    "subject": "Pharmaceutical Chemistry (2-Year)",
+    "title": "एम.एस-सी. फार्मास्युटिकल केमिस्ट्री (2-वर्षीय), सेमेस्टर 3 (सत्र 2025-26, स्कीम B-1) — PC-31 प्रैक्टिकल-5 (Practical-5): अध्ययन-सामग्री",
+    "path": "study/msc/pharmachem-2yr-sem3-pc31-practical5/msc-pharmachem-2yr-sem3-pc31-practical5-guide.pdf",
+    "src": "https://www.dauniv.ac.in/public/frontassets/syllabus/M.Sc.-Pharma.-Chemistry-PG-2-Year.pdf",
+    "order": 303
   }
 ]
