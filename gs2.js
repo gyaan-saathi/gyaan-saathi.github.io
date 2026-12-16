@@ -175,7 +175,7 @@
       emptyEl.hidden = true;
       moreBtn.hidden = true;
       statusEl.textContent = 'कुल ' + total + ' सामग्री · पहले ऊपर से अपना कोर्स चुनिए, फिर उसके पेपर दिखेंगे';
-      document.querySelectorAll('.tile').forEach(function (b) {
+      document.querySelectorAll('.tile[data-course]').forEach(function (b) {
         b.setAttribute('aria-pressed', 'false');
       });
       syncUrl();
@@ -198,7 +198,7 @@
     moreBtn.hidden = found.length <= shown;
     if (!moreBtn.hidden) moreBtn.textContent = 'और सामग्री दिखाएँ (' + (found.length - shown) + ' बाकी)';
 
-    document.querySelectorAll('.tile').forEach(function (b) {
+    document.querySelectorAll('.tile[data-course]').forEach(function (b) {
       b.setAttribute('aria-pressed', String(b.dataset.course === state.course));
     });
     syncUrl();
@@ -239,32 +239,69 @@
     filterToggle.setAttribute('aria-expanded', String(!open));
   });
 
-  /* ---- course tiles: every course that has material, in one neutral order ---- */
+  /* ---- course tiles: two levels (स्नातक / स्नातकोत्तर), every tile the same weight ---- */
   var tileBox = $('tiles');
+  var SHORT = window.GS_TILE_LABELS || {};
+  var PAGES = window.GS_COURSE_PAGES || {};
+  var SECTIONS = window.GS_TILE_SECTIONS || [];
   var byLabel = function (a, b) { return String(COURSES[a] || a).localeCompare(String(COURSES[b] || b), 'hi'); };
+  var countOf = function (c) { return records.filter(function (r) { return r.course === c; }).length; };
   var COURSE_KEYS = Object.keys(COURSES).filter(function (c) {
     return records.some(function (r) { return r.course === c; });
   }).sort(byLabel);
   COURSE_KEYS.forEach(function (c) {
-    var n = records.filter(function (r) { return r.course === c; }).length;
-    var o = el('option', null, COURSES[c] + ' (' + n + ')');
+    var o = el('option', null, COURSES[c] + ' (' + countOf(c) + ')');
     o.value = c;
     courseEl.appendChild(o);
-    if (c === 'books' || c === 'jobs') return;
-    var b = el('button', 'tile');
-    b.type = 'button';
-    b.dataset.course = c;
-    b.appendChild(document.createTextNode(COURSES[c]));
-    b.appendChild(el('span', null, n + ' सामग्री'));
-    b.addEventListener('click', function () {
-      state.course = state.course === c ? '' : c;
-      state.paper = ''; state.topic = ''; state.shown = PAGE;
-      courseEl.value = state.course;
-      refreshOptions(); render();
-      if (state.course) $('library').scrollIntoView({ block: 'start' });
-    });
-    tileBox.appendChild(b);
   });
+
+  function pickCourse(c) {
+    state.course = state.course === c ? '' : c;
+    state.paper = ''; state.topic = ''; state.shown = PAGE;
+    courseEl.value = state.course;
+    refreshOptions(); render();
+    if (state.course) $('library').scrollIntoView({ block: 'start' });
+  }
+
+  function makeTile(c) {
+    var page = PAGES[c];
+    var n = page ? page.count : countOf(c);
+    var label = SHORT[c] || (page && page.label) || COURSES[c] || c;
+    var node = el(page ? 'a' : 'button', 'tile');
+    if (page) node.href = page.path;
+    else { node.type = 'button'; node.dataset.course = c; node.addEventListener('click', function () { pickCourse(c); }); }
+    node.appendChild(document.createTextNode(label));
+    node.appendChild(el('span', null, n + ' सामग्री'));
+    return node;
+  }
+
+  var placed = [];
+  SECTIONS.forEach(function (sec) {
+    var keys = sec.keys.filter(function (c) { return PAGES[c] || countOf(c) > 0; });
+    placed = placed.concat(keys);
+    if (!keys.length) return;
+    var box = el('div', 'grp');
+    box.appendChild(el('h2', null, sec.title));
+    if (sec.note) box.appendChild(el('p', null, sec.note));
+    var grid = el('div', 'tile-grid');
+    keys.forEach(function (c) { grid.appendChild(makeTile(c)); });
+    box.appendChild(grid);
+    tileBox.appendChild(box);
+  });
+
+  /* A course that has material but no section yet still gets a tile, so nothing
+     drops off the page when a new course is added to gs-data.js. */
+  var leftovers = COURSE_KEYS.filter(function (c) {
+    return c !== 'books' && c !== 'jobs' && placed.indexOf(c) < 0;
+  });
+  if (leftovers.length) {
+    var lastGrid = tileBox.querySelector('.grp:last-child .tile-grid');
+    if (!lastGrid) {
+      var g = el('div', 'grp'), grid2 = el('div', 'tile-grid');
+      g.appendChild(grid2); tileBox.appendChild(g); lastGrid = grid2;
+    }
+    leftovers.forEach(function (c) { lastGrid.appendChild(makeTile(c)); });
+  }
 
   /* ---- deep links: ?q=… and #gs-resource-<n> ---- */
   var params = new URLSearchParams(location.search);
