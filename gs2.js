@@ -490,3 +490,16 @@
     renderPage();
   });
 })();
+
+/* Footer date: show the newest published edition's date, so the site never
+   shows a stale "last updated" line. site-status.js is regenerated before
+   every push (see stamp_site_status.py). */
+(function () {
+  var node = document.getElementById('last-update');
+  var iso = window.GS_LAST_UPDATE;
+  if (!node || !iso) return;
+  var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(iso);
+  if (!m) return;
+  var months = ['जनवरी', 'फ़रवरी', 'मार्च', 'अप्रैल', 'मई', 'जून', 'जुलाई', 'अगस्त', 'सितंबर', 'अक्टूबर', 'नवंबर', 'दिसंबर'];
+  node.textContent = Number(m[3]) + ' ' + months[Number(m[2]) - 1] + ' ' + m[1];
+})();
