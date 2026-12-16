@@ -24,6 +24,7 @@
         : group === 'list-ebook' ? 'books' : group === 'list-jobs' ? 'jobs'
         : ((it.file.match(/^(ba[123]|ma[234]|maeng1|baeng1|baeng2|mahindi[12])-/) || [])[1] || 'maps');
       if (it.file.indexOf('ma3-ma4-') === 0) course = 'maps';
+      if (group === 'list-guide-ma-sanskrit') course = 'ma' + it.sem;
 
       var paper = '';
       var p = it.file.match(/-paper(\d+)-/), dse = it.file.match(/-dse(\d)-/);
@@ -66,8 +67,18 @@
     });
   });
 
+  var PROGS = window.GS_PROGRAMMES || [];
+  var PROG_OF = {}, YEAR_OF = {};
+  PROGS.forEach(function (p) {
+    (p.courses || []).forEach(function (c) { PROG_OF[c] = p.key; });
+    (p.years || []).forEach(function (y) {
+      (y.courses || []).forEach(function (c) { YEAR_OF[c] = y.label; });
+    });
+  });
+  records.forEach(function (r) { r.prog = PROG_OF[r.course] || ''; r.year = YEAR_OF[r.course] || ''; });
+
   var total = records.length;
-  var state = { q: '', course: '', paper: '', topic: '', format: '', shown: PAGE };
+  var state = { q: '', course: '', paper: '', topic: '', format: '', shown: PAGE, prog: '', year: '' };
 
   var $ = function (id) { return document.getElementById(id); };
   var cards = $('cards'), statusEl = $('status'), emptyEl = $('empty'), moreBtn = $('more');
@@ -86,6 +97,24 @@
     });
     cards.hidden = true;
     statusEl.textContent = '';
+    return;
+  }
+
+  /* Three page shapes share this file: the home page (programme tiles only),
+     a course page (year tiles + that programme's material) and the library
+     page (the full searchable dashboard). */
+  var libEl = $('library');
+  var MODE = (libEl && libEl.dataset && libEl.dataset.mode) || 'library';
+  var PROG_KEY = (libEl && libEl.dataset && libEl.dataset.prog) || '';
+
+  if (MODE === 'home') {
+    /* Old links (/?course=…, /?q=…, /#gs-resource-N) belong to the library page. */
+    var legacyParams = new URLSearchParams(location.search);
+    var legacyKeys = ['course', 'q', 'paper', 'topic', 'format'];
+    var hasLegacy = legacyKeys.some(function (k) { return legacyParams.get(k); });
+    if (hasLegacy) { location.replace('/library/' + location.search + (location.hash || '')); return; }
+    if (/^#gs-resource-\d+$/.test(location.hash)) { location.replace('/library/' + location.hash); return; }
+    renderHomeTiles();
     return;
   }
 
@@ -117,6 +146,8 @@
   function matches() {
     var words = state.q.toLowerCase().normalize('NFKC').trim().split(/\s+/).filter(Boolean);
     return records.filter(function (r) {
+      if (state.prog && r.prog !== state.prog) return false;
+      if (state.year && r.year !== state.year) return false;
       if (state.course && r.course !== state.course) return false;
       if (state.paper && r.paper !== state.paper) return false;
       if (state.topic && r.topic !== state.topic) return false;
@@ -147,11 +178,18 @@
     li.appendChild(el('p', 'card-meta', r.it.meta));
 
     var actions = el('div', 'card-actions');
-    var read = el('button', 'btn', 'पढ़ें');
-    read.type = 'button';
-    read.setAttribute('aria-label', 'पढ़ें: ' + r.it.title);
-    read.addEventListener('click', function () { openReader(r.it, read); });
-    actions.appendChild(read);
+    if (r.it.page) {
+      var go = el('a', 'btn', 'गाइड खोलें');
+      go.href = r.it.page;
+      go.setAttribute('aria-label', 'गाइड खोलें: ' + r.it.title);
+      actions.appendChild(go);
+    } else {
+      var read = el('button', 'btn', 'पढ़ें');
+      read.type = 'button';
+      read.setAttribute('aria-label', 'पढ़ें: ' + r.it.title);
+      read.addEventListener('click', function () { openReader(r.it, read); });
+      actions.appendChild(read);
+    }
 
     var dl = el('a', 'btn btn-quiet', 'डाउनलोड');
     dl.href = r.it.file;
@@ -168,7 +206,9 @@
   }
 
   function render() {
-    var active = state.q || state.course || state.paper || state.topic || state.format;
+    /* the library page opens with the whole catalogue listed; a course page
+       always has its programme, so both are 'active' from the first paint */
+    var active = MODE === 'library' || state.q || state.course || state.paper || state.topic || state.format || state.prog || state.year;
     if (!active) {
       cards.replaceChildren();
       cards.hidden = true;
@@ -205,6 +245,7 @@
   }
 
   function syncUrl() {
+    if (MODE === 'course') return;
     var u = new URL(location.href);
     [['q', state.q], ['course', state.course], ['paper', state.paper], ['topic', state.topic], ['format', state.format]].forEach(function (pair) {
       if (pair[1]) u.searchParams.set(pair[0], pair[1]); else u.searchParams.delete(pair[0]);
@@ -239,13 +280,26 @@
     filterToggle.setAttribute('aria-expanded', String(!open));
   });
 
-  /* ---- course tiles: two levels (स्नातक / स्नातकोत्तर), every tile the same weight ---- */
+  /* ---- tiles: programme tiles on the home page, year tiles on a course page ---- */
+  function progCount(p) {
+    return (p.courses || []).reduce(function (a, c) { return a + countOf(c); }, 0) + (p.count || 0);
+  }
+
+  function renderHomeTiles() {
+    PROGS.forEach(function (p) {
+      var grid = document.querySelector('.tile-grid[data-level="' + p.level + '"]');
+      if (!grid) return;
+      var a = el('a', 'tile');
+      a.href = '/' + p.page;
+      a.appendChild(document.createTextNode(p.label));
+      a.appendChild(el('span', null, progCount(p) + ' सामग्री'));
+      grid.appendChild(a);
+    });
+  }
+
   var tileBox = $('tiles');
-  var SHORT = window.GS_TILE_LABELS || {};
-  var PAGES = window.GS_COURSE_PAGES || {};
-  var SECTIONS = window.GS_TILE_SECTIONS || [];
   var byLabel = function (a, b) { return String(COURSES[a] || a).localeCompare(String(COURSES[b] || b), 'hi'); };
-  var countOf = function (c) { return records.filter(function (r) { return r.course === c; }).length; };
+  function countOf(c) { return records.filter(function (r) { return r.course === c; }).length; }
   var COURSE_KEYS = Object.keys(COURSES).filter(function (c) {
     return records.some(function (r) { return r.course === c; });
   }).sort(byLabel);
@@ -260,47 +314,45 @@
     state.paper = ''; state.topic = ''; state.shown = PAGE;
     courseEl.value = state.course;
     refreshOptions(); render();
-    if (state.course) $('library').scrollIntoView({ block: 'start' });
   }
 
-  function makeTile(c) {
-    var page = PAGES[c];
-    var n = page ? page.count : countOf(c);
-    var label = SHORT[c] || (page && page.label) || COURSES[c] || c;
-    var node = el(page ? 'a' : 'button', 'tile');
-    if (page) node.href = page.path;
-    else { node.type = 'button'; node.dataset.course = c; node.addEventListener('click', function () { pickCourse(c); }); }
-    node.appendChild(document.createTextNode(label));
-    node.appendChild(el('span', null, n + ' सामग्री'));
-    return node;
+  function pickYear(label) {
+    state.year = label;
+    state.shown = PAGE;
+    refreshOptions();
+    render();
+    document.querySelectorAll('.tile[data-year]').forEach(function (b) {
+      b.setAttribute('aria-pressed', String((b.dataset.year || '') === state.year));
+    });
   }
 
-  var placed = [];
-  SECTIONS.forEach(function (sec) {
-    var keys = sec.keys.filter(function (c) { return PAGES[c] || countOf(c) > 0; });
-    placed = placed.concat(keys);
-    if (!keys.length) return;
-    var box = el('div', 'grp');
-    box.appendChild(el('h2', null, sec.title));
-    if (sec.note) box.appendChild(el('p', null, sec.note));
-    var grid = el('div', 'tile-grid');
-    keys.forEach(function (c) { grid.appendChild(makeTile(c)); });
-    box.appendChild(grid);
-    tileBox.appendChild(box);
-  });
-
-  /* A course that has material but no section yet still gets a tile, so nothing
-     drops off the page when a new course is added to gs-data.js. */
-  var leftovers = COURSE_KEYS.filter(function (c) {
-    return c !== 'books' && c !== 'jobs' && placed.indexOf(c) < 0;
-  });
-  if (leftovers.length) {
-    var lastGrid = tileBox.querySelector('.grp:last-child .tile-grid');
-    if (!lastGrid) {
-      var g = el('div', 'grp'), grid2 = el('div', 'tile-grid');
-      g.appendChild(grid2); tileBox.appendChild(g); lastGrid = grid2;
+  if (MODE === 'course' && tileBox) {
+    var prog = PROGS.filter(function (p) { return p.key === PROG_KEY; })[0];
+    if (prog) {
+      state.prog = prog.key;
+      if (countEl) countEl.textContent = String(progCount(prog));
+      var yearGrid = el('div', 'tile-grid');
+      var allTile = el('button', 'tile');
+      allTile.type = 'button';
+      allTile.dataset.year = '';
+      allTile.appendChild(document.createTextNode('सभी'));
+      allTile.appendChild(el('span', null, progCount(prog) + ' सामग्री'));
+      allTile.addEventListener('click', function () { pickYear(''); });
+      yearGrid.appendChild(allTile);
+      (prog.years || []).forEach(function (y) {
+        var b = el('button', 'tile');
+        b.type = 'button';
+        b.dataset.year = y.label;
+        b.appendChild(document.createTextNode(y.label));
+        b.appendChild(el('span', null, (y.courses || []).reduce(function (a, c) { return a + countOf(c); }, 0) + ' सामग्री'));
+        b.addEventListener('click', function () { pickYear(y.label); });
+        yearGrid.appendChild(b);
+      });
+      tileBox.appendChild(yearGrid);
+      var courseRow = courseEl && courseEl.parentNode;
+      if (courseRow && courseRow.tagName === 'LABEL') courseRow.hidden = true;
+      pickYear('');
     }
-    leftovers.forEach(function (c) { lastGrid.appendChild(makeTile(c)); });
   }
 
   /* ---- deep links: ?q=… and #gs-resource-<n> ---- */
