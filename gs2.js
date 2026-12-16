@@ -25,6 +25,7 @@
         : ((it.file.match(/^(ba[123]|ma[234]|maeng1|baeng1|baeng2|mahindi[12])-/) || [])[1] || 'maps');
       if (it.file.indexOf('ma3-ma4-') === 0) course = 'maps';
       if (group === 'list-guide-ma-sanskrit') course = 'ma' + it.sem;
+      if (it.course) course = it.course;
 
       var paper = '';
       var p = it.file.match(/-paper(\d+)-/), dse = it.file.match(/-dse(\d)-/);
@@ -48,8 +49,9 @@
       if (course === 'mahindi1') paper = /-paper4-/.test(it.file) ? 'पेपर 4: हिंदी भाषा एवं भाषा विज्ञान' : /-paper3-/.test(it.file) ? 'पेपर 3: कथा साहित्य' : /-paper2-/.test(it.file) ? 'पेपर 2: प्राचीन एवं मध्यकालीन काव्य' : 'पेपर 1: हिंदी साहित्य का इतिहास';
       if (!paper) paper = 'संयुक्त / सामान्य';
 
+      if (it.paper) paper = it.paper;
       var rule = RULES.find(function (r) { return new RegExp(r[0]).test(it.file); });
-      var topic = rule ? rule[1] : course === 'books' ? 'पुस्तक-सारांश' : course === 'jobs' ? 'भर्ती-संग्रह' : 'अन्य अध्ययन-पाठ';
+      var topic = it.topic || (rule ? rule[1] : course === 'books' ? 'पुस्तक-सारांश' : course === 'jobs' ? 'भर्ती-संग्रह' : 'अन्य अध्ययन-पाठ');
 
       var sentence = (it.detail || '').split('।')[0].trim();
       var preview = sentence ? sentence + '।' : (it.detail || '');
