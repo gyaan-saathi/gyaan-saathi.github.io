@@ -1321,5 +1321,41 @@
   "path": "study/ma-sanskrit/sem3/p4-gadya-champu/p4-gadya-champu-guide.pdf",
   "src": "https://www.dauniv.ac.in/public/frontassets/syllabus/M.A.Sanskrit_I_II_III_IVSem201920Onwards.pdf",
   "order": 608
+ },
+ {
+  "course": "MASANSKRIT",
+  "stream": "",
+  "subject": "Sanskrit",
+  "title": "एम.ए. संस्कृत, प्रथम सेमेस्टर — प्रथम प्रश्न पत्र: वेद (अध्ययन-सामग्री)",
+  "path": "study/ma-sanskrit/sem1/p1-ved/p1-ved-guide.pdf",
+  "src": "https://www.dauniv.ac.in/public/frontassets/syllabus/M.A.Sanskrit_I_II_III_IVSem201920Onwards.pdf",
+  "order": 609
+ },
+ {
+  "course": "MASANSKRIT",
+  "stream": "",
+  "subject": "Sanskrit",
+  "title": "एम.ए. संस्कृत, प्रथम सेमेस्टर — द्वितीय प्रश्न पत्र: वेदांग (अध्ययन-सामग्री)",
+  "path": "study/ma-sanskrit/sem1/p2-vedanga/p2-vedanga-guide.pdf",
+  "src": "https://www.dauniv.ac.in/public/frontassets/syllabus/M.A.Sanskrit_I_II_III_IVSem201920Onwards.pdf",
+  "order": 610
+ },
+ {
+  "course": "MASANSKRIT",
+  "stream": "",
+  "subject": "Sanskrit",
+  "title": "एम.ए. संस्कृत, प्रथम सेमेस्टर — तृतीय प्रश्न पत्र: पालि, प्राकृत तथा भाषाविज्ञान (अध्ययन-सामग्री)",
+  "path": "study/ma-sanskrit/sem1/p3-pali-prakrit-bhashavigyan/p3-pali-prakrit-bhashavigyan-guide.pdf",
+  "src": "https://www.dauniv.ac.in/public/frontassets/syllabus/M.A.Sanskrit_I_II_III_IVSem201920Onwards.pdf",
+  "order": 611
+ },
+ {
+  "course": "MASANSKRIT",
+  "stream": "",
+  "subject": "Sanskrit",
+  "title": "एम.ए. संस्कृत, प्रथम सेमेस्टर — चतुर्थ प्रश्न पत्र: काव्य (अध्ययन-सामग्री)",
+  "path": "study/ma-sanskrit/sem1/p4-kavya/p4-kavya-guide.pdf",
+  "src": "https://www.dauniv.ac.in/public/frontassets/syllabus/M.A.Sanskrit_I_II_III_IVSem201920Onwards.pdf",
+  "order": 612
  }
 ]
