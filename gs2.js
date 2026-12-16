@@ -168,6 +168,19 @@
   }
 
   function render() {
+    var active = state.q || state.course || state.paper || state.topic || state.format;
+    if (!active) {
+      cards.replaceChildren();
+      cards.hidden = true;
+      emptyEl.hidden = true;
+      moreBtn.hidden = true;
+      statusEl.textContent = 'कुल ' + total + ' सामग्री · पहले ऊपर से अपना कोर्स चुनिए, फिर उसके पेपर दिखेंगे';
+      document.querySelectorAll('.tile').forEach(function (b) {
+        b.setAttribute('aria-pressed', 'false');
+      });
+      syncUrl();
+      return;
+    }
     var found = matches();
     var shown = Math.min(state.shown, found.length);
     cards.replaceChildren();
@@ -226,16 +239,18 @@
     filterToggle.setAttribute('aria-expanded', String(!open));
   });
 
-  /* ---- course tiles ---- */
+  /* ---- course tiles: every course that has material, in one neutral order ---- */
   var tileBox = $('tiles');
-  var TILE_COURSES = ['ba1', 'ba2', 'ba3', 'ma1', 'ma2', 'ma3', 'ma4'];
-  Object.keys(COURSES).forEach(function (c) {
+  var byLabel = function (a, b) { return String(COURSES[a] || a).localeCompare(String(COURSES[b] || b), 'hi'); };
+  var COURSE_KEYS = Object.keys(COURSES).filter(function (c) {
+    return records.some(function (r) { return r.course === c; });
+  }).sort(byLabel);
+  COURSE_KEYS.forEach(function (c) {
     var n = records.filter(function (r) { return r.course === c; }).length;
-    if (!n) return;
     var o = el('option', null, COURSES[c] + ' (' + n + ')');
     o.value = c;
     courseEl.appendChild(o);
-    if (TILE_COURSES.indexOf(c) < 0) return;
+    if (c === 'books' || c === 'jobs') return;
     var b = el('button', 'tile');
     b.type = 'button';
     b.dataset.course = c;
