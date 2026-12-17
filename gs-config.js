@@ -14,7 +14,8 @@ Object.assign(window.GS_COURSES, {
   'msc-textile1y':'एम.एस-सी. Textile & Clothing (1-वर्षीय)', 'msc-textile2y':'एम.एस-सी. Textile & Clothing (2-वर्षीय)',
   'msc-pharmchem':'एम.एस-सी. Pharmaceutical Chemistry', 'msc-pharmchem2y':'एम.एस-सी. Pharmaceutical Chemistry (2-वर्षीय)',
   'msc-physics':'एम.एस-सी. Physics',
-  'mscphy2y-s3':'एम.एस-सी. भौतिकी (दो वर्षीय), सेमेस्टर 3'
+  'mscphy2y-s3':'एम.एस-सी. भौतिकी (दो वर्षीय), सेमेस्टर 3',
+  'bscbio-s1':'बी.एस-सी. जैव-रसायन, सेमेस्टर 1', 'bscbio-s2':'बी.एस-सी. जैव-रसायन, सेमेस्टर 2', 'bscbio-s3':'बी.एस-सी. जैव-रसायन, सेमेस्टर 3', 'bscbio-s4':'बी.एस-सी. जैव-रसायन, सेमेस्टर 4', 'bscbio-s5':'बी.एस-सी. जैव-रसायन, सेमेस्टर 5', 'bscbio-s6':'बी.एस-सी. जैव-रसायन, सेमेस्टर 6'
 });
 
 window.GS_TOPIC_RULES = [
@@ -34,6 +35,8 @@ window.GS_PROGRAMMES = [
           {label:'वर्ष 3', courses:['ba3']}]},
   {key:'bsc', label:'बी.एस-सी.', level:'ug', type:'page', page:'study/bsc/',
    courses:['bsc-biochem','bsc-physics']},
+  {key:'bsc-biochemistry', label:'बी.एस-सी. बायोकेमिस्ट्री', level:'ug', type:'page', page:'study/bsc-biochemistry/',
+   courses:['bscbio-s1','bscbio-s2','bscbio-s3','bscbio-s4','bscbio-s5','bscbio-s6']},
   {key:'bcom', label:'बी.कॉम.', level:'ug', type:'page', page:'study/bcom/',
    courses:['bcom-y1','bcom-s1','bcom-s2']},
 
