@@ -50,10 +50,10 @@ ul,ol{margin:0;padding:0;list-style:none}
 
 /* Nav */
 .topnav{background:#fff;border-bottom:1px solid var(--line)}
-.topnav ul{display:flex;gap:8px;overflow-x:auto;padding:12px 20px;max-width:var(--wrap);margin:0 auto;scrollbar-width:thin}
+.topnav ul{display:flex;gap:8px;overflow-x:auto;padding:12px 20px;max-width:var(--wrap);margin:0 auto;scrollbar-width:thin;mask-image:linear-gradient(to right,#000 calc(100% - 34px),transparent 100%)}
 .topnav a{display:inline-flex;align-items:center;min-height:42px;padding:8px 15px;border:1px solid var(--line);border-radius:999px;color:var(--brand);font-size:15px;font-weight:600;text-decoration:none;white-space:nowrap}
 .topnav a:hover{background:var(--brand-soft);border-color:#c3cbf0}
-@media (min-width:900px){.topnav ul{flex-wrap:wrap;overflow:visible}}
+@media (min-width:900px){.topnav ul{flex-wrap:wrap;overflow:visible;mask-image:none}}
 
 /* Section shells */
 .section{padding:44px 0 8px}
@@ -182,7 +182,7 @@ ul,ol{margin:0;padding:0;list-style:none}
 /* Scroll strips keep their swipe behaviour but lose the grey scrollbar bar,
    with a soft fade at the right edge as the hint that more pills exist. */
 @media (max-width:899px){
-  .topnav ul{scrollbar-width:none;-ms-overflow-style:none;mask-image:linear-gradient(to right,#000 92%,transparent)}
+  .topnav ul{scrollbar-width:none;-ms-overflow-style:none;mask-image:linear-gradient(to right,#000 calc(100% - 34px),transparent 100%)}
   .topnav ul::-webkit-scrollbar{display:none}
 }
 @media (max-width:639px){
