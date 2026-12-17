@@ -13,7 +13,8 @@ Object.assign(window.GS_COURSES, {
   'msc-biochem':'एम.एस-सी. Biochemistry', 'msc-biochem1y':'एम.एस-सी. Biochemistry (1-वर्षीय)',
   'msc-textile1y':'एम.एस-सी. Textile & Clothing (1-वर्षीय)', 'msc-textile2y':'एम.एस-सी. Textile & Clothing (2-वर्षीय)',
   'msc-pharmchem':'एम.एस-सी. Pharmaceutical Chemistry', 'msc-pharmchem2y':'एम.एस-सी. Pharmaceutical Chemistry (2-वर्षीय)',
-  'msc-physics':'एम.एस-सी. Physics'
+  'msc-physics':'एम.एस-सी. Physics',
+  'mscphy2y-s3':'एम.एस-सी. भौतिकी (दो वर्षीय), सेमेस्टर 3'
 });
 
 window.GS_TOPIC_RULES = [
@@ -53,6 +54,8 @@ window.GS_PROGRAMMES = [
    years:[{label:'सेमेस्टर 1', courses:['maeng1']}]},
   {key:'msc', label:'एम.एस-सी.', level:'pg', type:'page', page:'study/msc/',
    courses:['msc-biochem','msc-biochem1y','msc-textile1y','msc-textile2y','msc-pharmchem','msc-pharmchem2y','msc-physics']},
+  {key:'msc-physics-2y', label:'एम.एस-सी. भौतिकी (दो वर्षीय)', level:'pg', type:'page', page:'study/msc-physics/',
+   courses:['mscphy2y-s3']},
   {key:'mcom', label:'एम.कॉम.', level:'pg', type:'page', page:'study/mcom/',
    courses:['mcom-s1','mcom-s2','mcom-s3','mcom-s4']},
   {key:'general', label:'संयुक्त / सामान्य अध्ययन', level:'pg', type:'library', page:'study/general/',
