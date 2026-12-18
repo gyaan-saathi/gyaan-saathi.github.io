@@ -6,7 +6,7 @@ window.GS_COURSES = {ba1:'बी.ए. प्रथम वर्ष',ba2:'बी.
    (B.Com, M.Com, M.A. History, B.Sc., M.Sc.). The keys carry the year,
    semester or subject so the library can filter them like any other course. */
 Object.assign(window.GS_COURSES, {
-  'bcom-y1':'बी.कॉम. प्रथम वर्ष', 'bcom-s1':'बी.कॉम. सेमेस्टर 1', 'bcom-s2':'बी.कॉम. सेमेस्टर 2',
+  'bcom-y1':'बी.कॉम. प्रथम वर्ष', 'bcom-s1':'बी.कॉम. सेमेस्टर 1', 'bcom-s2':'बी.कॉम. सेमेस्टर 2', 'bcom-y3':'बी.कॉम. तृतीय वर्ष',
   'mcom-s1':'एम.कॉम. सेमेस्टर 1', 'mcom-s2':'एम.कॉम. सेमेस्टर 2', 'mcom-s3':'एम.कॉम. सेमेस्टर 3', 'mcom-s4':'एम.कॉम. सेमेस्टर 4',
   'mahis-s1':'एम.ए. इतिहास सेमेस्टर 1', 'mahis-s2':'एम.ए. इतिहास सेमेस्टर 2',
   'bsc-biochem':'बी.एस-सी. Biochemistry', 'bsc-physics':'बी.एस-सी. Physics (Honours)',
