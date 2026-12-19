@@ -1,0 +1,28 @@
+/* समय-सीमा बोर्ड: "कितने दिन बाकी" badge and the soon marker.
+   The dates themselves are written in the page; this only computes the count. */
+(function () {
+  'use strict';
+  var rows = document.querySelectorAll('[data-lastdate]');
+  if (!rows.length) return;
+
+  var now = new Date();
+  var today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+
+  Array.prototype.forEach.call(rows, function (row) {
+    var raw = row.getAttribute('data-lastdate');
+    var parts = raw ? raw.split('-') : [];
+    if (parts.length !== 3) return;
+    var target = new Date(Number(parts[0]), Number(parts[1]) - 1, Number(parts[2]));
+    var diff = Math.round((target - today) / 86400000);
+    var badge = row.querySelector('.dl-days');
+    if (diff < 0) {
+      if (badge) badge.hidden = true;
+      return;
+    }
+    if (diff <= 2) row.classList.add('soon');
+    if (!badge) return;
+    if (diff === 0) badge.textContent = 'आज आखिरी दिन';
+    else if (diff === 1) badge.textContent = 'कल आखिरी दिन';
+    else badge.textContent = diff + ' दिन बाकी';
+  });
+})();
