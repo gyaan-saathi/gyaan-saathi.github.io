@@ -1,0 +1,18 @@
+<!doctype html><meta charset="utf-8"><title>R</title>
+<style>html,body{margin:0}iframe{border:0}</style>
+<iframe id="f" style="width:390px;height:900px"></iframe>
+<script>
+var f=document.getElementById('f');
+f.src='updates.html';
+f.onload=function(){setTimeout(function(){
+ var d=f.contentDocument, w=f.contentWindow;
+ var before=d.querySelector('nav.topnav a').textContent.trim();
+ var hiBtn=d.querySelector('button[data-gs-lang="hi"]');
+ hiBtn.click();
+ var after=d.querySelector('nav.topnav a').textContent.trim();
+ var ls=w.localStorage.getItem('gs_lang');
+ var note=!!d.getElementById('gs-lang-note');
+ var enLeft=d.querySelectorAll('[lang="en"]').length;
+ document.title='R|'+before+'|'+after+'|ls='+ls+'|note='+note+'|enLeft='+enLeft;
+},1200)};
+</script>

@@ -1,60 +1,196 @@
-/* बड़ा अक्षर (text size) — shared control for every page.
-   Adds अ− / अ / अ+ to the site menu (or a small floating control on pages
-   without a menu) and remembers the choice in localStorage. */
+/* Gyaan Saathi shared page tools: बड़ा अक्षर (text size) + हिंदी/English.
+   Both choices are remembered in localStorage and applied on every page.
+
+   The language switch is deliberately partial and says so: it changes the
+   menu, headings, section names, buttons and filter labels that we have a
+   translation for. Everything else stays in Hindi and keeps lang="hi". */
 (function () {
   'use strict';
 
-  var KEY = 'gs_textsize';
+  var TS_KEY = 'gs_textsize';
+  var LANG_KEY = 'gs_lang';
   var root = document.documentElement;
 
-  function read() {
-    try {
-      var v = localStorage.getItem(KEY);
-      return (v === '2' || v === '3') ? v : '1';
-    } catch (e) { return '1'; }
+  /* ---------- remembered choices ---------- */
+  function readTs() {
+    try { var v = localStorage.getItem(TS_KEY); return (v === '2' || v === '3') ? v : '1'; }
+    catch (e) { return '1'; }
+  }
+  function readLang() {
+    try { return localStorage.getItem(LANG_KEY) === 'en' ? 'en' : 'hi'; }
+    catch (e) { return 'hi'; }
   }
 
-  function apply(v) {
-    if (v === '1') root.removeAttribute('data-ts');
-    else root.setAttribute('data-ts', v);
-    var buttons = document.querySelectorAll('[data-gs-ts]');
-    for (var i = 0; i < buttons.length; i++) {
-      buttons[i].setAttribute('aria-pressed', String(buttons[i].getAttribute('data-gs-ts') === v));
+  var currentTs = readTs();
+  var currentLang = readLang();
+
+  function applyTs() {
+    if (currentTs === '1') root.removeAttribute('data-ts');
+    else root.setAttribute('data-ts', currentTs);
+    var b = document.querySelectorAll('[data-gs-ts]');
+    for (var i = 0; i < b.length; i++) b[i].setAttribute('aria-pressed', String(b[i].getAttribute('data-gs-ts') === currentTs));
+  }
+
+  /* ---------- language ---------- */
+  var WORDS = {
+    'अध्ययन लाइब्रेरी': 'Study library',
+    'अध्ययन सामग्री': 'Study material',
+    'नौकरी': 'Jobs',
+    'छात्र अपडेट + audio': 'Student updates + audio',
+    'छात्र अपडेट': 'Student updates',
+    'दैनिक समाचार + audio': 'Daily news + audio',
+    'दैनिक समाचार': 'Daily news',
+    'परीक्षा Current Affairs': 'Exam current affairs',
+    'मुफ़्त ई-बुक्स': 'Free e-books',
+    'परीक्षा केंद्र': 'Exam hub',
+    'पुराने प्रश्नपत्र': 'Past papers',
+    'समय-सीमा': 'Deadlines',
+    'समय-सीमा बोर्ड': 'Deadline board',
+    'आज खुली आखिरी तारीखें': 'Open deadlines',
+    'बंद हो चुके': 'Closed',
+    'आखिरी तारीखें': 'Last dates',
+    'सीखें · समझें · आगे बढ़ें': 'Learn · understand · move ahead',
+    'क्या खोज रहे हैं?': 'What are you looking for?',
+    'विषय': 'Topic',
+    'क्षेत्र': 'Area',
+    'सभी विषय': 'All topics',
+    'सभी क्षेत्र': 'All areas',
+    'पढ़ें': 'Read',
+    'खोलें': 'Open',
+    'खोजें': 'Search',
+    'डाउनलोड करें': 'Download',
+    'Audio डाउनलोड करें': 'Download audio',
+    'और देखें': 'See more',
+    'पद': 'Post',
+    'संख्या': 'Posts',
+    'योग्यता': 'Qualification',
+    'फ़ीस': 'Fee',
+    'आवेदन': 'How to apply',
+    'official notice': 'official notice',
+    'official notice से verify किया': 'verified against the official notice',
+    'आखिरी जाँच: 19 दिसंबर 2026': 'Last checked: 19 December 2026',
+    'Created by Meera': 'Created by Meera',
+    'संपर्क': 'Contact',
+    'गोपनीयता और उपयोग': 'Privacy and use',
+    'मुफ़्त · बिना LOGIN': 'Free · no login'
+  };
+
+  var SEL = 'nav.topnav a, nav[aria-label] a, h1, h2, h3, .eyebrow, .btn, button, label, option, dt, th, .gs-word';
+
+  function setEnglish() {
+    var els = document.querySelectorAll(SEL);
+    for (var i = 0; i < els.length; i++) {
+      var el = els[i];
+      if (el.hasAttribute('data-gs-ts')) continue;          /* size buttons keep their own labels */
+      var key = (el.textContent || '').trim();
+      if (!key) continue;
+      if (!el.hasAttribute('data-gs-orig')) el.setAttribute('data-gs-orig', key);
+      var orig = el.getAttribute('data-gs-orig');
+      var en = WORDS[orig];
+      if (en) {
+        el.textContent = en;
+        el.setAttribute('lang', 'en');
+      } else {
+        el.setAttribute('lang', 'hi');
+      }
     }
+    document.querySelectorAll('nav.topnav').forEach(function (nav) {
+      if (nav.getAttribute('aria-label')) nav.setAttribute('data-gs-aria', nav.getAttribute('aria-label'));
+      nav.setAttribute('aria-label', 'Main navigation');
+    });
+    showNotice(true);
   }
 
-  var current = read();
-  apply(current);
+  function setHindi() {
+    var els = document.querySelectorAll('[data-gs-orig]');
+    for (var i = 0; i < els.length; i++) {
+      els[i].textContent = els[i].getAttribute('data-gs-orig');
+      els[i].removeAttribute('lang');
+    }
+    document.querySelectorAll('nav.topnav').forEach(function (nav) {
+      if (nav.getAttribute('data-gs-aria')) nav.setAttribute('aria-label', nav.getAttribute('data-gs-aria'));
+    });
+    showNotice(false);
+  }
 
-  var STEPS = [
-    ['1', 'अ−', 'छोटा अक्षर'],
-    ['2', 'अ', 'सामान्य अक्षर'],
-    ['3', 'अ+', 'बड़ा अक्षर']
-  ];
+  /* honest line shown while English is on */
+  function showNotice(on) {
+    var id = 'gs-lang-note';
+    var el = document.getElementById(id);
+    if (!on) { if (el) el.remove(); return; }
+    if (el || !document.body) return;
+    el = document.createElement('p');
+    el.id = id;
+    el.setAttribute('lang', 'en');
+    el.setAttribute('style', 'margin:0;padding:.6rem 1rem;background:#eef1fb;color:#1f2f6e;' +
+      'font-size:.8125rem;font-weight:600;text-align:center;border-bottom:1px solid #d9dbe3');
+    el.textContent = 'English mode: the menu, headings, buttons and filter labels are translated. ' +
+      'Study material, notices and news stay in Hindi.';
+    document.body.insertBefore(el, document.body.firstChild);
+  }
+
+  function applyLang() {
+    /* the page stays a Hindi page; translated pieces carry lang="en" */
+    root.lang = 'hi';
+    root.setAttribute('data-lang', currentLang);
+    if (currentLang === 'en') setEnglish();
+    else setHindi();
+    var b = document.querySelectorAll('[data-gs-lang]');
+    for (var i = 0; i < b.length; i++) b[i].setAttribute('aria-pressed', String(b[i].getAttribute('data-gs-lang') === currentLang));
+  }
+
+  /* ---------- controls ---------- */
+  function btn(attrs, text, title) {
+    var b = document.createElement('button');
+    b.type = 'button';
+    for (var k in attrs) if (Object.prototype.hasOwnProperty.call(attrs, k)) b.setAttribute(k, attrs[k]);
+    b.textContent = text;
+    b.title = title;
+    b.setAttribute('aria-label', title);
+    return b;
+  }
 
   function build() {
-    var box = document.createElement('span');
-    box.className = 'gs-tsize';
-    box.setAttribute('role', 'group');
-    box.setAttribute('aria-label', 'अक्षर का आकार');
-    for (var i = 0; i < STEPS.length; i++) {
-      var b = document.createElement('button');
-      b.type = 'button';
-      b.setAttribute('data-gs-ts', STEPS[i][0]);
-      b.setAttribute('aria-pressed', String(STEPS[i][0] === current));
-      b.setAttribute('title', STEPS[i][2]);
-      b.setAttribute('aria-label', STEPS[i][2]);
-      b.textContent = STEPS[i][1];
-      box.appendChild(b);
-    }
-    box.addEventListener('click', function (ev) {
-      var btn = ev.target.closest ? ev.target.closest('button[data-gs-ts]') : null;
-      if (!btn) return;
-      current = btn.getAttribute('data-gs-ts');
-      try { localStorage.setItem(KEY, current); } catch (e) {}
-      apply(current);
+    var wrap = document.createElement('span');
+    wrap.className = 'gs-tools';
+    wrap.setAttribute('role', 'group');
+    wrap.setAttribute('aria-label', 'भाषा और अक्षर का आकार');
+
+    var lang = document.createElement('span');
+    lang.className = 'gs-seg gs-lang';
+    lang.setAttribute('role', 'group');
+    lang.setAttribute('aria-label', 'भाषा');
+    lang.appendChild(btn({ 'data-gs-lang': 'hi', 'aria-pressed': 'true' }, 'हिंदी', 'हिंदी में देखें'));
+    lang.appendChild(btn({ 'data-gs-lang': 'en', 'aria-pressed': 'false' }, 'English', 'Show in English'));
+    wrap.appendChild(lang);
+
+    var size = document.createElement('span');
+    size.className = 'gs-seg gs-tsize';
+    size.setAttribute('role', 'group');
+    size.setAttribute('aria-label', 'अक्षर का आकार');
+    size.appendChild(btn({ 'data-gs-ts': '1', 'aria-pressed': 'true' }, 'अ−', 'छोटा अक्षर'));
+    size.appendChild(btn({ 'data-gs-ts': '2', 'aria-pressed': 'false' }, 'अ', 'सामान्य अक्षर'));
+    size.appendChild(btn({ 'data-gs-ts': '3', 'aria-pressed': 'false' }, 'अ+', 'बड़ा अक्षर'));
+    wrap.appendChild(size);
+
+    wrap.addEventListener('click', function (ev) {
+      var t = ev.target;
+      if (!t || !t.closest) return;
+      var l = t.closest('button[data-gs-lang]');
+      if (l) {
+        currentLang = l.getAttribute('data-gs-lang');
+        try { localStorage.setItem(LANG_KEY, currentLang); } catch (e) {}
+        applyLang();
+        return;
+      }
+      var s = t.closest('button[data-gs-ts]');
+      if (s) {
+        currentTs = s.getAttribute('data-gs-ts');
+        try { localStorage.setItem(TS_KEY, currentTs); } catch (e) {}
+        applyTs();
+      }
     });
-    return box;
+    return wrap;
   }
 
   function mount() {
@@ -68,7 +204,7 @@
       var ul = nav.querySelector('ul');
       if (ul) {
         var li = document.createElement('li');
-        li.className = 'gs-tsize-item';
+        li.className = 'gs-tools-item';
         li.appendChild(control);
         ul.insertBefore(li, ul.firstChild);
       } else {
@@ -78,6 +214,8 @@
       control.className += ' gs-float';
       document.body.appendChild(control);
     }
+    applyTs();
+    applyLang();
   }
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', mount);

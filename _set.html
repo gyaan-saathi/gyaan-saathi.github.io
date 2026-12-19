@@ -1,0 +1,6 @@
+<!doctype html><meta charset="utf-8"><title>s</title><script>
+var q=new URLSearchParams(location.search);
+if(q.get('lang')) localStorage.setItem('gs_lang', q.get('lang')); else localStorage.removeItem('gs_lang');
+if(q.get('ts')) localStorage.setItem('gs_textsize', q.get('ts')); else localStorage.removeItem('gs_textsize');
+document.title='set:'+(localStorage.getItem('gs_lang')||'none')+':'+(localStorage.getItem('gs_textsize')||'none');
+</script>

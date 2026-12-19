@@ -1,0 +1,17 @@
+<!doctype html><meta charset="utf-8"><title>L</title>
+<style>html,body{margin:0}iframe{border:0;display:block}</style>
+<iframe id="f"></iframe>
+<script>
+var q=new URLSearchParams(location.search);
+var f=document.getElementById('f'); f.style.width=(q.get('w')||'390')+'px'; f.style.height='900px'; f.src=q.get('u');
+f.onload=function(){setTimeout(function(){
+ try{
+  var d=f.contentDocument;
+  var navEn=Array.prototype.map.call(d.querySelectorAll('nav.topnav a'),function(a){return a.textContent.trim()}).slice(0,4).join('/');
+  var enCount=d.querySelectorAll('[lang="en"]').length, hiCount=d.querySelectorAll('[lang="hi"]').length;
+  var note=!!d.getElementById('gs-lang-note');
+  var btns=d.querySelectorAll('.gs-tools button').length;
+  document.title='L|'+d.documentElement.lang+'|'+d.documentElement.scrollWidth+'|'+d.documentElement.clientWidth+'|en='+enCount+'|hi='+hiCount+'|note='+note+'|btns='+btns+'|nav='+navEn;
+ }catch(e){document.title='ERR|'+e.message}
+},1200)};
+</script>
