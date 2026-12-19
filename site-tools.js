@@ -216,7 +216,7 @@
       document.body.appendChild(control);
     }
     applyTs();
-    applyLang();
+    if (!(document.body && document.body.hasAttribute('data-nolang'))) applyLang();
   }
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', mount);
