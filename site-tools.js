@@ -156,13 +156,14 @@
     wrap.setAttribute('role', 'group');
     wrap.setAttribute('aria-label', 'भाषा और अक्षर का आकार');
 
+    var noLang = document.body && document.body.hasAttribute('data-nolang');
     var lang = document.createElement('span');
     lang.className = 'gs-seg gs-lang';
     lang.setAttribute('role', 'group');
     lang.setAttribute('aria-label', 'भाषा');
     lang.appendChild(btn({ 'data-gs-lang': 'hi', 'aria-pressed': 'true' }, 'हिंदी', 'हिंदी में देखें'));
     lang.appendChild(btn({ 'data-gs-lang': 'en', 'aria-pressed': 'false' }, 'English', 'Show in English'));
-    wrap.appendChild(lang);
+    if (!noLang) wrap.appendChild(lang);
 
     var size = document.createElement('span');
     size.className = 'gs-seg gs-tsize';

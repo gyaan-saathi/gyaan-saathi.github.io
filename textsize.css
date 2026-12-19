@@ -7,8 +7,8 @@ html{overflow-wrap:break-word}
 html[data-ts="2"]{font-size:110%}
 html[data-ts="3"]{font-size:125%}
 
-.gs-tools{display:inline-flex;align-items:center;gap:4px;vertical-align:middle}
-.gs-seg{display:inline-flex;align-items:center;gap:2px;padding:2px;border:1px solid var(--line,#d9dbe3);
+.gs-tools{display:inline-flex;flex-wrap:nowrap;align-items:center;gap:4px;vertical-align:middle;white-space:nowrap}
+.gs-seg{display:inline-flex;flex-wrap:nowrap;align-items:center;gap:2px;padding:2px;border:1px solid var(--line,#d9dbe3);
   border-radius:999px;background:#fff}
 .gs-tools button{appearance:none;border:0;background:transparent;color:var(--brand,#1f2f6e);font:inherit;
   font-size:0.875rem;font-weight:700;line-height:1;min-height:2.375rem;padding:0.4rem 0.55rem;
@@ -17,7 +17,7 @@ html[data-ts="3"]{font-size:125%}
 .gs-tools button:hover{background:var(--brand-soft,#eef1fb)}
 .gs-tools button[aria-pressed="true"]{background:var(--brand,#1f2f6e);color:#fff}
 .gs-tools button:focus-visible{outline:2px solid var(--gold,#d99a1c);outline-offset:2px}
-.gs-tools-item{display:inline-flex;align-items:center;margin-right:4px}
+.gs-tools-item{display:inline-flex;flex:0 0 auto;align-items:center;margin-right:4px}
 
 /* pages without a site menu get a small floating control instead */
 .gs-tools.gs-float{position:fixed;right:0.75rem;bottom:0.75rem;z-index:60;box-shadow:0 2px 10px rgba(15,23,42,.18)}
