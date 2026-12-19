@@ -1,6 +1,8 @@
 /* समय-सीमा बोर्ड (deadline board) - page styles.
    Sizes are in rem so the site-wide text-size setting also works here. */
 
+#dl-title{margin-top:1rem}
+
 .dl-meta{display:flex;flex-wrap:wrap;gap:.5rem .9rem;align-items:center;margin:0 0 .4rem;font-size:.875rem;color:var(--muted)}
 .dl-meta strong{color:var(--ink)}
 
