@@ -1,11 +1,11 @@
 {
   "page": "Exam hub coverage and gaps",
   "route": "/exams/coverage/",
-  "as_on": "2026-12-18",
+  "as_on": "2026-12-19",
   "pyq_pages": 6,
   "paper_sets": 5,
-  "original_lessons": 19,
+  "original_lessons": 20,
   "question_vs_solution_coverage": "CSAT spans Q1-80 but worked-solution coverage is partial; selected-question sets are separately labelled.",
   "railway": "Original general lessons available; one bounded Railway Level-1 (CEN 09/2025) pattern reference added 30 Nov 2026; other railway notices not covered; no railway PYQ; SSC/IBPS page is not a railway pattern reference.",
-  "newest_lesson": "/exams/reasoning-3/ (direction sense and order-ranking, 18 Dec 2026)"
+  "newest_lesson": "/exams/quant-4/ (mensuration, 19 Dec 2026)"
 }
