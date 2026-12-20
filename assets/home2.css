@@ -311,3 +311,7 @@ main{padding-bottom:1rem}
 .topnav .gs-tools{flex:0 0 100%;order:-1;margin:0 0 .35rem}
 @media (min-width:900px){.topnav .gs-tools{flex:0 0 auto;order:0;margin:0 0 0 auto}}
 @media (min-width:900px){.topnav .gs-tools{flex:0 0 auto;order:1;margin:0 0 0 auto}}
+
+/* section content stays in the same 1120px column as the hero and notice */
+.page > .section{width:min(1120px,100% - 2rem);margin-inline:auto}
+.page > .hint{width:min(1120px,100% - 2rem);margin-inline:auto;color:var(--p2-muted);font-size:.84rem}
