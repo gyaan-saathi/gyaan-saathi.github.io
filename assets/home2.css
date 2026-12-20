@@ -89,16 +89,20 @@ a{color:var(--p2-purple)}
 .p2-hero .lede{margin:0 0 .9rem;color:var(--p2-muted);font-size:.92rem;max-width:38rem}
 .hero-btns{margin:0;display:flex;flex-wrap:wrap;gap:.5rem}
 
-.contact-card{
+.p2-contact{
   display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.45rem .9rem;
   margin:0;padding:.75rem .85rem;border:1px solid var(--p2-line);
   border-radius:var(--p2-radius);background:var(--p2-card);font-size:.78rem;
-  box-shadow:var(--p2-shadow);align-self:start;
+  box-shadow:var(--p2-shadow);align-self:start;color:var(--p2-ink);
 }
-.contact-card div{min-width:0}
-.contact-card dt{color:var(--p2-muted);font-size:.68rem;margin:0}
-.contact-card dd{margin:0;font-weight:600;overflow-wrap:anywhere}
-.contact-card .credit{font-weight:600;color:var(--p2-muted)}
+.p2-contact dt{color:var(--p2-muted);font-size:.68rem;margin:0;font-weight:600}
+.p2-contact dd{margin:0;font-weight:700;color:var(--p2-ink);overflow-wrap:anywhere}
+.p2-contact a{color:var(--p2-purple)}
+.p2-contact .credit{color:var(--p2-muted);font-weight:600}
+.p2-contact div{min-width:0}
+.p2-contact dt{color:var(--p2-muted);font-size:.68rem;margin:0}
+.p2-contact dd{margin:0;font-weight:600;overflow-wrap:anywhere}
+.p2-contact .credit{font-weight:600;color:var(--p2-muted)}
 
 /* nav */
 .topnav{
@@ -107,7 +111,7 @@ a{color:var(--p2-purple)}
 }
 .topnav ul{
   list-style:none;margin:0;padding:.4rem 0 .55rem;
-  display:flex;gap:.3rem;overflow-x:auto;scrollbar-width:thin;
+  display:flex;flex-wrap:wrap;gap:.3rem;
   width:min(1120px,100% - 2rem);margin-inline:auto;
 }
 .topnav li{flex:0 0 auto}
@@ -118,7 +122,8 @@ a{color:var(--p2-purple)}
 }
 .topnav a:hover{border-color:var(--p2-purple);color:var(--p2-purple-strong);text-decoration:none}
 .topnav a[aria-current=page]{background:var(--p2-purple-soft);border-color:var(--p2-purple-soft);color:var(--p2-purple-strong);font-weight:700}
-.topnav .gs-tools{margin-left:auto}
+.topnav .gs-tools{flex:0 0 100%;order:-1;margin:0 0 .35rem}
+@media (min-width:900px){.topnav .gs-tools{flex:0 0 auto;order:0;margin:0 0 0 auto}}
 
 /* sections */
 main{padding-bottom:1rem}
@@ -224,7 +229,7 @@ main{padding-bottom:1rem}
 @media (min-width:900px){
   .hero-grid{grid-template-columns:1.6fr .9fr;align-items:start;gap:2rem}
   .p2-hero{padding:2.4rem 0 2.6rem}
-  .contact-card{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .p2-contact{grid-template-columns:repeat(2,minmax(0,1fr))}
   .topnav ul{flex-wrap:wrap;overflow:visible;padding:.35rem 0}
   .section{padding:2.2rem 0 .6rem}
   .tile-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
