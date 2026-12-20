@@ -6,7 +6,8 @@
   'use strict';
 
   /* Chrome strings follow the page language; catalogue text stays as written. */
-  var EN = /^en/i.test(document.documentElement.getAttribute('lang') || 'hi');
+  var EN = /^en/i.test(document.documentElement.getAttribute('lang') || 'hi') ||
+    (function () { try { return localStorage.getItem('gs_lang') === 'en'; } catch (e) { return false; } })();
   function T(hi, en) { return EN ? en : hi; }
 
   var ITEMS = window.GS_ITEMS || {};
