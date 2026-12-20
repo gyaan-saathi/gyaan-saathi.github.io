@@ -208,19 +208,37 @@
     showNotice(false);
   }
 
-  /* honest line shown while English is on */
+  /* honest line shown while English is on: one slim row, dismissible, once */
   function showNotice(on) {
     var id = 'gs-lang-note';
     var el = document.getElementById(id);
     if (!on) { if (el) el.remove(); return; }
     if (el || !document.body) return;
-    el = document.createElement('p');
+    var off = false;
+    try { off = localStorage.getItem('gs_note_off') === '1'; } catch (e) {}
+    if (off) return;
+    el = document.createElement('div');
     el.id = id;
     el.setAttribute('lang', 'en');
-    el.setAttribute('style', 'margin:0;padding:.6rem 1rem;background:#eef1fb;color:#1f2f6e;' +
-      'font-size:.8125rem;font-weight:600;text-align:center;border-bottom:1px solid #d9dbe3');
-    el.textContent = 'English mode: the menu, headings, buttons and filter labels are translated. ' +
-      'Study material, notices and news stay in Hindi.';
+    el.setAttribute('style', 'display:flex;align-items:center;gap:.5rem;margin:0;' +
+      'padding:.3rem .5rem .3rem .75rem;background:#eef1fb;color:#1f2f6e;' +
+      'font-size:.75rem;line-height:1.25;font-weight:600;border-bottom:1px solid #d9dbe3');
+    var txt = document.createElement('span');
+    txt.setAttribute('style', 'flex:1 1 auto;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis');
+    txt.textContent = 'English mode: menu and buttons only; material stays Hindi.';
+    var x = document.createElement('button');
+    x.type = 'button';
+    x.textContent = '\u2715';
+    x.title = 'English mode ki yeh suchna band karein';
+    x.setAttribute('aria-label', 'English mode ki yeh suchna band karein');
+    x.setAttribute('style', 'flex:0 0 auto;border:0;background:transparent;color:#1f2f6e;' +
+      'font:inherit;font-size:.875rem;line-height:1;padding:.25rem .4rem;cursor:pointer;border-radius:.375rem');
+    x.addEventListener('click', function () {
+      try { localStorage.setItem('gs_note_off', '1'); } catch (e) {}
+      el.remove();
+    });
+    el.appendChild(txt);
+    el.appendChild(x);
     document.body.insertBefore(el, document.body.firstChild);
   }
 
