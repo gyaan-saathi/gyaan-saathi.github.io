@@ -324,3 +324,5 @@ body .masthead .brand{display:inline-flex;align-items:center;gap:.55rem;color:va
 body .masthead .brand .brand-mark{display:inline-grid;width:34px;height:34px;place-items:center;border-radius:10px;background:var(--p2-purple);color:#fff;font-size:1rem;font-weight:700;line-height:1}
 body .masthead .brand .brand-name{display:inline;font-size:1rem;font-weight:700;color:var(--p2-ink)}
 body .masthead .brand-note{color:var(--p2-muted);font-size:.76rem;margin:0}
+
+body .head h1 span{color:inherit}
