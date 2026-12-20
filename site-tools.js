@@ -224,8 +224,9 @@
       'padding:.3rem .5rem .3rem .75rem;background:#eef1fb;color:#1f2f6e;' +
       'font-size:.75rem;line-height:1.25;font-weight:600;border-bottom:1px solid #d9dbe3');
     var txt = document.createElement('span');
-    txt.setAttribute('style', 'flex:1 1 auto;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis');
-    txt.textContent = 'English mode: menu only, material in Hindi.';
+    txt.setAttribute('style', 'flex:1 1 auto;min-width:0;display:-webkit-box;' +
+      '-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden');
+    txt.textContent = 'English mode: menu and buttons only. Study material stays Hindi.';
     var x = document.createElement('button');
     x.type = 'button';
     x.textContent = '\u2715';
