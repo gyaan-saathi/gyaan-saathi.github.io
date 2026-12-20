@@ -301,8 +301,16 @@
         var want = l.getAttribute('data-gs-lang');
         var path = here();
         var en = pick(EN_OF, path), hi = pick(HI_OF, path);
-        if (want === 'en' && en) { location.href = en; return; }
-        if (want === 'hi' && hi) { location.href = hi; return; }
+        if (want === 'en' && en) {
+          try { localStorage.setItem(LANG_KEY, 'en'); } catch (e) {}
+          location.href = en;
+          return;
+        }
+        if (want === 'hi' && hi) {
+          try { localStorage.setItem(LANG_KEY, 'hi'); } catch (e) {}
+          location.href = hi;
+          return;
+        }
         currentLang = want;
         try { localStorage.setItem(LANG_KEY, currentLang); } catch (e) {}
         applyLang();
@@ -340,7 +348,12 @@
       document.body.appendChild(control);
     }
     applyTs();
-    if (!(document.body && document.body.hasAttribute('data-nolang'))) applyLang();
+    var isEnPage = !!(document.body && document.body.hasAttribute('data-nolang'));
+    if (!isEnPage && currentLang === 'en') {
+      var twin = pick(EN_OF, here());
+      if (twin) { location.replace(twin + location.search + location.hash); return; }
+    }
+    if (!isEnPage) applyLang();
   }
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', mount);
