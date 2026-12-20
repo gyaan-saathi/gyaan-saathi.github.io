@@ -21,8 +21,8 @@
     '/updates-2026-12-19.html': '/en/updates-2026-12-19.html',
     '/updates-2026-12-18.html': '/en/updates-2026-12-18.html',
     '/news.html': '/en/news.html',
-    '/library/': '/en/study/',
-    '/library/index.html': '/en/study/',
+    '/library/': '/en/library/',
+    '/library/index.html': '/en/library/',
     '/study/': '/en/study/',
     '/study/ba/': '/en/study/ba/',
     '/study/bcom/': '/en/study/bcom/',
@@ -55,6 +55,8 @@
     '/news-2026-12-18.html': '/en/news-2026-12-18.html'
   };
   var HI_OF = {
+    '/en/library/': '/library/',
+    '/en/library/index.html': '/library/',
     '/en': '/',
     '/en/index.html': '/index.html',
     '/en/updates.html': '/updates.html',

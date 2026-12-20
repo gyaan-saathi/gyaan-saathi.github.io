@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
+<title>Gyaan Saathi | Full library — all study material</title>
+<meta content="The whole Gyaan Saathi library — all B.A., M.A. Sanskrit, M.A. Hindi and M.A. English material in one place, filtered by course and paper. Free, no login." name="description"/>
+<link href="/gs2.css?v=20261219-ts1" rel="stylesheet"/>
+<link href="https://gyaan-saathi.github.io/en/library/" rel="canonical"/>
+<link href="https://gyaan-saathi.github.io/en/library/" hreflang="en" rel="alternate"/>
+<link href="https://gyaan-saathi.github.io/library/" hreflang="hi" rel="alternate"/>
+<link href="/favicon.ico" rel="icon" sizes="any"/>
+<link href="/icon.svg" rel="icon" type="image/svg+xml"/>
+<link href="/apple-touch-icon.png" rel="apple-touch-icon"/>
+<meta content="website" property="og:type"/>
+<meta content="Gyaan Saathi" property="og:site_name"/>
+<meta content="en_IN" property="og:locale"/>
+<meta content="Gyaan Saathi | Full library — all study material" property="og:title"/>
+<meta content="The whole Gyaan Saathi library — all B.A., M.A. Sanskrit, M.A. Hindi and M.A. English material in one place, filtered by course and paper. Free, no login." property="og:description"/>
+<meta content="https://gyaan-saathi.github.io/en/library/" property="og:url"/>
+<link href="/textsize.css?v=20261219-ts2" rel="stylesheet"/><link href="/assets/home2.css?v=20261220-h14" rel="stylesheet"/></head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="masthead">
+  <div class="wrap masthead-inner">
+    <a class="brand" href="/en/"><span class="brand-mark" aria-hidden="true">ज्ञ</span><span class="brand-name">Gyaan Saathi</span></a>
+    <p class="brand-note">Free · no login</p>
+  </div>
+</header>
+
+<nav class="topnav" aria-label="Main navigation">
+  <ul>
+    <li><a aria-current="page" href="/en/library/">Study library</a></li>
+    <li><a href="/en/study/">Study material</a></li>
+    <li><a href="/updates.html?topic=jobs#updates" hreflang="hi" lang="hi">Jobs <span aria-hidden="true">· हिंदी</span></a></li>
+    <li><a href="/en/updates.html">Student updates + audio</a></li>
+    <li><a href="/en/news.html">Daily news + audio</a></li>
+    <li><a href="/current-affairs.html" hreflang="hi" lang="hi">Exam current affairs <span aria-hidden="true">· हिंदी</span></a></li>
+    <li><a href="/en/ebooks.html">Free e-books</a></li>
+    <li><a href="/exams/index.html" hreflang="hi" lang="hi">Exam hub <span aria-hidden="true">· हिंदी</span></a></li>
+    <li><a href="/papers/index.html" hreflang="hi" lang="hi">Past papers <span aria-hidden="true">· हिंदी</span></a></li>
+    <li><a href="/deadlines/" hreflang="hi" lang="hi">Deadlines <span aria-hidden="true">· हिंदी</span></a></li>
+  </ul>
+</nav>
+<main id="main">
+  <section class="section" id="library" data-mode="library" aria-labelledby="library-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="library-title">Full library</h2>
+        <p class="count"><b id="lib-count">0</b> items</p>
+      </div>
+      <p class="section-note">All the material is here in one place — filter by course, paper, topic or name. Each card shows the session, the source and how much of the syllabus it covers.</p>
+<form class="search" role="search" id="search-form">
+        <label for="q">Search the library</label>
+        <div class="search-row">
+          <input autocomplete="off" id="q" placeholder="e.g. Meghaduta, Gita, samasa, MA3…" type="search"/>
+          <button class="btn btn-quiet" id="reset" type="button">Clear</button>
+        </div>
+        <p class="help">Search in Hindi or English by the text or file name, the topic, or the item number.</p>
+      </form>
+
+      <button aria-controls="filters" aria-expanded="false" class="filter-toggle" id="filter-toggle" type="button">Filters</button>
+      <div class="filters" data-open="false" id="filters">
+        <label for="f-course">Course / year / semester
+          <select id="f-course"><option value="">All courses</option></select>
+        </label>
+        <label for="f-paper">Paper / group
+          <select id="f-paper"><option value="">All papers / groups</option></select>
+        </label>
+        <label for="f-topic">Topic / lesson
+          <select id="f-topic"><option value="">All topics</option></select>
+        </label>
+        <label for="f-format">Reading mode
+          <select id="f-format"><option value="">All material</option><option value="unicode">Unicode text also available</option></select>
+        </label>
+      </div>
+
+      <div class="resultbar">
+        <h3>Your study material</h3>
+        <p class="status" id="status" role="status" aria-live="polite"></p>
+      </div>
+      <ol class="cards" id="cards"></ol>
+      <div class="empty" id="empty" hidden>
+        <h3>Nothing matched this search</h3>
+        <p>Try a shorter name, remove one filter at a time, or press “Clear”. For example: Meghaduta, Shukanasa, grammar.</p>
+        <button class="btn btn-quiet" id="empty-reset" type="button">Remove all filters</button>
+      </div>
+      <button class="btn more" id="more" type="button" hidden>Show more material</button>
+      <noscript><p class="section-note">Turn JavaScript on for search and the in-page PDF reader. The study PDFs also open directly.</p></noscript>
+    </div>
+    </section>
+</main>
+<footer class="foot">
+  <div class="wrap foot-inner">
+    <p>Updated daily · Last change: <span id="last-update">16 December 2026</span></p>
+    <p>Gyaan Saathi · Created by Meera · Contact: Lucky</p>
+  </div>
+</footer>
+<dialog class="reader" id="reader" aria-labelledby="reader-title">
+  <div class="reader-inner">
+    <div class="reader-bar">
+      <button class="btn btn-quiet" id="r-back" type="button">← Back</button>
+      <p class="reader-title" id="reader-title"></p>
+    </div>
+    <div class="reader-controls" role="group" aria-label="Page and text size">
+      <button class="btn btn-quiet" id="r-prev" type="button" aria-label="Previous page">◀ Previous</button>
+      <p class="reader-page" id="r-page" aria-live="polite"></p>
+      <button class="btn btn-quiet" id="r-next" type="button" aria-label="Next page">Next ▶</button>
+      <span class="reader-zoom">
+        <button class="btn btn-quiet" id="r-zoom-out" type="button" aria-label="Smaller text">A−</button>
+        <button class="btn btn-quiet" id="r-zoom-in" type="button" aria-label="Bigger text">A+</button>
+      </span>
+    </div>
+    <div class="reader-slider" id="r-slider-wrap"><input aria-label="Choose page" id="r-slider" min="1" type="range" value="1"/></div>
+    <p class="reader-status" id="r-status" role="status" aria-live="polite" hidden></p>
+    <p class="reader-warning" id="r-warning" role="note" hidden></p>
+    <div class="reader-scroll" id="r-scroll"><canvas id="r-canvas" aria-label="PDF page"></canvas></div>
+    <div class="reader-actions" id="r-actions"></div>
+  </div>
+</dialog>
+<script src="/site-status.js?v=20261216-1"></script>
+<script src="/gs-data.js?v=20261216-courses1"></script>
+<script src="/gs-config.js?v=20261216-courses1"></script>
+<script src="/gs2.js?v=20261216-courses1"></script>
+<script data-goatcounter="https://gyaan-saathi.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<script defer src="/site-tools.js?v=20261220-en4"></script></body>
+</html>
