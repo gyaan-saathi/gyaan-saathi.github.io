@@ -11,6 +11,29 @@
   var LANG_KEY = 'gs_lang';
   var root = document.documentElement;
 
+  /* Pages that exist in both languages. The switch goes to the other
+     language's page when one exists; otherwise it only translates the
+     words we have a translation for. */
+  var EN_OF = {
+    '/': '/en/',
+    '/index.html': '/en/index.html',
+    '/updates.html': '/en/updates.html',
+    '/updates-2026-12-19.html': '/en/updates-2026-12-19.html',
+    '/updates-2026-12-18.html': '/en/updates-2026-12-18.html'
+  };
+  var HI_OF = {
+    '/en': '/',
+    '/en/index.html': '/index.html',
+    '/en/updates.html': '/updates.html',
+    '/en/updates-2026-12-19.html': '/updates-2026-12-19.html',
+    '/en/updates-2026-12-18.html': '/updates-2026-12-18.html'
+  };
+  function here() {
+    var p = location.pathname || '/';
+    if (p.length > 1 && p.charAt(p.length - 1) === '/') p = p.slice(0, -1);
+    return p || '/';
+  }
+
   /* ---------- remembered choices ---------- */
   function readTs() {
     try { var v = localStorage.getItem(TS_KEY); return (v === '2' || v === '3') ? v : '1'; }
@@ -161,9 +184,14 @@
     lang.className = 'gs-seg gs-lang';
     lang.setAttribute('role', 'group');
     lang.setAttribute('aria-label', 'भाषा');
-    lang.appendChild(btn({ 'data-gs-lang': 'hi', 'aria-pressed': 'true' }, 'हिंदी', 'हिंदी में देखें'));
-    lang.appendChild(btn({ 'data-gs-lang': 'en', 'aria-pressed': 'false' }, 'English', 'Show in English'));
-    if (!noLang) wrap.appendChild(lang);
+    if (noLang) {
+      /* English page: one button that opens the Hindi page */
+      lang.appendChild(btn({ 'data-gs-lang': 'hi', 'data-gs-go': 'hi', 'aria-pressed': 'false' }, 'हिंदी', 'हिंदी में देखें'));
+    } else {
+      lang.appendChild(btn({ 'data-gs-lang': 'hi', 'aria-pressed': 'true' }, 'हिंदी', 'हिंदी में देखें'));
+      lang.appendChild(btn({ 'data-gs-lang': 'en', 'aria-pressed': 'false' }, 'English', 'Show in English'));
+    }
+    wrap.appendChild(lang);
 
     var size = document.createElement('span');
     size.className = 'gs-seg gs-tsize';
@@ -179,7 +207,11 @@
       if (!t || !t.closest) return;
       var l = t.closest('button[data-gs-lang]');
       if (l) {
-        currentLang = l.getAttribute('data-gs-lang');
+        var want = l.getAttribute('data-gs-lang');
+        var path = here();
+        if (want === 'en' && EN_OF[path]) { location.href = EN_OF[path]; return; }
+        if (want === 'hi' && HI_OF[path]) { location.href = HI_OF[path]; return; }
+        currentLang = want;
         try { localStorage.setItem(LANG_KEY, currentLang); } catch (e) {}
         applyLang();
         return;
