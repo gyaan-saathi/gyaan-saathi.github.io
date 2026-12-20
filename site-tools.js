@@ -225,7 +225,7 @@
       'font-size:.75rem;line-height:1.25;font-weight:600;border-bottom:1px solid #d9dbe3');
     var txt = document.createElement('span');
     txt.setAttribute('style', 'flex:1 1 auto;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis');
-    txt.textContent = 'English mode: menu and buttons only; material stays Hindi.';
+    txt.textContent = 'English mode: menu only, material in Hindi.';
     var x = document.createElement('button');
     x.type = 'button';
     x.textContent = '\u2715';
