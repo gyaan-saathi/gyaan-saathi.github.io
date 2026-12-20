@@ -284,3 +284,25 @@ main{padding-bottom:1rem}
 .course-card:hover{border-color:var(--p2-purple);text-decoration:none}
 @media (min-width:640px){.course-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (min-width:900px){.course-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+
+/* --- exams hub and modules --- */
+.module-grid{display:grid;grid-template-columns:1fr;gap:.7rem}
+.module-card{
+  display:block;background:var(--p2-card);border:1px solid var(--p2-line);
+  border-radius:var(--p2-radius);padding:1rem;color:var(--p2-ink);text-decoration:none;
+  box-shadow:var(--p2-shadow);
+}
+.module-card h3{margin:.15rem 0 .35rem;font-size:1rem;line-height:1.35}
+.module-card p{margin:0 0 .45rem;color:var(--p2-muted);font-size:.86rem}
+.module-kind{
+  display:inline-block;font-size:.7rem;font-weight:700;padding:.15rem .5rem;border-radius:999px;
+  background:var(--p2-purple-soft);color:var(--p2-purple-strong);
+}
+.module-card:hover{border-color:var(--p2-purple);text-decoration:none}
+.facts{display:flex;flex-wrap:wrap;gap:.4rem;margin:0 0 .8rem;padding:0;list-style:none}
+.facts li{
+  font-size:.76rem;font-weight:600;padding:.2rem .55rem;border-radius:999px;
+  background:var(--p2-card);border:1px solid var(--p2-line);color:var(--p2-muted);
+}
+@media (min-width:640px){.module-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:900px){.module-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
