@@ -60,6 +60,12 @@
     '/en/news-2026-12-19.html': '/news-2026-12-19.html',
     '/en/news-2026-12-18.html': '/news-2026-12-18.html'
   };
+  /* look a path up with and without its trailing slash */
+  function pick(map, path) {
+    if (map[path]) return map[path];
+    var alt = path.charAt(path.length - 1) === '/' ? path.slice(0, -1) : path + '/';
+    return map[alt] || '';
+  }
   function here() {
     var p = location.pathname || '/';
     if (p.length > 1 && p.charAt(p.length - 1) === '/') p = p.slice(0, -1);
@@ -241,8 +247,9 @@
       if (l) {
         var want = l.getAttribute('data-gs-lang');
         var path = here();
-        if (want === 'en' && EN_OF[path]) { location.href = EN_OF[path]; return; }
-        if (want === 'hi' && HI_OF[path]) { location.href = HI_OF[path]; return; }
+        var en = pick(EN_OF, path), hi = pick(HI_OF, path);
+        if (want === 'en' && en) { location.href = en; return; }
+        if (want === 'hi' && hi) { location.href = hi; return; }
         currentLang = want;
         try { localStorage.setItem(LANG_KEY, currentLang); } catch (e) {}
         applyLang();
