@@ -5,6 +5,10 @@
   function rootPath(p){ return /^(https?:)?\//.test(p) ? p : '/' + p; }
   'use strict';
 
+  /* Chrome strings follow the page language; catalogue text stays as written. */
+  var EN = /^en/i.test(document.documentElement.getAttribute('lang') || 'hi');
+  function T(hi, en) { return EN ? en : hi; }
+
   var ITEMS = window.GS_ITEMS || {};
   var COURSES = window.GS_COURSES || {};
   var RULES = window.GS_TOPIC_RULES || [];
@@ -93,7 +97,7 @@
   /* Nothing to list: no empty sections, one short line instead. */
   if (!total) {
     var note = document.querySelector('#library .section-note');
-    if (note) note.textContent = 'लाइब्रेरी अभी खाली है। सामग्री जल्द जुड़ेगी — पेज रीफ़्रेश करके देखें।';
+    if (note) note.textContent = T('लाइब्रेरी अभी खाली है। सामग्री जल्द जुड़ेगी — पेज रीफ़्रेश करके देखें।', 'The library is empty right now. Material is added soon — refresh the page to check.');
     ['search-form', 'tiles', 'filter-toggle', 'filters', 'more'].forEach(function (id) {
       var n = $(id);
       if (n) n.hidden = true;
@@ -135,9 +139,9 @@
 
   function refreshOptions() {
     var pool = records.filter(function (r) { return !state.course || r.course === state.course; });
-    fill(paperEl, unique(pool.map(function (r) { return r.paper; })).sort(function (a, b) { return a.localeCompare(b, 'hi', { numeric: true }); }), 'सभी पेपर / समूह');
+    fill(paperEl, unique(pool.map(function (r) { return r.paper; })).sort(function (a, b) { return a.localeCompare(b, 'hi', { numeric: true }); }), T('सभी पेपर / समूह', 'All papers / groups'));
     pool = pool.filter(function (r) { return !state.paper || r.paper === state.paper; });
-    fill(topicEl, unique(pool.map(function (r) { return r.topic; })).sort(function (a, b) { return a.localeCompare(b, 'hi'); }), 'सभी विषय / पाठ');
+    fill(topicEl, unique(pool.map(function (r) { return r.topic; })).sort(function (a, b) { return a.localeCompare(b, 'hi'); }), T('सभी विषय / पाठ', 'All topics / lessons'));
   }
 
   function unique(list) {
@@ -174,7 +178,7 @@
     li.appendChild(el('p', 'card-preview', r.preview));
 
     var det = el('details', 'card-scope');
-    det.appendChild(el('summary', null, 'पूरा दायरा और स्रोत-सीमा'));
+    det.appendChild(el('summary', null, T('पूरा दायरा और स्रोत-सीमा', 'Full scope and source limits')));
     det.appendChild(el('p', null, r.it.detail));
     li.appendChild(det);
 
@@ -182,25 +186,25 @@
 
     var actions = el('div', 'card-actions');
     if (r.it.page) {
-      var go = el('a', 'btn', 'गाइड खोलें');
+      var go = el('a', 'btn', T('गाइड खोलें', 'Open guide'));
       go.href = r.it.page;
-      go.setAttribute('aria-label', 'गाइड खोलें: ' + r.it.title);
+      go.setAttribute('aria-label', T('गाइड खोलें: ', 'Open guide: ') + r.it.title);
       actions.appendChild(go);
     } else {
-      var read = el('button', 'btn', 'पढ़ें');
+      var read = el('button', 'btn', T('पढ़ें', 'Read'));
       read.type = 'button';
-      read.setAttribute('aria-label', 'पढ़ें: ' + r.it.title);
+      read.setAttribute('aria-label', T('पढ़ें: ', 'Read: ') + r.it.title);
       read.addEventListener('click', function () { openReader(r.it, read); });
       actions.appendChild(read);
     }
 
-    var dl = el('a', 'btn btn-quiet', 'डाउनलोड');
+    var dl = el('a', 'btn btn-quiet', T('डाउनलोड', 'Download'));
     dl.href = rootPath(r.it.file);
     dl.setAttribute('download', r.it.file);
     actions.appendChild(dl);
 
     if (r.it.textFile) {
-      var txt = el('a', 'btn btn-quiet', 'यूनिकोड पाठ');
+      var txt = el('a', 'btn btn-quiet', T('यूनिकोड पाठ', 'Unicode text'));
       txt.href = rootPath(r.it.textFile);
       actions.appendChild(txt);
     }
@@ -217,7 +221,7 @@
       cards.hidden = true;
       emptyEl.hidden = true;
       moreBtn.hidden = true;
-      statusEl.textContent = 'कुल ' + total + ' सामग्री · पहले ऊपर से अपना कोर्स चुनिए, फिर उसके पेपर दिखेंगे';
+      statusEl.textContent = EN ? total + ' items in all · pick your course above, then its papers' : 'कुल ' + total + ' सामग्री · पहले ऊपर से अपना कोर्स चुनिए, फिर उसके पेपर दिखेंगे';
       document.querySelectorAll('.tile[data-course]').forEach(function (b) {
         b.setAttribute('aria-pressed', 'false');
       });
@@ -230,16 +234,16 @@
     for (var i = 0; i < shown; i++) cards.appendChild(makeCard(found[i]));
 
     if (!found.length) {
-      statusEl.textContent = 'कोई सामग्री नहीं मिली';
+      statusEl.textContent = T('कोई सामग्री नहीं मिली', 'No material found');
     } else if (found.length === total) {
-      statusEl.textContent = 'कुल ' + total + ' सामग्री · ' + shown + ' दिखाई गईं';
+      statusEl.textContent = EN ? total + ' items in all · showing ' + shown : 'कुल ' + total + ' सामग्री · ' + shown + ' दिखाई गईं';
     } else {
-      statusEl.textContent = found.length + ' सामग्री मिलीं · ' + shown + ' दिखाई गईं';
+      statusEl.textContent = EN ? found.length + ' items found · showing ' + shown : found.length + ' सामग्री मिलीं · ' + shown + ' दिखाई गईं';
     }
     emptyEl.hidden = found.length > 0;
     cards.hidden = found.length === 0;
     moreBtn.hidden = found.length <= shown;
-    if (!moreBtn.hidden) moreBtn.textContent = 'और सामग्री दिखाएँ (' + (found.length - shown) + ' बाकी)';
+    if (!moreBtn.hidden) moreBtn.textContent = EN ? 'Show more material (' + (found.length - shown) + ' left)' : 'और सामग्री दिखाएँ (' + (found.length - shown) + ' बाकी)';
 
     document.querySelectorAll('.tile[data-course]').forEach(function (b) {
       b.setAttribute('aria-pressed', String(b.dataset.course === state.course));
@@ -295,7 +299,7 @@
       var a = el('a', 'tile');
       a.href = '/' + p.page;
       a.appendChild(document.createTextNode(p.label));
-      a.appendChild(el('span', null, progCount(p) + ' सामग्री'));
+      a.appendChild(el('span', null, progCount(p) + T(' सामग्री', ' items')));
       grid.appendChild(a);
     });
   }
@@ -338,7 +342,7 @@
       var allTile = el('button', 'tile');
       allTile.type = 'button';
       allTile.dataset.year = '';
-      allTile.appendChild(document.createTextNode('सभी'));
+      allTile.appendChild(document.createTextNode(T('सभी', 'All')));
       allTile.appendChild(el('span', null, progCount(prog) + ' सामग्री'));
       allTile.addEventListener('click', function () { pickYear(''); });
       yearGrid.appendChild(allTile);
@@ -347,7 +351,7 @@
         b.type = 'button';
         b.dataset.year = y.label;
         b.appendChild(document.createTextNode(y.label));
-        b.appendChild(el('span', null, (y.courses || []).reduce(function (a, c) { return a + countOf(c); }, 0) + ' सामग्री'));
+        b.appendChild(el('span', null, (y.courses || []).reduce(function (a, c) { return a + countOf(c); }, 0) + T(' सामग्री', ' items')));
         b.addEventListener('click', function () { pickYear(y.label); });
         yearGrid.appendChild(b);
       });
@@ -449,12 +453,12 @@
   function buildActions(it) {
     var box = $('r-actions');
     box.replaceChildren();
-    var dl = el('a', 'btn btn-quiet', 'यह PDF डाउनलोड करें');
+    var dl = el('a', 'btn btn-quiet', T('यह PDF डाउनलोड करें', 'Download this PDF'));
     dl.href = rootPath(it.file);
     dl.setAttribute('download', it.file);
     box.appendChild(dl);
     if (it.textFile) {
-      var txt = el('a', 'btn btn-quiet', 'यूनिकोड पाठ खोलें');
+      var txt = el('a', 'btn btn-quiet', T('यूनिकोड पाठ खोलें', 'Open Unicode text'));
       txt.href = rootPath(it.textFile);
       box.appendChild(txt);
     }
@@ -462,7 +466,7 @@
 
   function openReader(it, trigger) {
     lastTrigger = trigger || null;
-    if (trigger) trigger.textContent = 'खुल रही है…';
+    if (trigger) trigger.textContent = T('खुल रही है…', 'Opening…');
     loadPdfJs().then(function () {
       return window.pdfjsLib.getDocument({ url: it.file }).promise;
     }).then(function (pdf) {
@@ -492,8 +496,8 @@
   function renderPage() {
     if (!stateReader) return;
     var seq = ++renderSeq;
-    setStatus('loading', 'पेज बन रहा है…');
-    pageEl.textContent = 'पेज ' + stateReader.page + ' / ' + stateReader.pdf.numPages;
+    setStatus('loading', T('पेज बन रहा है…', 'Building the page…'));
+    pageEl.textContent = T('पेज ', 'Page ') + stateReader.page + ' / ' + stateReader.pdf.numPages;
     slider.value = stateReader.page;
     $('r-prev').disabled = stateReader.page <= 1;
     $('r-next').disabled = stateReader.page >= stateReader.pdf.numPages;
@@ -509,7 +513,7 @@
       canvas.width = Math.floor(viewport.width);
       canvas.height = Math.floor(viewport.height);
       canvas.style.width = Math.floor(viewport.width / dpr) + 'px';
-      canvas.setAttribute('aria-label', 'पेज ' + stateReader.page);
+      canvas.setAttribute('aria-label', T('पेज ', 'Page ') + stateReader.page);
       return page.render({ canvasContext: canvas.getContext('2d'), viewport: viewport }).promise.then(function () {
         if (seq !== renderSeq) return;
         setStatus(null);
@@ -517,7 +521,7 @@
       });
     }).catch(function () {
       if (seq !== renderSeq) return;
-      setStatus('error', 'यह पेज नहीं बन पाया। नीचे से PDF डाउनलोड करके देखें, या एक बार फिर टैप करें।');
+      setStatus('error', T('यह पेज नहीं बन पाया। नीचे से PDF डाउनलोड करके देखें, या एक बार फिर टैप करें।', 'This page could not be drawn. Download the PDF below, or tap once more.'));
     });
   }
 
@@ -555,6 +559,6 @@
   if (!node || !iso) return;
   var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(iso);
   if (!m) return;
-  var months = ['जनवरी', 'फ़रवरी', 'मार्च', 'अप्रैल', 'मई', 'जून', 'जुलाई', 'अगस्त', 'सितंबर', 'अक्टूबर', 'नवंबर', 'दिसंबर'];
+  var months = /^en/i.test(document.documentElement.getAttribute('lang') || 'hi') ? ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'] : ['जनवरी', 'फ़रवरी', 'मार्च', 'अप्रैल', 'मई', 'जून', 'जुलाई', 'अगस्त', 'सितंबर', 'अक्टूबर', 'नवंबर', 'दिसंबर'];
   node.textContent = Number(m[3]) + ' ' + months[Number(m[2]) - 1] + ' ' + m[1];
 })();
