@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="hi" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>ज्ञान साथी 2.0 — डिज़ाइन प्रस्ताव</title>
+<meta name="description" content="ज्ञान साथी 2.0 का डिज़ाइन प्रस्ताव — समीक्षा के लिए, सार्वजनिक नहीं।">
+<link rel="stylesheet" href="p2.css">
+<script>try{var t=localStorage.getItem('p2-theme');if(t)document.documentElement.dataset.theme=t;var l=localStorage.getItem('p2-lang');if(l)document.documentElement.lang=l;var f=localStorage.getItem('p2-fs');if(f)document.documentElement.style.setProperty('--base',f+'px');}catch(e){}</script>
+</head>
+<body>
+<a class="skip" href="#main">मुख्य सामग्री पर जाएँ</a>
+
+<header class="site-head">
+  <div class="wrap head-row">
+    <a class="brand" href="/preview-2/">
+      <span class="brand-mark" aria-hidden="true">ज्ञ</span>
+      <span class="brand-text">
+        <strong>ज्ञान साथी</strong>
+        <small class="i18n" data-en="Study material, question papers and exam prep — free">अध्ययन सामग्री, प्रश्न-पत्र और परीक्षा तैयारी — मुफ़्त</small>
+      </span>
+    </a>
+
+    <form class="head-search" role="search" onsubmit="return false">
+      <label class="sr" for="q">साइट में खोजें</label>
+      <input id="q" type="search" placeholder="खोजें: कोर्स, पेपर, पुस्तक…" autocomplete="off">
+      <button type="submit" aria-label="खोजें">खोजें</button>
+    </form>
+
+    <div class="head-actions">
+      <div class="lang" role="group" aria-label="भाषा">
+        <button type="button" class="lang-btn is-on" data-lang="hi">हिं</button>
+        <button type="button" class="lang-btn" data-lang="en">EN</button>
+      </div>
+      <div class="fs" role="group" aria-label="अक्षर आकार">
+        <button type="button" data-fs="-1" aria-label="अक्षर छोटा">A−</button>
+        <button type="button" data-fs="1" aria-label="अक्षर बड़ा">A+</button>
+      </div>
+      <button type="button" class="icon-btn" id="themeBtn" aria-label="डार्क मोड बदलें" aria-pressed="false">🌙</button>
+      <button type="button" class="btn btn-primary btn-sm" data-soon="login">लॉगिन / रजिस्टर</button>
+      <button type="button" class="icon-btn nav-toggle" id="navBtn" aria-expanded="false" aria-controls="mainnav" aria-label="मेन्यू">☰</button>
+    </div>
+  </div>
+
+  <nav class="mainnav" id="mainnav" aria-label="मुख्य मेन्यू">
+    <ul class="wrap nav-list">
+      <li><a href="/preview-2/" aria-current="page">होम</a></li>
+      <li><a href="/study/">अध्ययन सामग्री</a></li>
+      <li><a href="/library/">डिजिटल लाइब्रेरी</a></li>
+      <li><a href="/updates.html">सरकारी नौकरी</a></li>
+      <li><a href="/exams/index.html">परीक्षा</a></li>
+      <li><button type="button" class="nav-soon" data-soon="mock">मॉक टेस्ट <span class="soon">जल्द आ रहा है</span></button></li>
+      <li><button type="button" class="nav-soon" data-soon="scholar">स्कॉलरशिप <span class="soon">जल्द आ रहा है</span></button></li>
+      <li><button type="button" class="nav-soon" data-soon="zone">स्टूडेंट ज़ोन <span class="soon">जल्द आ रहा है</span></button></li>
+      <li><button type="button" class="nav-soon" data-soon="about">हमारे बारे में <span class="soon">जल्द आ रहा है</span></button></li>
+      <li><a href="mailto:luckymuramkar@gmail.com">संपर्क</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow i18n" data-en="Free · no login needed">मुफ़्त · बिना लॉगिन</p>
+        <h1 class="i18n" data-en="Every exam's preparation, in one place">हर परीक्षा की तैयारी, एक जगह</h1>
+        <p class="lede i18n" data-en="510 study guides, 1,622 question papers and 58 books — in Hindi and English, readable on any phone.">510 अध्ययन सामग्री, 1,622 प्रश्न-पत्र और 58 किताबें — हिंदी और अंग्रेज़ी में, किसी भी फ़ोन पर पढ़ने लायक।</p>
+        <div class="hero-btns">
+          <a class="btn btn-primary" href="/study/">अध्ययन सामग्री देखें</a>
+          <a class="btn btn-ghost" href="/exams/index.html">परीक्षा तैयारी शुरू करें</a>
+        </div>
+        <p class="hero-note i18n" data-en="Everything below is what the site has today — nothing is a placeholder.">नीचे सब कुछ आज साइट पर मौजूद है — कोई नकली आँकड़ा नहीं।</p>
+      </div>
+      <div class="hero-card" aria-hidden="true">
+        <div class="hc-row"><span>अध्ययन सामग्री</span><strong>510</strong></div>
+        <div class="hc-row"><span>प्रश्न-पत्र</span><strong>1,622</strong></div>
+        <div class="hc-row"><span>ई-पुस्तकें</span><strong>58</strong></div>
+        <div class="hc-row"><span>कोर्स</span><strong>12</strong></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap band" aria-labelledby="search-h">
+    <h2 id="search-h" class="sr">साइट खोज</h2>
+    <div class="searchbox">
+      <label class="sr" for="q2">क्या ढूँढ रहे हैं?</label>
+      <input id="q2" type="search" placeholder="जैसे: बी.कॉम, संस्कृत, SSC CGL, निर्मला" autocomplete="off">
+      <span class="hint i18n" data-en="Search finds links on this page — full-site search comes later.">खोज अभी इस पेज के लिंक में ढूँढती है — पूरी साइट की खोज अगले चरण में।</span>
+    </div>
+    <ul class="results" id="results" hidden></ul>
+  </section>
+
+  <section class="wrap band" aria-labelledby="quick-h">
+    <div class="sec-head">
+      <h2 id="quick-h">तुरंत पहुँच</h2>
+      <p class="i18n" data-en="The four things students open most">छात्र सबसे ज़्यादा जो खोलते हैं</p>
+    </div>
+    <div class="grid g4">
+      <a class="card link-card" href="/study/">
+        <span class="ico" aria-hidden="true">📚</span>
+        <h3>अध्ययन सामग्री</h3>
+        <p>510 सामग्री · 12 कोर्स · 181 गाइड</p>
+      </a>
+      <a class="card link-card" href="/papers/">
+        <span class="ico" aria-hidden="true">📝</span>
+        <h3>प्रश्न-पत्र</h3>
+        <p>1,622 पीडीएफ · पिछले वर्षों के पेपर</p>
+      </a>
+      <a class="card link-card" href="/library/">
+        <span class="ico" aria-hidden="true">📖</span>
+        <h3>डिजिटल लाइब्रेरी</h3>
+        <p>58 चुनी हुई किताबें · मुफ़्त</p>
+      </a>
+      <a class="card link-card" href="/updates.html">
+        <span class="ico" aria-hidden="true">🗓️</span>
+        <h3>आज का बुलेटिन</h3>
+        <p>रोज़ की नौकरी-सूचनाएँ · ऑडियो के साथ</p>
+      </a>
+    </div>
+  </section>
+
+  <section class="wrap band" aria-labelledby="upd-h">
+    <div class="sec-head">
+      <h2 id="upd-h">आज के अपडेट</h2>
+      <a class="more" href="/updates.html">सभी अपडेट →</a>
+    </div>
+    <div class="grid g3">
+      <article class="card">
+        <span class="tag">अंतिम तारीख आज</span>
+        <h3>दिव्यांगजन भर्ती: उज्जैन, सहायक ग्रेड-3</h3>
+        <p>आवेदन की आखिरी तारीख आज है। पूरी शर्तें आधिकारिक सूचना में देखें।</p>
+        <a class="more" href="/updates.html">विवरण पढ़ें →</a>
+      </article>
+      <article class="card">
+        <span class="tag">call letter</span>
+        <h3>IBPS: CRP-CSA-XVI मुख्य परीक्षा</h3>
+        <p>मुख्य परीक्षा का call letter जारी। रजिस्ट्रेशन नंबर से डाउनलोड करें।</p>
+        <a class="more" href="/updates.html">विवरण पढ़ें →</a>
+      </article>
+      <article class="card">
+        <span class="tag">4 दिन बाकी</span>
+        <h3>RBI Officer Grade A</h3>
+        <p>आवेदन 24 दिसंबर शाम 6 बजे तक। परीक्षा 18 जनवरी को।</p>
+        <a class="more" href="/updates.html">विवरण पढ़ें →</a>
+      </article>
+    </div>
+  </section>
+
+  <section class="wrap band" aria-labelledby="pop-h">
+    <div class="sec-head">
+      <h2 id="pop-h">लोकप्रिय अध्ययन सामग्री</h2>
+      <a class="more" href="/study/">सभी कोर्स →</a>
+    </div>
+    <div class="grid g4">
+      <a class="card link-card" href="/study/"><h3>एम.ए. संस्कृत</h3><p>206 सामग्री · पेपर + audio गाइड</p></a>
+      <a class="card link-card" href="/study/"><h3>बी.ए.</h3><p>115 सामग्री · 5 समूह</p></a>
+      <a class="card link-card" href="/study/"><h3>एम.एस-सी.</h3><p>82 सामग्री · 7 विषय</p></a>
+      <a class="card link-card" href="/study/"><h3>बी.कॉम.</h3><p>30 सामग्री · 18 विषय</p></a>
+    </div>
+  </section>
+
+  <section class="wrap band" aria-labelledby="new-h">
+    <div class="sec-head">
+      <h2 id="new-h">नया जोड़ा गया</h2>
+    </div>
+    <ul class="list">
+      <li><a href="/updates.html">आज का बुलेटिन — 20 दिसंबर 2026 <span class="meta">ऑडियो 2:53 · हिंदी</span></a></li>
+      <li><a href="/news.html">आज की खबरें — 20 दिसंबर 2026 <span class="meta">ऑडियो 10:33 · हिंदी</span></a></li>
+      <li><a href="/ebooks.html">डिजिटल लाइब्रेरी — 58 किताबें <span class="meta">गो-दान, निर्मला, कर्मभूमि सहित</span></a></li>
+    </ul>
+  </section>
+
+  <section class="wrap band" aria-labelledby="exam-h">
+    <div class="sec-head">
+      <h2 id="exam-h">परीक्षा तैयारी</h2>
+      <a class="more" href="/exams/index.html">सभी परीक्षा सामग्री →</a>
+    </div>
+    <div class="grid g4">
+      <a class="card link-card" href="/exams/ssc-cgl/"><h3>SSC CGL</h3><p>मात्रा, तर्क, अंग्रेज़ी</p></a>
+      <a class="card link-card" href="/exams/railway-level-1/"><h3>Railway Level-1</h3><p>गणित और सामान्य ज्ञान</p></a>
+      <a class="card link-card" href="/exams/rpsc/ras-prelims-rajasthan-integration/"><h3>RPSC</h3><p>राजस्थान सामान्य ज्ञान</p></a>
+      <a class="card link-card" href="/exams/mppsc-prelims-exam-plan/"><h3>MPPSC प्रारंभिक</h3><p>योजना और अभ्यास</p></a>
+    </div>
+  </section>
+
+  <section class="wrap band" aria-labelledby="opp-h">
+    <div class="sec-head">
+      <h2 id="opp-h">छात्रों के लिए अवसर</h2>
+      <a class="more" href="/updates.html">रोज़ का हिस्सा →</a>
+    </div>
+    <div class="grid g2">
+      <article class="card">
+        <span class="tag">इंटर्नशिप</span>
+        <h3>NITI Aayog इंटर्नशिप</h3>
+        <p>आवेदन हर महीने 1–10 तारीख तक खुला रहता है। वेतनवृत्ति पेज पर नहीं लिखी।</p>
+        <a class="more" href="/updates.html">पूरी जानकारी →</a>
+      </article>
+      <article class="card">
+        <span class="tag">इंटर्नशिप</span>
+        <h3>AICTE NMBA इंटर्नशिप</h3>
+        <p>AICTE के इंटर्नशिप पोर्टल पर सूचीबद्ध। शर्तें पोर्टल पर देखें।</p>
+        <a class="more" href="/updates.html">पूरी जानकारी →</a>
+      </article>
+    </div>
+    <p class="note">हर प्रविष्टि आधिकारिक साइट से जाँची जाती है; जो पेज पर नहीं मिलता, उसे "confirm नहीं हुआ" लिखा जाता है।</p>
+  </section>
+
+  <section class="wrap band" aria-labelledby="tool-h">
+    <div class="sec-head">
+      <h2 id="tool-h">स्टूडेंट टूल्स</h2>
+      <p class="i18n" data-en="Small helpers that work right here">यहीं काम करने वाले छोटे साधन</p>
+    </div>
+    <div class="grid g3">
+      <div class="card">
+        <h3>पढ़ने का आकार</h3>
+        <p>ऊपर A− / A+ से अक्षर छोटे-बड़े करें। सेटिंग याद रहती है।</p>
+        <div class="fs-demo"><button type="button" data-fs="-1">A−</button><button type="button" data-fs="1">A+</button></div>
+      </div>
+      <div class="card">
+        <h3>भाषा</h3>
+        <p>हिंदी और अंग्रेज़ी के बीच कभी भी बदलें।</p>
+        <div class="lang-demo"><button type="button" data-lang="hi">हिंदी</button><button type="button" data-lang="en">English</button></div>
+      </div>
+      <div class="card">
+        <h3>बुलेटिन सुनें</h3>
+        <p>रोज़ का बुलेटिन ऑडियो में — पढ़ने की ज़रूरत नहीं।</p>
+        <a class="more" href="/updates.html">आज का बुलेटिन सुनें →</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap band" aria-labelledby="why-h">
+    <div class="sec-head"><h2 id="why-h">ज्ञान साथी क्यों</h2></div>
+    <ul class="why">
+      <li><strong>मुफ़्त, बिना लॉगिन</strong> — कोई फ़ॉर्म नहीं, कोई पेवॉल नहीं।</li>
+      <li><strong>हिंदी पहले</strong> — हर सामग्री हिंदी में, ज़रूरी हिस्से अंग्रेज़ी में भी।</li>
+      <li><strong>फ़ोन पर बना</strong> — छोटी स्क्रीन पर पढ़ने लायक, बड़े अक्षर तक।</li>
+      <li><strong>आधिकारिक स्रोत से जाँच</strong> — तारीख और लिंक सूचना से, अंदाज़े से नहीं।</li>
+    </ul>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap foot-grid">
+    <div>
+      <p class="brand-foot">ज्ञान साथी</p>
+      <p class="i18n" data-en="Free study material, question papers and daily exam updates.">मुफ़्त अध्ययन सामग्री, प्रश्न-पत्र और रोज़ की परीक्षा-सूचनाएँ।</p>
+    </div>
+    <nav aria-label="फ़ुटर">
+      <ul>
+        <li><a href="/study/">अध्ययन सामग्री</a></li>
+        <li><a href="/papers/index.html">प्रश्न-पत्र</a></li>
+        <li><a href="/library/">डिजिटल लाइब्रेरी</a></li>
+        <li><a href="mailto:luckymuramkar@gmail.com">संपर्क</a></li>
+      </ul>
+    </nav>
+  </div>
+  <p class="wrap foot-note">यह पेज डिज़ाइन समीक्षा के लिए है (noindex, साइटमैप में नहीं) · Created by Meera</p>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="p2.js"></script>
+</body>
+</html>
