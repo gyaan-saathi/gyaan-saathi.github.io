@@ -306,3 +306,8 @@ main{padding-bottom:1rem}
 }
 @media (min-width:640px){.module-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (min-width:900px){.module-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+
+/* nav that holds links directly (exams, papers) must wrap, with the controls on their own row */
+.topnav{display:flex;flex-wrap:wrap;align-items:center;gap:.3rem}
+.topnav .gs-tools{flex:0 0 100%;order:-1;margin:0 0 .35rem}
+@media (min-width:900px){.topnav .gs-tools{flex:0 0 auto;order:0;margin:0 0 0 auto}}
