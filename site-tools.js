@@ -19,7 +19,8 @@
     '/index.html': '/en/index.html',
     '/updates.html': '/en/updates.html',
     '/updates-2026-12-19.html': '/en/updates-2026-12-19.html',
-    '/updates-2026-12-18.html': '/en/updates-2026-12-18.html'
+    '/updates-2026-12-18.html': '/en/updates-2026-12-18.html',
+    '/news.html': '/en/news.html'
   };
   var HI_OF = {
     '/en': '/',
