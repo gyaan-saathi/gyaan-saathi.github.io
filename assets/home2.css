@@ -318,7 +318,8 @@ main{padding-bottom:1rem}
 
 /* updates/news pages ship their own dark masthead card; the shared shell replaces it */
 body .masthead{background:var(--p2-card);color:var(--p2-ink);padding:0;border-bottom:1px solid var(--p2-line)}
-body .masthead .wrap:not(.masthead-inner){background:none;border-radius:0;padding:0}
+body .masthead .wrap{background:none;border-radius:0;padding:0}
+body .masthead .wrap.masthead-inner{padding:.6rem 0}
 body .masthead .brand{display:inline-flex;align-items:center;gap:.55rem;color:var(--p2-ink);text-decoration:none}
 body .masthead .brand .brand-mark{display:inline-grid;width:34px;height:34px;place-items:center;border-radius:10px;background:var(--p2-purple);color:#fff;font-size:1rem;font-weight:700;line-height:1}
 body .masthead .brand .brand-name{display:inline;font-size:1rem;font-weight:700;color:var(--p2-ink)}
