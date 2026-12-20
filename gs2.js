@@ -2,6 +2,7 @@
    Catalogue text comes from gs-data.js, course and topic labels from gs-config.js,
    so this page and the older dashboard can never disagree about the material. */
 (function () {
+  function rootPath(p){ return /^(https?:)?\//.test(p) ? p : '/' + p; }
   'use strict';
 
   var ITEMS = window.GS_ITEMS || {};
@@ -194,13 +195,13 @@
     }
 
     var dl = el('a', 'btn btn-quiet', 'डाउनलोड');
-    dl.href = r.it.file;
+    dl.href = rootPath(r.it.file);
     dl.setAttribute('download', r.it.file);
     actions.appendChild(dl);
 
     if (r.it.textFile) {
       var txt = el('a', 'btn btn-quiet', 'यूनिकोड पाठ');
-      txt.href = r.it.textFile;
+      txt.href = rootPath(r.it.textFile);
       actions.appendChild(txt);
     }
     li.appendChild(actions);
@@ -449,12 +450,12 @@
     var box = $('r-actions');
     box.replaceChildren();
     var dl = el('a', 'btn btn-quiet', 'यह PDF डाउनलोड करें');
-    dl.href = it.file;
+    dl.href = rootPath(it.file);
     dl.setAttribute('download', it.file);
     box.appendChild(dl);
     if (it.textFile) {
       var txt = el('a', 'btn btn-quiet', 'यूनिकोड पाठ खोलें');
-      txt.href = it.textFile;
+      txt.href = rootPath(it.textFile);
       box.appendChild(txt);
     }
   }
