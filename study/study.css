@@ -1,7 +1,9 @@
 /* /study/ browse layer — sits on top of gs2.css */
 .study-hero{padding-top:28px;padding-bottom:6px}
 .study-hero h1{font-size:clamp(1.625rem,4.2vw,2.375rem);margin:6px 0 10px}
-.study-hero .lede{max-width:68ch}
+.study-hero .eyebrow{color:#4b5573}
+.study-hero .lede{max-width:68ch;color:#3f4254}
+.study-hero h1{color:#171a26}
 .study-total{margin:14px 0 0;color:var(--muted,#565367);font-size:0.9375rem}
 .study-src{margin:10px 0 0;color:var(--muted,#565367);font-size:0.8125rem;word-break:break-word}
 .crumb{margin:0 0 10px;font-size:0.875rem}
