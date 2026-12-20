@@ -26,7 +26,8 @@
     '/en/index.html': '/index.html',
     '/en/updates.html': '/updates.html',
     '/en/updates-2026-12-19.html': '/updates-2026-12-19.html',
-    '/en/updates-2026-12-18.html': '/updates-2026-12-18.html'
+    '/en/updates-2026-12-18.html': '/updates-2026-12-18.html',
+    '/en/news.html': '/news.html'
   };
   function here() {
     var p = location.pathname || '/';
