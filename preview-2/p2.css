@@ -155,3 +155,12 @@ button{font:inherit;cursor:pointer}
   .g4{grid-template-columns:repeat(4,1fr)}
   .foot-grid{grid-template-columns:1.4fr 1fr}
 }
+
+/* three-step path */
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:.7rem;counter-reset:none}
+.steps li{display:flex;gap:.8rem;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:.9rem 1rem}
+.steps .num{flex:0 0 2rem;width:2rem;height:2rem;border-radius:50%;background:var(--purple);color:#fff;display:grid;place-items:center;font-weight:700;font-size:.95rem}
+.steps strong{display:block;font-size:1rem}
+.steps p{margin:.15rem 0 .35rem;color:var(--muted);font-size:.88rem}
+.hc-title{margin:0 0 .3rem;font-size:.78rem;font-weight:700;color:var(--purple-strong);text-transform:none}
+@media (min-width:900px){.steps{grid-template-columns:repeat(3,1fr)}}

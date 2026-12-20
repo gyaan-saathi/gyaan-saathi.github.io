@@ -18,27 +18,26 @@
       <span class="brand-mark" aria-hidden="true">ज्ञ</span>
       <span class="brand-text">
         <strong>ज्ञान साथी</strong>
-        <small class="i18n" data-en="Study material, question papers and exam prep — free">अध्ययन सामग्री, प्रश्न-पत्र और परीक्षा तैयारी — मुफ़्त</small>
+        <small class="i18n" data-en="Free study material, papers and exam prep">अध्ययन सामग्री, प्रश्न-पत्र और परीक्षा तैयारी — मुफ़्त</small>
       </span>
     </a>
 
     <form class="head-search" role="search" onsubmit="return false">
       <label class="sr" for="q">साइट में खोजें</label>
-      <input id="q" type="search" placeholder="खोजें: कोर्स, पेपर, पुस्तक…" autocomplete="off">
+      <input id="q" type="search" placeholder="खोजें: कोर्स, पेपर, किताब…" autocomplete="off">
       <button type="submit" aria-label="खोजें">खोजें</button>
     </form>
 
     <div class="head-actions">
       <div class="lang" role="group" aria-label="भाषा">
-        <button type="button" class="lang-btn is-on" data-lang="hi">हिं</button>
-        <button type="button" class="lang-btn" data-lang="en">EN</button>
+        <button type="button" class="lang-btn is-on" data-lang="hi" aria-pressed="true">हिं</button>
+        <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
       </div>
       <div class="fs" role="group" aria-label="अक्षर आकार">
         <button type="button" data-fs="-1" aria-label="अक्षर छोटा">A−</button>
         <button type="button" data-fs="1" aria-label="अक्षर बड़ा">A+</button>
       </div>
       <button type="button" class="icon-btn" id="themeBtn" aria-label="डार्क मोड बदलें" aria-pressed="false">🌙</button>
-      <button type="button" class="btn btn-primary btn-sm" data-soon="login">लॉगिन / रजिस्टर</button>
       <button type="button" class="icon-btn nav-toggle" id="navBtn" aria-expanded="false" aria-controls="mainnav" aria-label="मेन्यू">☰</button>
     </div>
   </div>
@@ -50,10 +49,7 @@
       <li><a href="/library/">डिजिटल लाइब्रेरी</a></li>
       <li><a href="/updates.html">सरकारी नौकरी</a></li>
       <li><a href="/exams/index.html">परीक्षा</a></li>
-      <li><button type="button" class="nav-soon" data-soon="mock">मॉक टेस्ट <span class="soon">जल्द आ रहा है</span></button></li>
-      <li><button type="button" class="nav-soon" data-soon="scholar">स्कॉलरशिप <span class="soon">जल्द आ रहा है</span></button></li>
-      <li><button type="button" class="nav-soon" data-soon="zone">स्टूडेंट ज़ोन <span class="soon">जल्द आ रहा है</span></button></li>
-      <li><button type="button" class="nav-soon" data-soon="about">हमारे बारे में <span class="soon">जल्द आ रहा है</span></button></li>
+      <li><a href="/papers/index.html">प्रश्न-पत्र</a></li>
       <li><a href="mailto:luckymuramkar@gmail.com">संपर्क</a></li>
     </ul>
   </nav>
@@ -63,16 +59,17 @@
   <section class="hero">
     <div class="wrap hero-grid">
       <div class="hero-copy">
-        <p class="eyebrow i18n" data-en="Free · no login needed">मुफ़्त · बिना लॉगिन</p>
-        <h1 class="i18n" data-en="Every exam's preparation, in one place">हर परीक्षा की तैयारी, एक जगह</h1>
-        <p class="lede i18n" data-en="510 study guides, 1,622 question papers and 58 books — in Hindi and English, readable on any phone.">510 अध्ययन सामग्री, 1,622 प्रश्न-पत्र और 58 किताबें — हिंदी और अंग्रेज़ी में, किसी भी फ़ोन पर पढ़ने लायक।</p>
+        <p class="eyebrow i18n" data-en="Free · open without login">मुफ़्त · बिना लॉगिन खुलता है</p>
+        <h1 class="i18n" data-en="Pick your course, open your PDF">कोर्स चुनो, PDF खोलो</h1>
+        <p class="lede i18n" data-en="510 study guides, 1,622 question papers and 58 books. Course → subject → PDF, three steps.">510 अध्ययन सामग्री, 1,622 प्रश्न-पत्र और 58 किताबें। कोर्स → विषय → PDF, तीन कदम।</p>
         <div class="hero-btns">
-          <a class="btn btn-primary" href="/study/">अध्ययन सामग्री देखें</a>
-          <a class="btn btn-ghost" href="/exams/index.html">परीक्षा तैयारी शुरू करें</a>
+          <a class="btn btn-primary" href="/study/">अध्ययन सामग्री खोलें</a>
+          <a class="btn btn-ghost" href="/papers/index.html">प्रश्न-पत्र देखें</a>
         </div>
-        <p class="hero-note i18n" data-en="Everything below is what the site has today — nothing is a placeholder.">नीचे सब कुछ आज साइट पर मौजूद है — कोई नकली आँकड़ा नहीं।</p>
+        <p class="hero-note i18n" data-en="Everything shown here is on the site today.">यहाँ जो दिख रहा है, वह सब आज साइट पर मौजूद है।</p>
       </div>
-      <div class="hero-card" aria-hidden="true">
+      <div class="hero-card">
+        <p class="hc-title">आज साइट पर</p>
         <div class="hc-row"><span>अध्ययन सामग्री</span><strong>510</strong></div>
         <div class="hc-row"><span>प्रश्न-पत्र</span><strong>1,622</strong></div>
         <div class="hc-row"><span>ई-पुस्तकें</span><strong>58</strong></div>
@@ -81,12 +78,24 @@
     </div>
   </section>
 
+  <section class="wrap band" aria-labelledby="path-h">
+    <div class="sec-head">
+      <h2 id="path-h">PDF तक तीन कदम</h2>
+      <p>सबसे छोटा रास्ता</p>
+    </div>
+    <ol class="steps">
+      <li><span class="num">1</span><div><strong>कोर्स चुनें</strong><p>जैसे बी.कॉम. — 30 सामग्री, 18 विषय</p><a class="more" href="/study/">कोर्स सूची →</a></div></li>
+      <li><span class="num">2</span><div><strong>विषय / सेमेस्टर चुनें</strong><p>हर कोर्स के अंदर विषय और सेमेस्टर के हिसाब से सूची</p><a class="more" href="/study/">उदाहरण देखें →</a></div></li>
+      <li><span class="num">3</span><div><strong>PDF खोलें</strong><p>सीधे खुलती है — कोई फ़ॉर्म, कोई लॉगिन नहीं</p><a class="more" href="/papers/index.html">पेपर का उदाहरण →</a></div></li>
+    </ol>
+  </section>
+
   <section class="wrap band" aria-labelledby="search-h">
     <h2 id="search-h" class="sr">साइट खोज</h2>
     <div class="searchbox">
       <label class="sr" for="q2">क्या ढूँढ रहे हैं?</label>
       <input id="q2" type="search" placeholder="जैसे: बी.कॉम, संस्कृत, SSC CGL, निर्मला" autocomplete="off">
-      <span class="hint i18n" data-en="Search finds links on this page — full-site search comes later.">खोज अभी इस पेज के लिंक में ढूँढती है — पूरी साइट की खोज अगले चरण में।</span>
+      <span class="hint">खोज इस पेज के लिंक में ढूँढती है।</span>
     </div>
     <ul class="results" id="results" hidden></ul>
   </section>
@@ -94,7 +103,7 @@
   <section class="wrap band" aria-labelledby="quick-h">
     <div class="sec-head">
       <h2 id="quick-h">तुरंत पहुँच</h2>
-      <p class="i18n" data-en="The four things students open most">छात्र सबसे ज़्यादा जो खोलते हैं</p>
+      <p>चार सबसे ज़रूरी जगह</p>
     </div>
     <div class="grid g4">
       <a class="card link-card" href="/study/">
@@ -102,7 +111,7 @@
         <h3>अध्ययन सामग्री</h3>
         <p>510 सामग्री · 12 कोर्स · 181 गाइड</p>
       </a>
-      <a class="card link-card" href="/papers/">
+      <a class="card link-card" href="/papers/index.html">
         <span class="ico" aria-hidden="true">📝</span>
         <h3>प्रश्न-पत्र</h3>
         <p>1,622 पीडीएफ · पिछले वर्षों के पेपर</p>
@@ -129,7 +138,7 @@
       <article class="card">
         <span class="tag">अंतिम तारीख आज</span>
         <h3>दिव्यांगजन भर्ती: उज्जैन, सहायक ग्रेड-3</h3>
-        <p>आवेदन की आखिरी तारीख आज है। पूरी शर्तें आधिकारिक सूचना में देखें।</p>
+        <p>आवेदन की आखिरी तारीख आज। पूरी शर्तें आधिकारिक सूचना में देखें।</p>
         <a class="more" href="/updates.html">विवरण पढ़ें →</a>
       </article>
       <article class="card">
@@ -163,11 +172,12 @@
   <section class="wrap band" aria-labelledby="new-h">
     <div class="sec-head">
       <h2 id="new-h">नया जोड़ा गया</h2>
+      <a class="more" href="/news.html">आज की खबरें →</a>
     </div>
     <ul class="list">
       <li><a href="/updates.html">आज का बुलेटिन — 20 दिसंबर 2026 <span class="meta">ऑडियो 2:53 · हिंदी</span></a></li>
       <li><a href="/news.html">आज की खबरें — 20 दिसंबर 2026 <span class="meta">ऑडियो 10:33 · हिंदी</span></a></li>
-      <li><a href="/ebooks.html">डिजिटल लाइब्रेरी — 58 किताबें <span class="meta">गो-दान, निर्मला, कर्मभूमि सहित</span></a></li>
+      <li><a href="/library/">डिजिटल लाइब्रेरी — 58 किताबें <span class="meta">गो-दान, निर्मला, कर्मभूमि सहित</span></a></li>
     </ul>
   </section>
 
@@ -208,12 +218,12 @@
 
   <section class="wrap band" aria-labelledby="tool-h">
     <div class="sec-head">
-      <h2 id="tool-h">स्टूडेंट टूल्स</h2>
-      <p class="i18n" data-en="Small helpers that work right here">यहीं काम करने वाले छोटे साधन</p>
+      <h2 id="tool-h">पढ़ने के साधन</h2>
+      <p>यहीं काम करते हैं</p>
     </div>
     <div class="grid g3">
       <div class="card">
-        <h3>पढ़ने का आकार</h3>
+        <h3>अक्षर का आकार</h3>
         <p>ऊपर A− / A+ से अक्षर छोटे-बड़े करें। सेटिंग याद रहती है।</p>
         <div class="fs-demo"><button type="button" data-fs="-1">A−</button><button type="button" data-fs="1">A+</button></div>
       </div>
@@ -225,7 +235,7 @@
       <div class="card">
         <h3>बुलेटिन सुनें</h3>
         <p>रोज़ का बुलेटिन ऑडियो में — पढ़ने की ज़रूरत नहीं।</p>
-        <a class="more" href="/updates.html">आज का बुलेटिन सुनें →</a>
+        <a class="more" href="/updates.html">आज का बुलेटिन →</a>
       </div>
     </div>
   </section>
@@ -233,7 +243,7 @@
   <section class="wrap band" aria-labelledby="why-h">
     <div class="sec-head"><h2 id="why-h">ज्ञान साथी क्यों</h2></div>
     <ul class="why">
-      <li><strong>मुफ़्त, बिना लॉगिन</strong> — कोई फ़ॉर्म नहीं, कोई पेवॉल नहीं।</li>
+      <li><strong>बिना लॉगिन</strong> — कोई फ़ॉर्म नहीं, कोई पेवॉल नहीं।</li>
       <li><strong>हिंदी पहले</strong> — हर सामग्री हिंदी में, ज़रूरी हिस्से अंग्रेज़ी में भी।</li>
       <li><strong>फ़ोन पर बना</strong> — छोटी स्क्रीन पर पढ़ने लायक, बड़े अक्षर तक।</li>
       <li><strong>आधिकारिक स्रोत से जाँच</strong> — तारीख और लिंक सूचना से, अंदाज़े से नहीं।</li>
@@ -245,7 +255,7 @@
   <div class="wrap foot-grid">
     <div>
       <p class="brand-foot">ज्ञान साथी</p>
-      <p class="i18n" data-en="Free study material, question papers and daily exam updates.">मुफ़्त अध्ययन सामग्री, प्रश्न-पत्र और रोज़ की परीक्षा-सूचनाएँ।</p>
+      <p>मुफ़्त अध्ययन सामग्री, प्रश्न-पत्र और रोज़ की परीक्षा-सूचनाएँ।</p>
     </div>
     <nav aria-label="फ़ुटर">
       <ul>
@@ -256,7 +266,7 @@
       </ul>
     </nav>
   </div>
-  <p class="wrap foot-note">यह पेज डिज़ाइन समीक्षा के लिए है (noindex, साइटमैप में नहीं) · Created by Meera</p>
+  <p class="wrap foot-note">डिज़ाइन समीक्षा के लिए पेज (noindex, साइटमैप में नहीं) · Created by Meera</p>
 </footer>
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
