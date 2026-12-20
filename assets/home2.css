@@ -249,9 +249,8 @@ main{padding-bottom:1rem}
 .head{
   background:linear-gradient(180deg,var(--p2-lav),var(--p2-bg));
   border-bottom:1px solid var(--p2-line);
-  padding:1.7rem 0 1.9rem;
+  padding:1.7rem max(1rem,calc((100% - 1120px)/2)) 1.9rem;
 }
-.head > *{width:min(1120px,100% - 2rem);margin-inline:auto}
 .head .eyebrow{margin:0 0 .35rem;font-size:.76rem;font-weight:700;color:var(--p2-purple-strong)}
 .head h1{margin:0 0 .5rem;font-size:clamp(1.5rem,4.6vw,2.2rem);line-height:1.22;color:var(--p2-ink)}
 .head .intro{margin:0 0 .8rem;color:var(--p2-muted);font-size:.92rem;max-width:46rem}
