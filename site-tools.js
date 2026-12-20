@@ -20,7 +20,8 @@
     '/updates.html': '/en/updates.html',
     '/updates-2026-12-19.html': '/en/updates-2026-12-19.html',
     '/updates-2026-12-18.html': '/en/updates-2026-12-18.html',
-    '/news.html': '/en/news.html'
+    '/news.html': '/en/news.html',
+    '/news-2026-12-19.html': '/en/news-2026-12-19.html'
   };
   var HI_OF = {
     '/en': '/',
@@ -28,7 +29,8 @@
     '/en/updates.html': '/updates.html',
     '/en/updates-2026-12-19.html': '/updates-2026-12-19.html',
     '/en/updates-2026-12-18.html': '/updates-2026-12-18.html',
-    '/en/news.html': '/news.html'
+    '/en/news.html': '/news.html',
+    '/en/news-2026-12-19.html': '/news-2026-12-19.html'
   };
   function here() {
     var p = location.pathname || '/';
