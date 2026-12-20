@@ -21,6 +21,8 @@
     '/updates-2026-12-19.html': '/en/updates-2026-12-19.html',
     '/updates-2026-12-18.html': '/en/updates-2026-12-18.html',
     '/news.html': '/en/news.html',
+    '/library/': '/en/study/',
+    '/library/index.html': '/en/study/',
     '/study/': '/en/study/',
     '/study/ba/': '/en/study/ba/',
     '/study/bcom/': '/en/study/bcom/',
