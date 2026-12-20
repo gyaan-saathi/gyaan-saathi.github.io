@@ -315,3 +315,11 @@ main{padding-bottom:1rem}
 /* section content stays in the same 1120px column as the hero and notice */
 .page > .section{width:min(1120px,100% - 2rem);margin-inline:auto}
 .page > .hint{width:min(1120px,100% - 2rem);margin-inline:auto;color:var(--p2-muted);font-size:.84rem}
+
+/* updates/news pages ship their own dark masthead card; the shared shell replaces it */
+body .masthead{background:var(--p2-card);color:var(--p2-ink);padding:0;border-bottom:1px solid var(--p2-line)}
+body .masthead .wrap:not(.masthead-inner){background:none;border-radius:0;padding:0}
+body .masthead .brand{display:inline-flex;align-items:center;gap:.55rem;color:var(--p2-ink);text-decoration:none}
+body .masthead .brand .brand-mark{display:inline-grid;width:34px;height:34px;place-items:center;border-radius:10px;background:var(--p2-purple);color:#fff;font-size:1rem;font-weight:700;line-height:1}
+body .masthead .brand .brand-name{display:inline;font-size:1rem;font-weight:700;color:var(--p2-ink)}
+body .masthead .brand-note{color:var(--p2-muted);font-size:.76rem;margin:0}
