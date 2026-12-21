@@ -141,3 +141,11 @@ h1{font-size:clamp(1.5625rem,4vw,2.125rem)}
   .head-contact strong,.head-contact span{display:block}
   
 }
+
+/* Mobile: keep the module nav to one scrollable row so it cannot cover the page.
+   home2.css makes .topnav sticky and wrapping; on a 390px screen 27 chips grew
+   taller than the viewport and hid the lesson behind them. */
+@media (max-width:899px){
+  main > nav.module-nav{flex-wrap:nowrap;overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch;max-height:64px}
+  main > nav.module-nav a{flex:0 0 auto}
+}
