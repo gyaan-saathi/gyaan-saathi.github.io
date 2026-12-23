@@ -185,6 +185,8 @@
 
     li.appendChild(el('p', 'card-meta', r.it.meta));
 
+    if (r.it.withheld) { return li; }
+
     var actions = el('div', 'card-actions');
     if (r.it.page) {
       var go = el('a', 'btn', T('गाइड खोलें', 'Open guide'));
