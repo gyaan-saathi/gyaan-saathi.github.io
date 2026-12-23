@@ -54,7 +54,9 @@ def main():
 
     # Keep the no-JS fallback in the footer consistent with the script value.
     span = re.compile(r'(<span id="last-update">)[^<]*(</span>)')
-    status_src = re.compile(r'site-status\.js\?v=[^"\']*')
+    # every shared JS file the pages load: bump its cache key with the edition,
+    # so a returning visitor never keeps an old gs-config.js / gs2.js / gs-data.js
+    shared_src = re.compile(r'(gs2|gs-config|gs-data|site-status)\.js\?v=[^"\']*')
     lang = re.compile(r'<html[^>]*\blang="([^"]*)"', re.I)
     touched = 0
     for dirpath, dirnames, filenames in os.walk(ROOT):
@@ -69,8 +71,8 @@ def main():
             english = bool(lm and lm.group(1).lower().startswith('en'))
             fallback = local_date(iso, english)
             new = span.sub(lambda m: m.group(1) + fallback + m.group(2), text)
-            # bust the cache on site-status.js so the new date is actually fetched
-            new = status_src.sub('site-status.js?v=%s-1' % iso.replace('-', ''), new)
+            # bust the cache on the shared scripts so the new date and new data are fetched
+            new = shared_src.sub(lambda m: '%s.js?v=%s-1' % (m.group(1), iso.replace('-', '')), new)
             if new != text:
                 with open(path, 'w', encoding='utf-8') as f:
                     f.write(new)
