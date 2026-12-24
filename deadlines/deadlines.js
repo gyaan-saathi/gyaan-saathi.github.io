@@ -16,6 +16,14 @@
     if (parts.length !== 3) { openCount++; return; }
     var target = new Date(Number(parts[0]), Number(parts[1]) - 1, Number(parts[2]));
     var diff = Math.round((target - today) / 86400000);
+    /* a row can carry its own closing time: after that hour it is no longer open */
+    var rawTime = row.getAttribute('data-lasttime');
+    if (diff === 0 && rawTime) {
+      var hm = rawTime.split(':');
+      var closes = new Date(target.getTime());
+      closes.setHours(Number(hm[0]), Number(hm[1]) || 0, 0, 0);
+      if (now > closes) diff = -1;
+    }
     var badge = row.querySelector('.dl-days');
     if (diff < 0) {
       if (badge) {
