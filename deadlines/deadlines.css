@@ -24,6 +24,7 @@
 .dl-date{margin:0;font-size:1.0625rem;font-weight:800;color:var(--ink)}
 .dl-days{display:inline-block;margin-left:.375rem;padding:.125rem .5625rem;border-radius:999px;background:var(--gold-soft);color:#7a5410;font-size:.75rem;font-weight:800;vertical-align:middle}
 .dl-row.soon .dl-days{background:#fdecea;color:#a5281b}
+.dl-days.closed{background:#eceff3;color:#4a5563}
 .dl-verified{margin:0;font-size:.75rem;font-weight:700;color:#22603a}
 .dl-side .btn{min-height:2.625rem;font-size:.875rem;text-align:center}
 

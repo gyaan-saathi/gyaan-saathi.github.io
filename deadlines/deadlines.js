@@ -16,7 +16,12 @@
     var diff = Math.round((target - today) / 86400000);
     var badge = row.querySelector('.dl-days');
     if (diff < 0) {
-      if (badge) badge.hidden = true;
+      if (badge) {
+        badge.textContent = 'बंद हो चुका · Closed';
+        badge.classList.add('closed');
+        badge.hidden = false;
+      }
+      row.classList.remove('soon');
       return;
     }
     if (diff <= 2) row.classList.add('soon');
