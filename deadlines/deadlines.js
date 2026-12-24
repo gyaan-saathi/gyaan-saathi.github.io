@@ -43,4 +43,6 @@
   /* the header count is computed, never typed by hand */
   var countEl = document.querySelector('.dl-count');
   if (countEl) countEl.textContent = openCount + ' खुले · ' + openCount + ' open';
+  var heroEl = document.querySelector('.dl-open-hero');
+  if (heroEl) heroEl.textContent = openCount + ' अभी खुले · ' + openCount + ' open now';
 })();
