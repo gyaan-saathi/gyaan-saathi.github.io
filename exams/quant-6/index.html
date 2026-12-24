@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+
+<html lang="hi">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
+
+<title>Gyaan Saathi | Quant 6: लाभ, हानि और छूट (Profit, Loss and Discount) — सूत्र, हल किए उदाहरण और मूल अभ्यास-प्रश्न</title>
+<meta content="लाभ, हानि और छूट के सूत्र, चार हल किए उदाहरण, आम गलतियाँ और 10 मूल अभ्यास-प्रश्न उत्तर सहित। यह हमारा अपना पाठ है, PYQ नहीं।" name="description"/>
+<link href="../exams.css?v=20261221-ts4" rel="stylesheet"/>
+<style>.page a,.page p,.page li{overflow-wrap:anywhere}</style>
+<link href="/textsize.css?v=20261219-ts2" rel="stylesheet"/><link href="/assets/home2.css?v=20261220-h14" rel="stylesheet"/></head>
+
+<body>
+<header class="masthead">
+  <div class="wrap masthead-inner">
+    <a class="brand" href="/"><span class="brand-mark" aria-hidden="true">ज्ञ</span><span class="brand-name">Gyaan Saathi</span></a>
+    <p class="brand-note">मुफ़्त · बिना login</p>
+  </div>
+</header>
+<nav aria-label="Module navigation" class="topnav module-nav"><a href="../../index.html">अध्ययन लाइब्रेरी</a><a href="../index.html">परीक्षा केंद्र</a><a href="../upsc/">Economy 1</a><a href="../upsc/economy-2/">Economy 2</a><a href="../upsc/polity-1/">Polity 1</a><a href="../upsc/history-1/">History 1</a><a href="../upsc/history-2/">History 2</a><a href="../quant-1/">Quant 1</a><a href="../quant-2/">Quant 2</a><a href="../quant-3/">Quant 3</a><a href="../quant-4/">Quant 4</a><a href="../quant-5/">Quant 5</a><a aria-current="page" href="./">Quant 6</a><a href="../reasoning-1/">Reasoning 1</a><a href="../reasoning-2/">Reasoning 2</a><a href="../reasoning-3/">Reasoning 3</a><a href="../reasoning-4/">Reasoning 4</a><a href="../english-1/">English 1</a><a href="../english-2/">English 2</a><a href="../ssc-typing-dest/">Typing/DEST</a><a href="../rpsc/ras-prelims-rajasthan-integration/">Rajasthan 1</a><a href="../rpsc/ras-prelims-state-political-system/">Rajasthan 2</a><a href="../rpsc/ras-prelims-geography-physiography-climate/">Geography 1</a><a href="../rpsc/ras-prelims-monsoon-mechanism-rainfall/">Geography 2</a><a href="../science/blood-groups-rh-nutrition/">Science 1</a><a href="../upsc/2023-gs1-pyq/">UPSC 2023 PYQ</a><a href="../ugc-net/2022-paper-1-shift-1/">UGC NET P1</a><a href="../upsc/2023-csat-series-a-q1-30/">CSAT 2023 A</a><a href="../upsc/2023-csat-series-a-q31-80/">CSAT 2023 B</a><a href="../ssc-ibps/">SSC/IBPS reference</a><a href="../ssc-chsl/">SSC CHSL reference</a><a href="../railway-level-1/">Railway Level-1 reference</a><a href="../mppsc-prelims-exam-plan/">MPPSC Prelims lesson</a></nav>
+<main class="wrap page">
+<h1>लाभ, हानि और छूट</h1>
+<p class="lede">क्रय मूल्य, विक्रय मूल्य और अंकित मूल्य के बीच का रिश्ता — चार सूत्र, चार हल किए उदाहरण, आम गलतियाँ और 10 मूल अभ्यास-प्रश्न, उत्तर सहित।</p>
+<p class="meta-line">यह हमारा अपना बनाया पाठ है (PYQ नहीं) · कोई audio नहीं · आधार: SSC CGL, RRB और बैंक परीक्षाओं के Quantitative Aptitude खंड में पूछे जाने वाले लाभ-हानि के सामान्य प्रश्न</p>
+
+<nav aria-label="Reference sections" class="anchors"><a href="#rule">सूत्र</a><a href="#examples">हल किए उदाहरण</a><a href="#mistakes">आम गलतियाँ</a><a href="#practice">अभ्यास</a><a href="#english">English quick reference</a><a href="#limits">सीमाएँ</a><a href="#sources">स्रोत</a></nav>
+
+<section class="section" id="rule">
+<h2>सूत्र: तीन शब्द और चार जोड़</h2>
+<p>हर सवाल इन तीन शब्दों पर टिका है — <strong>क्रय मूल्य (CP)</strong> जिस पर चीज़ खरीदी, <strong>विक्रय मूल्य (SP)</strong> जिस पर बेची, और <strong>अंकित मूल्य (MP)</strong> जो लेबल पर लिखा है।</p>
+<ul>
+<li><strong>लाभ या हानि हमेशा CP पर नापी जाती है</strong>: लाभ% = (SP − CP) ÷ CP × 100; हानि% = (CP − SP) ÷ CP × 100</li>
+<li><strong>SP निकालने का सीधा रास्ता</strong>: SP = CP × (100 + लाभ%) ÷ 100, या CP × (100 − हानि%) ÷ 100</li>
+<li><strong>CP निकालने का उल्टा रास्ता</strong>: CP = SP × 100 ÷ (100 + लाभ%) — हानि में (100 − हानि%)</li>
+<li><strong>छूट हमेशा MP पर नापी जाती है</strong>: SP = MP × (100 − छूट%) ÷ 100</li>
+<li><strong>दो क्रमिक छूट</strong> जोड़ी नहीं जातीं: SP = MP × (100 − d₁)/100 × (100 − d₂)/100; बराबर एकल छूट = d₁ + d₂ − (d₁ × d₂)/100</li>
+<li><strong>अंकित मूल्य और लाभ का रिश्ता</strong>: MP = CP × (100 + मार्कअप%) ÷ 100, और अंत में लाभ% वही रहेगा जो (1 + मार्कअप) × (1 − छूट) से निकले</li>
+</ul>
+<p>ट्रिक नहीं, एक आदत: हर सवाल में पहले तय करें कि <em>किस पर</em> प्रतिशत लग रहा है — CP पर या MP पर। नब्बे प्रतिशत गलतियाँ यहीं होती हैं।</p>
+</section>
+
+<section class="section" id="examples">
+<h2>चार हल किए उदाहरण</h2>
+<ol>
+<li><strong>CP ₹400, SP ₹460.</strong> लाभ = 460 − 400 = ₹60. लाभ% = 60 ÷ 400 × 100 = <strong>15%</strong>.</li>
+<li><strong>CP ₹250, हानि 8%.</strong> SP = 250 × (100 − 8) ÷ 100 = 250 × 0.92 = <strong>₹230</strong>.</li>
+<li><strong>MP ₹800, छूट 15%.</strong> SP = 800 × 0.85 = <strong>₹680</strong>. यहाँ CP का कोई ज़िक्र नहीं, इसलिए लाभ या हानि नहीं निकाल सकते — यही सवाल का जाल है।</li>
+<li><strong>CP ₹500, MP ₹650, छूट 10%.</strong> SP = 650 × 0.90 = ₹585. लाभ = 585 − 500 = ₹85. लाभ% = 85 ÷ 500 × 100 = <strong>17%</strong>.</li>
+</ol>
+</section>
+
+<section class="section" id="mistakes">
+<h2>आम गलतियाँ</h2>
+<ul>
+<li><strong>छूट को CP पर लगा देना।</strong> छूट हमेशा अंकित मूल्य (MP) पर होती है, क्रय मूल्य पर नहीं।</li>
+<li><strong>दो छूट जोड़ देना।</strong> 20% और 10% मिलकर 30% नहीं, 28% होती हैं — दूसरी छूट पहले घटे दाम पर लगती है।</li>
+<li><strong>मार्कअप को लाभ समझ लेना।</strong> 40% मार्कअप और 25% छूट का मतलब 5% लाभ है (1.40 × 0.75 = 1.05), 15% नहीं।</li>
+<li><strong>लाभ% में SP को आधार बनाना।</strong> लाभ और हानि दोनों का आधार CP है, चाहे सवाल कैसे भी घुमाया गया हो।</li>
+</ul>
+</section>
+
+<section class="section" id="practice">
+<h2>10 मूल अभ्यास-प्रश्न (उत्तर नीचे)</h2>
+<ol>
+<li>CP ₹400, SP ₹460. लाभ प्रतिशत कितना?</li>
+<li>CP ₹250, हानि 8%. SP कितना?</li>
+<li>MP ₹800, छूट 15%. SP कितना?</li>
+<li>SP ₹720, लाभ 20%. CP कितना?</li>
+<li>CP ₹500, MP ₹650, छूट 10%. SP और लाभ% कितना?</li>
+<li>₹1000 पर 20% और 10% की दो क्रमिक छूट। अंतिम SP और बराबर एकल छूट कितनी?</li>
+<li>12 वस्तुओं का क्रय मूल्य 10 वस्तुओं के विक्रय मूल्य के बराबर है। लाभ% कितना?</li>
+<li>CP ₹900, 10% हानि पर बेचा। 20% लाभ के लिए कितने में बेचना होगा?</li>
+<li>MP ₹1200 पर 25% और 20% की दो छूट; CP ₹600. लाभ% कितना?</li>
+<li>दुकानदार CP से 40% ऊपर अंकित करता है और 25% छूट देता है। उसका लाभ% कितना?</li>
+</ol>
+<details><summary>उत्तर और छोटा हल देखें</summary>
+<ol>
+<li><strong>15%</strong> — लाभ ₹60, 60 ÷ 400 × 100.</li>
+<li><strong>₹230</strong> — 250 × 0.92.</li>
+<li><strong>₹680</strong> — 800 × 0.85.</li>
+<li><strong>₹600</strong> — 720 ÷ 1.20.</li>
+<li><strong>SP ₹585, लाभ 17%</strong> — 650 × 0.90 = 585; (585 − 500) ÷ 500 × 100.</li>
+<li><strong>SP ₹720, एकल छूट 28%</strong> — 1000 × 0.80 × 0.90; 20 + 10 − (20 × 10 ÷ 100).</li>
+<li><strong>20%</strong> — 10 वस्तुओं का SP = 12 वस्तुओं का CP, यानी SP = 1.2 × CP.</li>
+<li><strong>₹1080</strong> — 10% हानि पर SP ₹810; 20% लाभ के लिए 900 × 1.20.</li>
+<li><strong>20%</strong> — 1200 × 0.75 × 0.80 = 720; (720 − 600) ÷ 600 × 100.</li>
+<li><strong>5%</strong> — 1.40 × 0.75 = 1.05.</li>
+</ol>
+</details>
+</section>
+
+<section class="section" id="english">
+<h2>English quick reference</h2>
+<ul>
+<li>Profit or loss is always calculated on cost price (CP): Profit% = (SP − CP) ÷ CP × 100.</li>
+<li>Selling price: SP = CP × (100 ± profit or loss%) ÷ 100. Cost price from SP: CP = SP × 100 ÷ (100 + profit%) — use (100 − loss%) for a loss.</li>
+<li>Discount is always on the marked price (MP): SP = MP × (100 − discount%) ÷ 100.</li>
+<li>Two successive discounts multiply: SP = MP × (100 − d₁)/100 × (100 − d₂)/100. The single equivalent discount is d₁ + d₂ − d₁d₂/100.</li>
+<li>Mark-up and discount combine as (1 + mark-up) × (1 − discount); 40% mark-up with 25% discount leaves a 5% profit.</li>
+</ul>
+</section>
+
+<section class="section" id="limits">
+<h2>सीमाएँ</h2>
+<ul>
+<li>यह पाठ सामान्य अंकगणित सिखाता है; किसी परीक्षा में इस विषय के नंबर या पूछे जाने की गारंटी नहीं देता।</li>
+<li>यहाँ कोई पिछला प्रश्नपत्र (PYQ) नहीं है — सभी दस प्रश्न हमारे बनाए हैं और हर उत्तर दोबारा जोड़ कर जाँचा गया है।</li>
+<li>जीएसटी, सेस या अन्य कर लाभ-हानि के इन सूत्रों में शामिल नहीं हैं; असली खरीद-बिक्री में वे अलग जुड़ते हैं।</li>
+<li>अपने परीक्षा-विज्ञापन का Quantitative Aptitude खंड देखकर पुष्टि करें कि यह विषय उसमें है।</li>
+</ul>
+</section>
+
+<section class="section" id="sources">
+<h2>स्रोत</h2>
+<ul>
+<li>सूत्र और परिभाषाएँ सामान्य अंकगणित की मानक परिभाषाएँ हैं (लाभ, हानि, अंकित मूल्य, क्रमिक छूट); किसी एक पुस्तक से शब्दशः नहीं ली गईं।</li>
+<li>उदाहरण और दस अभ्यास-प्रश्न हमारे अपने हैं; हर उत्तर की गणना दोबारा की गई है।</li>
+<li>विषय-सूची की पुष्टि के लिए अपने परीक्षा-विज्ञापन का Quantitative Aptitude खंड देखें।</li>
+</ul>
+</section>
+<footer class="foot">Original quantitative-aptitude lesson published 24 Dec 2026. The profit, loss and discount formulas are standard mathematics; the worked examples and the ten practice questions are ours, with every answer re-computed. No PYQ, no audio, no pattern or weightage claim.</footer>
+</main>
+    <script data-goatcounter="https://gyaan-saathi.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+
+<script defer src="/site-tools.js?v=20261220-en8"></script>
+</body>
+</html>
