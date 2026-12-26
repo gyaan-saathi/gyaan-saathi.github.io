@@ -85,6 +85,14 @@
   });
   records.forEach(function (r) { r.prog = PROG_OF[r.course] || ''; r.year = YEAR_OF[r.course] || ''; });
 
+  /* A pending item (withheld, e.g. a unit whose syllabus document is missing) is shown
+     first inside its own course, so a student sees the gap before the finished guides.
+     Every other item keeps its existing order. */
+  records.sort(function (a, b) {
+    if (a.course !== b.course) { return 0; }
+    return (b.it.withheld ? 1 : 0) - (a.it.withheld ? 1 : 0);
+  });
+
   var total = records.length;
   var state = { q: '', course: '', paper: '', topic: '', format: '', shown: PAGE, prog: '', year: '' };
 
