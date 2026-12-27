@@ -1,0 +1,14 @@
+# Sources - bulletin of 27 December 2026
+
+
+1. PIB, 26 December 2026 (Central Bureau of Narcotics, Madhya Pradesh unit destroyed 16,789 kg of seized narcotics at Khor, Neemuch; 87,228 kg destroyed in 2026): https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355591&lang=2&reg=48
+2. Chayan portal, MPBSE (Teacher Eligibility Test answer key and objection portal): https://chayan.mponline.gov.in/
+3. Careers360, 26 December 2026 (answer key out; objections until 29 December): https://news.careers360.com/mp-tet-answer-key-2026-out-download-link-chayan-mponline-gov-in-raise-objections-till-december-29
+4. Lalluram, 27 December 2026 (answer key, objections until 29 December, result in January, 93 centres in 52 districts): https://lalluram.com/pm-modi-mann-ki-baat-programme-mp-cm-mohan-yadav-today-schedule-tet-answer-key/
+5. The Times of India, 27 December 2026 (Bhopal e-bus monthly pass ₹1,200; ₹600 for students under 21, senior citizens and persons with disabilities; 68 e-buses; pilot travel benefit of about ₹300 for construction workers): https://timesofindia.indiatimes.com/city/bhopal/600-monthly-e-bus-pass-for-youngsters-20l-construction-workers-across-mp-to-get-travel-benefits/articleshow/137070089.cms
+6. News18 Hindi (Local18), 27 December 2026 (met office Bhopal: thunder and rain in Gwalior-Chambal and Sagar divisions on 27 December; half the state on 28-29 December): https://hindi.news18.com/news/madhya-pradesh/jabalpur-aaj-ka-mausam-mp-weather-today-27-december-2026-imd-alert-rain-thunderstorm-bhopal-ujjain-indore-local18-11087788.html
+7. The Hindu Morning Digest, 27 December 2026 (President confers Pradhan Mantri Rashtriya Bal Puraskar on 22 children from 16 states and UTs on Veer Bal Diwas): https://www.thehindu.com/news/morning-digest-december-27-2026/article71860096.ece
+8. The Hindu Morning Digest, 27 December 2026 (Great Nicobar: Tribal Council says islanders are being pressed to give up an ancestral village; raised with Lieutenant-Governor Dinesh Sharma): https://www.thehindu.com/news/morning-digest-december-27-2026/article71860096.ece
+9. The Hindu Morning Digest, 27 December 2026 (Chinakuri: ECL hands ₹25 lakh each to 10 families; at least 42 miners dead, about 20 missing): https://www.thehindu.com/news/morning-digest-december-27-2026/article71860096.ece
+10. The Hindu Morning Digest, 27 December 2026 (Meghalaya rat-hole mine explosion: eight miners dead, search begins for those trapped): https://www.thehindu.com/news/morning-digest-december-27-2026/article71860096.ece
+11. The Hindu Morning Digest, 27 December 2026 (Israel strikes a senior Hezbollah military commander near Beirut; two women killed in Riyadh by debris from an intercepted missile, Saudi Arabia blames the Houthis): https://www.thehindu.com/news/morning-digest-december-27-2026/article71860096.ece
