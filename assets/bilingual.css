@@ -1,0 +1,44 @@
+/* Bilingual study guides: Hindi sentence first, English right after it.
+   English lines are marked .bi-en and can be hidden with the page toggle. */
+
+.bi-en {
+  display: block;
+  margin: .35rem 0 .9rem;
+  padding-left: .7rem;
+  border-left: 2px solid rgba(107, 33, 168, .28);
+  color: #3d3550;
+  font-size: .95em;
+  line-height: 1.6;
+}
+
+li .bi-en { margin: .25rem 0 .7rem; }
+
+html[data-bi="off"] .bi-en { display: none; }
+
+.bi-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: .4rem;
+  margin: .2rem 0 1rem;
+  padding: .4rem .8rem;
+  border: 1px solid rgba(107, 33, 168, .35);
+  border-radius: 999px;
+  background: #fff;
+  color: #4a2d7a;
+  font: inherit;
+  font-size: .9rem;
+  cursor: pointer;
+}
+
+.bi-toggle[aria-pressed="false"] { opacity: .72; }
+
+.bi-note {
+  display: block;
+  margin: -.6rem 0 1rem;
+  font-size: .82rem;
+  color: #6b6280;
+}
+
+@media (max-width: 420px) {
+  .bi-en { font-size: .93em; padding-left: .55rem; }
+}
