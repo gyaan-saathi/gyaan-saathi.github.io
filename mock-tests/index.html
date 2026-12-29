@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>अभ्यास मॉक टेस्ट - SSC CGL और SSC CHSL - Gyaan Saathi</title>
+<meta name="description" content="SSC CGL और SSC CHSL के लिए मुफ़्त अभ्यास मॉक टेस्ट। 30 प्रश्न, तुरंत स्कोर और हर प्रश्न का छोटा explanation। कोई login नहीं, कोई फ़ीस नहीं। ये स्वयं बनाए अभ्यास प्रश्न हैं, पुराने प्रश्नपत्र नहीं।">
+<style>
+:root{color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;background:#f6f7f9;color:#1b1b1f;font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans Devanagari",sans-serif;line-height:1.6}
+a{color:#123a6b}
+header.site{background:#123a6b;color:#fff;padding:14px 16px}
+header.site h1{margin:0;font-size:1.15rem;font-weight:600}
+header.site p{margin:4px 0 0;font-size:.85rem;opacity:.92}
+header.site a{color:#fff}
+main{max-width:720px;margin:0 auto;padding:16px}
+.card{background:#fff;border:1px solid #e2e5ea;border-radius:10px;padding:16px;margin:0 0 14px}
+.notice{background:#fff8e1;border:1px solid #f0d48a;border-radius:10px;padding:12px 14px;margin:0 0 14px;font-size:.92rem}
+.notice strong{display:block;margin-bottom:4px}
+.testlist{list-style:none;padding:0;margin:0}
+.testlist li{margin:0 0 10px}
+.testbtn{display:block;width:100%;text-align:left;background:#fff;border:1px solid #cfd6e0;border-radius:10px;padding:14px;font:inherit;cursor:pointer}
+.testbtn:hover{border-color:#123a6b}
+.testbtn b{display:block;font-size:1rem}
+.testbtn span{display:block;font-size:.85rem;color:#5a6270;margin-top:2px}
+.qnum{font-size:.8rem;color:#5a6270;margin:0 0 6px}
+.qtext{font-weight:600;margin:0 0 10px}
+.qen{font-size:.88rem;color:#4a5260;margin:0 0 12px}
+.opts{display:grid;gap:8px;margin:0 0 14px}
+.opt{display:block;background:#fbfbfd;border:1px solid #d8dee7;border-radius:8px;padding:10px 12px;font:inherit;text-align:left;cursor:pointer;width:100%}
+.opt.sel{border-color:#123a6b;background:#eef3fb}
+.opt.right{border-color:#1e7b3c;background:#eaf7ee}
+.opt.wrong{border-color:#b3261e;background:#fdecea}
+.row{display:flex;gap:10px;flex-wrap:wrap}
+.btn{border:0;border-radius:8px;padding:11px 16px;font:inherit;font-weight:600;cursor:pointer;background:#123a6b;color:#fff;text-decoration:none;display:inline-block}
+.btn.ghost{background:#eef0f4;color:#1b1b1f}
+.btn:disabled{opacity:.45;cursor:default}
+.score{font-size:1.05rem;font-weight:700;margin:0 0 6px}
+.expl{background:#f4f7fb;border-left:4px solid #123a6b;border-radius:0 8px 8px 0;padding:10px 12px;margin:10px 0 0;font-size:.92rem}
+.expl p{margin:0 0 4px}
+.expl .en{color:#4a5260;font-size:.86rem}
+.pill{display:inline-block;font-size:.75rem;background:#eef3fb;color:#123a6b;border-radius:99px;padding:2px 10px;margin-left:6px}
+.sec-tag{display:inline-block;font-size:.72rem;background:#eef0f4;color:#3c4452;border-radius:99px;padding:1px 9px;margin-bottom:6px}
+footer{max-width:720px;margin:0 auto;padding:0 16px 28px;font-size:.82rem;color:#5a6270}
+.hide{display:none}
+.backlink{display:inline-block;margin-bottom:12px;font-size:.9rem}
+</style>
+</head>
+<body>
+<header class="site">
+  <h1>अभ्यास मॉक टेस्ट</h1>
+  <p>Gyaan Saathi · मुफ़्त · बिना login</p>
+</header>
+<main>
+  <a class="backlink" href="/">← होम पर वापस</a>
+
+  <div id="listView">
+    <div class="notice">
+      <strong>ज़रूरी बात</strong>
+      ये प्रश्न हमने खुद बनाए हैं — ये पिछले वर्षों के असली प्रश्नपत्र (PYQ) नहीं हैं। यह सिर्फ़ अभ्यास के लिए है। कोई login नहीं, कोई फ़ीस नहीं, कोई डेटा नहीं लिया जाता। स्कोर सिर्फ़ आपकी स्क्रीन पर दिखता है, कहीं सेव नहीं होता।
+    </div>
+    <ul class="testlist" id="testList"></ul>
+    <p class="section-note" style="font-size:.85rem;color:#5a6270">अभी टाइमर और negative marking नहीं है — सिर्फ़ अभ्यास और explanation।</p>
+  </div>
+
+  <div id="quizView" class="hide">
+    <div class="card">
+      <p class="qnum" id="qnum"></p>
+      <p class="qtext" id="qtext"></p>
+      <p class="qen" id="qen"></p>
+      <div class="opts" id="opts"></div>
+      <div class="row">
+        <button class="btn ghost" id="prevBtn" type="button">पिछला</button>
+        <button class="btn" id="nextBtn" type="button">अगला</button>
+        <button class="btn" id="submitBtn" type="button">टेस्ट जमा करें</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="resultView" class="hide">
+    <div class="card">
+      <p class="score" id="scoreLine"></p>
+      <p id="scoreSub" style="margin:0 0 10px;color:#5a6270;font-size:.9rem"></p>
+      <div class="row">
+        <button class="btn" id="againBtn" type="button">दोबारा करें</button>
+        <button class="btn ghost" id="backBtn" type="button">सूची पर वापस</button>
+      </div>
+    </div>
+    <div id="reviewBox"></div>
+  </div>
+</main>
+<footer>
+  Gyaan Saathi — अभ्यास सामग्री। ये स्वयं बनाए प्रश्न हैं, किसी आयोग के आधिकारिक प्रश्न नहीं। सवाल या सुधार: <a href="mailto:luckymuramkar@gmail.com">luckymuramkar@gmail.com</a>
+</footer>
+<script>
+var TESTS = [{"id": "cgl", "name": "SSC CGL - अभ्यास सेट 1", "sub": "30 प्रश्न · सामान्य जागरूकता, रीज़निंग, गणित", "questions": [{"sec": "सामान्य जागरूकता", "hi": "भारत का सर्वोच्च नागरिक सम्मान कौन सा है?", "en": "Which is the highest civilian award of India?", "options": ["पद्म विभूषण", "भारत रत्न", "पद्म भूषण", "परमवीर चक्र"], "answer": 1, "whyHi": "भारत रत्न सर्वोच्च नागरिक सम्मान है। परमवीर चक्र सर्वोच्च सैन्य सम्मान है।", "whyEn": "Bharat Ratna is the highest civilian award; the Param Vir Chakra is the highest military honour."}, {"sec": "सामान्य जागरूकता", "hi": "भारतीय रिज़र्व बैंक की स्थापना कब हुई थी?", "en": "When was the Reserve Bank of India established?", "options": ["1935", "1947", "1949", "1950"], "answer": 0, "whyHi": "RBI 1 अप्रैल 1935 को बना और 1949 में इसका राष्ट्रीयकरण हुआ।", "whyEn": "The RBI was set up on 1 April 1935 and nationalised in 1949."}, {"sec": "सामान्य जागरूकता", "hi": "राज्यसभा का पदेन सभापति कौन होता है?", "en": "Who is the ex-officio Chairman of the Rajya Sabha?", "options": ["राष्ट्रपति", "उपराष्ट्रपति", "लोकसभा अध्यक्ष", "प्रधानमंत्री"], "answer": 1, "whyHi": "अनुच्छेद 89 के अनुसार उपराष्ट्रपति राज्यसभा का पदेन सभापति होता है।", "whyEn": "Under Article 89 the Vice-President is the ex-officio Chairman of the Rajya Sabha."}, {"sec": "सामान्य जागरूकता", "hi": "'सत्यमेव जयते' कहाँ से लिया गया है?", "en": "From where is the motto 'Satyameva Jayate' taken?", "options": ["ऋग्वेद", "मुंडकोपनिषद", "भगवद्गीता", "अर्थशास्त्र"], "answer": 1, "whyHi": "यह मुंडकोपनिषद से लिया गया है और राष्ट्रीय प्रतीक का हिस्सा है।", "whyEn": "It comes from the Mundaka Upanishad and is part of the national emblem."}, {"sec": "सामान्य जागरूकता", "hi": "भारत के भीतर बहने वाली सबसे लंबी नदी कौन सी है?", "en": "Which is the longest river flowing within India?", "options": ["गंगा", "यमुना", "गोदावरी", "ब्रह्मपुत्र"], "answer": 0, "whyHi": "गंगा भारत में सबसे लंबी है, लगभग 2,525 किमी।", "whyEn": "The Ganga is the longest river within India, about 2,525 km."}, {"sec": "सामान्य जागरूकता", "hi": "भारत का संविधान कब लागू हुआ?", "en": "When did the Constitution of India come into force?", "options": ["26 नवंबर 1949", "26 जनवरी 1950", "15 अगस्त 1947", "26 जनवरी 1949"], "answer": 1, "whyHi": "संविधान 26 नवंबर 1949 को अपनाया गया और 26 जनवरी 1950 से लागू हुआ।", "whyEn": "It was adopted on 26 November 1949 and came into force on 26 January 1950."}, {"sec": "सामान्य जागरूकता", "hi": "संविधान सभा के स्थायी अध्यक्ष कौन थे?", "en": "Who was the permanent President of the Constituent Assembly?", "options": ["जवाहरलाल नेहरू", "डॉ. राजेंद्र प्रसाद", "डॉ. भीमराव आंबेडकर", "सरदार वल्लभभाई पटेल"], "answer": 1, "whyHi": "डॉ. राजेंद्र प्रसाद संविधान सभा के स्थायी अध्यक्ष थे; डॉ. आंबेडकर प्रारूप समिति के अध्यक्ष थे।", "whyEn": "Dr Rajendra Prasad was the permanent President; Dr Ambedkar chaired the Drafting Committee."}, {"sec": "सामान्य जागरूकता", "hi": "ताजमहल किसने बनवाया था?", "en": "Who built the Taj Mahal?", "options": ["अकबर", "जहाँगीर", "शाहजहाँ", "औरंगजेब"], "answer": 2, "whyHi": "शाहजहाँ ने आगरा में ताजमहल बनवाया, मुमताज़ महल की याद में।", "whyEn": "Shah Jahan built the Taj Mahal at Agra in memory of Mumtaz Mahal."}, {"sec": "सामान्य जागरूकता", "hi": "भारतीय अंतरिक्ष अनुसंधान संगठन (ISRO) का मुख्यालय कहाँ है?", "en": "Where is the headquarters of ISRO?", "options": ["नई दिल्ली", "बेंगलुरु", "हैदराबाद", "तिरुवनंतपुरम"], "answer": 1, "whyHi": "ISRO का मुख्यालय बेंगलुरु में है।", "whyEn": "ISRO's headquarters is in Bengaluru."}, {"sec": "सामान्य जागरूकता", "hi": "भारतीय रुपये का चिह्न (₹) किसने डिज़ाइन किया?", "en": "Who designed the Indian rupee symbol (₹)?", "options": ["डी. उदय कुमार", "आर. के. लक्ष्मण", "नंदन नीलेकणी", "एन. गोपालस्वामी आयंगर"], "answer": 0, "whyHi": "यह चिह्न आईआईटी बॉम्बे के डी. उदय कुमार ने 2010 में डिज़ाइन किया।", "whyEn": "The symbol was designed in 2010 by D. Udaya Kumar of IIT Bombay."}, {"sec": "रीज़निंग", "hi": "संख्या श्रेणी पूरी करें: 2, 6, 12, 20, 30, ?", "en": "Complete the series: 2, 6, 12, 20, 30, ?", "options": ["36", "40", "42", "44"], "answer": 2, "whyHi": "अंतर 4, 6, 8, 10, 12 बढ़ रहा है; 30 + 12 = 42।", "whyEn": "The gaps grow 4, 6, 8, 10, 12, so 30 + 12 = 42."}, {"sec": "रीज़निंग", "hi": "बेमेल संख्या चुनिए: 3, 5, 7, 9, 11", "en": "Pick the odd one out: 3, 5, 7, 9, 11", "options": ["3", "5", "9", "11"], "answer": 2, "whyHi": "9 को छोड़कर बाकी सब अभाज्य संख्याएँ हैं; 9 = 3 × 3।", "whyEn": "All except 9 are prime numbers; 9 = 3 × 3."}, {"sec": "रीज़निंग", "hi": "अक्षर श्रेणी पूरी करें: A, C, F, J, O, ?", "en": "Complete the letter series: A, C, F, J, O, ?", "options": ["S", "T", "U", "V"], "answer": 2, "whyHi": "अंतर +2, +3, +4, +5, +6 है; O के बाद U आता है।", "whyEn": "The gaps are +2, +3, +4, +5, +6, so U comes after O."}, {"sec": "रीज़निंग", "hi": "एक व्यक्ति उत्तर की ओर 5 किमी चलता है, फिर दाएँ मुड़कर 3 किमी, फिर दाएँ मुड़कर 5 किमी। अब उसका मुँह किस दिशा में है?", "en": "A person walks 5 km north, turns right and walks 3 km, then turns right and walks 5 km. Which direction is he facing now?", "options": ["उत्तर", "पूर्व", "दक्षिण", "पश्चिम"], "answer": 2, "whyHi": "उत्तर से दाएँ मुड़े तो पूर्व, फिर दाएँ मुड़े तो दक्षिण।", "whyEn": "Turning right from north faces east; turning right again faces south."}, {"sec": "रीज़निंग", "hi": "B, C की बहन है और A, B का पिता है। A का C से क्या संबंध है?", "en": "B is C's sister and A is B's father. How is A related to C?", "options": ["भाई", "पिता", "चाचा", "बेटा"], "answer": 1, "whyHi": "B और C सगे भाई-बहन हैं, इसलिए A दोनों का पिता है।", "whyEn": "B and C are siblings, so A is C's father as well."}, {"sec": "रीज़निंग", "hi": "यदि CAT को DBU लिखा जाए, तो उसी कूट में DOG कैसे लिखा जाएगा?", "en": "If CAT is written as DBU in a code, how will DOG be written in the same code?", "options": ["EPH", "FQI", "DPH", "EOH"], "answer": 0, "whyHi": "हर अक्षर एक आगे बढ़ता है: D→E, O→P, G→H, इसलिए EPH।", "whyEn": "Each letter moves one step forward: D→E, O→P, G→H, giving EPH."}, {"sec": "रीज़निंग", "hi": "श्रेणी पूरी करें: 4, 9, 16, 25, ?", "en": "Complete the series: 4, 9, 16, 25, ?", "options": ["30", "35", "36", "49"], "answer": 2, "whyHi": "ये 2, 3, 4, 5, 6 के वर्ग हैं; 6² = 36।", "whyEn": "These are the squares of 2, 3, 4, 5 and 6, so 36."}, {"sec": "रीज़निंग", "hi": "घड़ी में ठीक 3 बजे घंटे और मिनट की सुई के बीच कितने अंश का कोण होता है?", "en": "What is the angle between the hour and minute hands at exactly 3 o'clock?", "options": ["30°", "60°", "90°", "120°"], "answer": 2, "whyHi": "3 बजे मिनट की सुई 12 पर और घंटे की सुई 3 पर होती है; हर अंक 30° का है, इसलिए 90°।", "whyEn": "At 3 o'clock the hands are three hour-marks apart, and each mark is 30°, so 90°."}, {"sec": "रीज़निंग", "hi": "सादृश्य पूरा करें — कलम : लिखना :: चाकू : ?", "en": "Complete the analogy - pen : write :: knife : ?", "options": ["पकाना", "काटना", "धोना", "बेचना"], "answer": 1, "whyHi": "कलम से लिखा जाता है, वैसे ही चाकू से काटा जाता है।", "whyEn": "A pen is used to write, just as a knife is used to cut."}, {"sec": "रीज़निंग", "hi": "सोमवार से 100 दिन बाद कौन सा दिन होगा?", "en": "Which day will it be 100 days after Monday?", "options": ["मंगलवार", "बुधवार", "गुरुवार", "शुक्रवार"], "answer": 1, "whyHi": "100 ÷ 7 का शेष 2 है; सोमवार से दो दिन आगे बुधवार।", "whyEn": "100 divided by 7 leaves 2, so two days after Monday is Wednesday."}, {"sec": "गणित", "hi": "240 का 15% कितना है?", "en": "What is 15% of 240?", "options": ["24", "30", "36", "40"], "answer": 2, "whyHi": "240 × 15/100 = 36।", "whyEn": "240 × 15/100 = 36."}, {"sec": "गणित", "hi": "एक वस्तु 400 रुपये में खरीदी और 500 रुपये में बेची। लाभ प्रतिशत कितना है?", "en": "An item is bought for ₹400 and sold for ₹500. What is the profit per cent?", "options": ["20%", "25%", "30%", "15%"], "answer": 1, "whyHi": "लाभ 100 रुपये; 100/400 × 100 = 25%।", "whyEn": "Profit is ₹100; 100/400 × 100 = 25%."}, {"sec": "गणित", "hi": "10, 20, 30, 40, 50 का औसत कितना है?", "en": "What is the average of 10, 20, 30, 40 and 50?", "options": ["25", "30", "35", "40"], "answer": 1, "whyHi": "योग 150, संख्या 5, इसलिए औसत 30।", "whyEn": "The sum is 150 over 5 numbers, so the average is 30."}, {"sec": "गणित", "hi": "एक ट्रेन 60 किमी/घंटा से चलती है। 30 मिनट में वह कितनी दूरी तय करेगी?", "en": "A train runs at 60 km/h. How far does it go in 30 minutes?", "options": ["15 किमी", "30 किमी", "45 किमी", "60 किमी"], "answer": 1, "whyHi": "आधे घंटे में आधी दूरी: 30 किमी।", "whyEn": "In half an hour it covers half the distance: 30 km."}, {"sec": "गणित", "hi": "2/5 + 3/10 = ?", "en": "2/5 + 3/10 = ?", "options": ["5/15", "7/10", "1/2", "5/10"], "answer": 1, "whyHi": "2/5 = 4/10, इसलिए 4/10 + 3/10 = 7/10।", "whyEn": "2/5 is 4/10, so 4/10 + 3/10 = 7/10."}, {"sec": "गणित", "hi": "एक वर्ग की भुजा 12 सेमी है। उसका क्षेत्रफल कितना है?", "en": "A square has a side of 12 cm. What is its area?", "options": ["24 वर्ग सेमी", "48 वर्ग सेमी", "144 वर्ग सेमी", "169 वर्ग सेमी"], "answer": 2, "whyHi": "क्षेत्रफल = भुजा × भुजा = 12 × 12 = 144 वर्ग सेमी।", "whyEn": "Area = side × side = 12 × 12 = 144 sq cm."}, {"sec": "गणित", "hi": "5000 रुपये पर 10% वार्षिक साधारण ब्याज से 2 साल का ब्याज कितना होगा?", "en": "What is the simple interest on ₹5000 at 10% per year for 2 years?", "options": ["500 रुपये", "1000 रुपये", "1100 रुपये", "1200 रुपये"], "answer": 1, "whyHi": "ब्याज = 5000 × 10 × 2 / 100 = 1000 रुपये।", "whyEn": "Interest = 5000 × 10 × 2 / 100 = ₹1000."}, {"sec": "गणित", "hi": "यदि x + 5 = 12, तो x का मान क्या है?", "en": "If x + 5 = 12, what is x?", "options": ["5", "6", "7", "8"], "answer": 2, "whyHi": "x = 12 − 5 = 7।", "whyEn": "x = 12 − 5 = 7."}, {"sec": "गणित", "hi": "√625 का मान क्या है?", "en": "What is √625?", "options": ["15", "20", "25", "35"], "answer": 2, "whyHi": "25 × 25 = 625, इसलिए वर्गमूल 25 है।", "whyEn": "25 × 25 = 625, so the square root is 25."}, {"sec": "गणित", "hi": "84 रुपये को 3 : 4 के अनुपात में बाँटें। छोटा हिस्सा कितना होगा?", "en": "Divide ₹84 in the ratio 3 : 4. What is the smaller share?", "options": ["36 रुपये", "42 रुपये", "48 रुपये", "49 रुपये"], "answer": 0, "whyHi": "कुल 7 हिस्से, एक हिस्सा 12 रुपये; छोटा हिस्सा 3 × 12 = 36 रुपये।", "whyEn": "Seven parts of ₹12 each; the smaller share is 3 × 12 = ₹36."}]}, {"id": "chsl", "name": "SSC CHSL - अभ्यास सेट 1", "sub": "30 प्रश्न · English, रीज़निंग, गणित", "questions": [{"sec": "English", "hi": "Choose the word most similar in meaning to 'Abundant'.", "en": "'Abundant' के सबसे नज़दीक अर्थ वाला शब्द चुनिए।", "options": ["Scarce", "Plentiful", "Costly", "Rare"], "answer": 1, "whyHi": "'Abundant' का अर्थ है बहुत अधिक; इसका समानार्थी 'Plentiful' है।", "whyEn": "Abundant means existing in large quantity, so Plentiful is its synonym."}, {"sec": "English", "hi": "Choose the word opposite in meaning to 'Scarce'.", "en": "'Scarce' का विलोम शब्द चुनिए।", "options": ["Rare", "Limited", "Abundant", "Few"], "answer": 2, "whyHi": "'Scarce' का अर्थ कम मिलना है; इसका विलोम 'Abundant' है।", "whyEn": "Scarce means in short supply; its opposite is Abundant."}, {"sec": "English", "hi": "Spot the error: He do not like tea.", "en": "वाक्य में गलत भाग चुनिए।", "options": ["He", "do", "not like", "tea"], "answer": 1, "whyHi": "He के साथ 'does' आता है। सही वाक्य: He does not like tea.", "whyEn": "With 'he' we use 'does', so the correct sentence is 'He does not like tea.'"}, {"sec": "English", "hi": "One word for: a person who loves books.", "en": "एक शब्द चुनिए: पुस्तकों से प्रेम करने वाला।", "options": ["Bibliophile", "Philatelist", "Numismatist", "Botanist"], "answer": 0, "whyHi": "पुस्तक-प्रेमी को Bibliophile कहते हैं; Philatelist टिकट संग्राहक होता है।", "whyEn": "A book lover is a bibliophile; a philatelist collects stamps."}, {"sec": "English", "hi": "Meaning of the idiom 'to let the cat out of the bag'.", "en": "मुहावरे 'to let the cat out of the bag' का अर्थ चुनिए।", "options": ["झूठ बोलना", "रहस्य खोल देना", "गुस्सा होना", "मज़ाक करना"], "answer": 1, "whyHi": "इसका अर्थ है अनजाने में कोई रहस्य खोल देना।", "whyEn": "It means to reveal a secret, often by mistake."}, {"sec": "English", "hi": "Choose the correctly spelt word.", "en": "सही वर्तनी वाला शब्द चुनिए।", "options": ["Occurence", "Occurrence", "Ocurrence", "Occurrance"], "answer": 1, "whyHi": "सही वर्तनी 'Occurrence' है — double c और double r।", "whyEn": "The correct spelling is 'Occurrence', with double c and double r."}, {"sec": "English", "hi": "Fill in the blank: She has been living here ___ 2015.", "en": "रिक्त स्थान भरिए।", "options": ["for", "since", "from", "by"], "answer": 1, "whyHi": "निश्चित समय-बिंदु के साथ 'since' आता है: since 2015।", "whyEn": "A fixed point in time takes 'since': since 2015."}, {"sec": "English", "hi": "Choose the correct passive voice of: Rita writes a letter.", "en": "सही passive voice चुनिए।", "options": ["A letter is written by Rita.", "A letter was written by Rita.", "A letter is being written by Rita.", "A letter has written by Rita."], "answer": 0, "whyHi": "Simple present का passive 'is/are + past participle' से बनता है: is written।", "whyEn": "The simple present passive is 'is/are + past participle', so 'is written'."}, {"sec": "English", "hi": "Fill in the blank: He is good ___ mathematics.", "en": "रिक्त स्थान भरिए।", "options": ["in", "at", "on", "for"], "answer": 1, "whyHi": "किसी विषय में निपुणता के लिए 'good at' कहा जाता है।", "whyEn": "Skill in a subject takes 'good at'."}, {"sec": "English", "hi": "One word for: a person who cannot read or write.", "en": "एक शब्द चुनिए: जो पढ़-लिख नहीं सकता।", "options": ["Illiterate", "Literate", "Ignorant", "Novice"], "answer": 0, "whyHi": "ऐसे व्यक्ति को Illiterate कहते हैं।", "whyEn": "Such a person is called illiterate."}, {"sec": "रीज़निंग", "hi": "श्रेणी पूरी करें: 5, 10, 20, 40, ?", "en": "Complete the series: 5, 10, 20, 40, ?", "options": ["60", "70", "80", "100"], "answer": 2, "whyHi": "हर पद दुगुना हो रहा है; 40 × 2 = 80।", "whyEn": "Each term doubles, so 40 × 2 = 80."}, {"sec": "रीज़निंग", "hi": "बेमेल संख्या चुनिए: 2, 4, 6, 9, 10", "en": "Pick the odd one out: 2, 4, 6, 9, 10", "options": ["2", "6", "9", "10"], "answer": 2, "whyHi": "9 को छोड़कर सब सम संख्याएँ हैं।", "whyEn": "All except 9 are even numbers."}, {"sec": "रीज़निंग", "hi": "अक्षर श्रेणी पूरी करें: B, D, G, K, ?", "en": "Complete the letter series: B, D, G, K, ?", "options": ["M", "N", "O", "P"], "answer": 3, "whyHi": "अंतर +2, +3, +4, +5 है; K के बाद P आता है।", "whyEn": "The gaps are +2, +3, +4, +5, so P follows K."}, {"sec": "रीज़निंग", "hi": "यदि PEN को QFO लिखा जाए, तो BOOK कैसे लिखा जाएगा?", "en": "If PEN is written as QFO, how will BOOK be written?", "options": ["CPPL", "BPPL", "CPQL", "DPPL"], "answer": 0, "whyHi": "हर अक्षर एक आगे: B→C, O→P, O→P, K→L, इसलिए CPPL।", "whyEn": "Each letter moves one step forward, giving CPPL."}, {"sec": "रीज़निंग", "hi": "एक व्यक्ति पूर्व की ओर मुँह करके खड़ा है। वह बाएँ मुड़ता है। अब उसका मुँह किस दिशा में है?", "en": "A person faces east and turns left. Which direction is he facing now?", "options": ["उत्तर", "दक्षिण", "पूर्व", "पश्चिम"], "answer": 0, "whyHi": "पूर्व की ओर मुँह करके बाएँ मुड़ने पर मुँह उत्तर की ओर हो जाता है।", "whyEn": "Facing east, a left turn takes you to north."}, {"sec": "रीज़निंग", "hi": "X, Y का पुत्र है और Y, Z की पुत्री है। X का Z से क्या संबंध है?", "en": "X is Y's son and Y is Z's daughter. How is X related to Z?", "options": ["पुत्र", "नाती", "भतीजा", "दामाद"], "answer": 1, "whyHi": "Z, Y का पिता या माता है, इसलिए X उनका नाती है।", "whyEn": "Z is Y's parent, so X is Z's grandchild (grandson)."}, {"sec": "रीज़निंग", "hi": "श्रेणी पूरी करें: 3, 8, 15, 24, ?", "en": "Complete the series: 3, 8, 15, 24, ?", "options": ["30", "32", "35", "36"], "answer": 2, "whyHi": "अंतर 5, 7, 9, 11 है; 24 + 11 = 35।", "whyEn": "The gaps are 5, 7, 9, 11, so 24 + 11 = 35."}, {"sec": "रीज़निंग", "hi": "ठीक 6 बजे घंटे और मिनट की सुई के बीच कितने अंश का कोण होता है?", "en": "What is the angle between the hands at exactly 6 o'clock?", "options": ["90°", "120°", "180°", "150°"], "answer": 2, "whyHi": "6 बजे दोनों सुइयाँ आमने-सामने होती हैं, इसलिए 180°।", "whyEn": "At 6 o'clock the hands point in opposite directions, so 180°."}, {"sec": "रीज़निंग", "hi": "श्रेणी पूरी करें: AZ, BY, CX, ?", "en": "Complete the series: AZ, BY, CX, ?", "options": ["DV", "DW", "EW", "DX"], "answer": 1, "whyHi": "पहला अक्षर आगे बढ़ता है और दूसरा पीछे: DW।", "whyEn": "The first letter moves forward and the second backward, giving DW."}, {"sec": "रीज़निंग", "hi": "यदि आज मंगलवार है, तो 15 दिन बाद कौन सा दिन होगा?", "en": "If today is Tuesday, which day will it be after 15 days?", "options": ["मंगलवार", "बुधवार", "गुरुवार", "सोमवार"], "answer": 1, "whyHi": "15 ÷ 7 का शेष 1 है; मंगलवार से एक दिन आगे बुधवार।", "whyEn": "15 divided by 7 leaves 1, so one day after Tuesday is Wednesday."}, {"sec": "गणित", "hi": "350 का 20% कितना है?", "en": "What is 20% of 350?", "options": ["60", "65", "70", "75"], "answer": 2, "whyHi": "350 × 20/100 = 70।", "whyEn": "350 × 20/100 = 70."}, {"sec": "गणित", "hi": "600 रुपये की वस्तु पर 15% छूट के बाद मूल्य कितना होगा?", "en": "What is the price of a ₹600 item after a 15% discount?", "options": ["480 रुपये", "500 रुपये", "510 रुपये", "525 रुपये"], "answer": 2, "whyHi": "छूट 90 रुपये; 600 − 90 = 510 रुपये।", "whyEn": "The discount is ₹90, so the price is ₹510."}, {"sec": "गणित", "hi": "5, 15 और 25 का औसत कितना है?", "en": "What is the average of 5, 15 and 25?", "options": ["10", "15", "20", "25"], "answer": 1, "whyHi": "योग 45, संख्या 3, इसलिए औसत 15।", "whyEn": "The sum is 45 over 3 numbers, so the average is 15."}, {"sec": "गणित", "hi": "45 किमी/घंटा की गति से 2 घंटे में कितनी दूरी तय होगी?", "en": "How far will you travel in 2 hours at 45 km/h?", "options": ["80 किमी", "85 किमी", "90 किमी", "95 किमी"], "answer": 2, "whyHi": "दूरी = गति × समय = 45 × 2 = 90 किमी।", "whyEn": "Distance = speed × time = 45 × 2 = 90 km."}, {"sec": "गणित", "hi": "1/4 + 1/2 = ?", "en": "1/4 + 1/2 = ?", "options": ["2/6", "3/4", "1/2", "3/6"], "answer": 1, "whyHi": "1/2 = 2/4, इसलिए 1/4 + 2/4 = 3/4।", "whyEn": "1/2 is 2/4, so 1/4 + 2/4 = 3/4."}, {"sec": "गणित", "hi": "एक आयत की लंबाई 8 सेमी और चौड़ाई 5 सेमी है। क्षेत्रफल कितना है?", "en": "A rectangle is 8 cm long and 5 cm wide. What is its area?", "options": ["13 वर्ग सेमी", "26 वर्ग सेमी", "40 वर्ग सेमी", "45 वर्ग सेमी"], "answer": 2, "whyHi": "क्षेत्रफल = लंबाई × चौड़ाई = 8 × 5 = 40 वर्ग सेमी।", "whyEn": "Area = length × width = 8 × 5 = 40 sq cm."}, {"sec": "गणित", "hi": "1000 रुपये पर 10% वार्षिक साधारण ब्याज से 3 साल का ब्याज कितना होगा?", "en": "What is the simple interest on ₹1000 at 10% per year for 3 years?", "options": ["100 रुपये", "200 रुपये", "300 रुपये", "330 रुपये"], "answer": 2, "whyHi": "ब्याज = 1000 × 10 × 3 / 100 = 300 रुपये।", "whyEn": "Interest = 1000 × 10 × 3 / 100 = ₹300."}, {"sec": "गणित", "hi": "यदि 2x = 18, तो x का मान क्या है?", "en": "If 2x = 18, what is x?", "options": ["6", "7", "8", "9"], "answer": 3, "whyHi": "x = 18 ÷ 2 = 9।", "whyEn": "x = 18 ÷ 2 = 9."}, {"sec": "गणित", "hi": "√144 का मान क्या है?", "en": "What is √144?", "options": ["10", "11", "12", "14"], "answer": 2, "whyHi": "12 × 12 = 144, इसलिए वर्गमूल 12 है।", "whyEn": "12 × 12 = 144, so the square root is 12."}, {"sec": "गणित", "hi": "96 रुपये को 5 : 7 के अनुपात में बाँटें। बड़ा हिस्सा कितना होगा?", "en": "Divide ₹96 in the ratio 5 : 7. What is the larger share?", "options": ["40 रुपये", "48 रुपये", "56 रुपये", "60 रुपये"], "answer": 2, "whyHi": "कुल 12 हिस्से, एक हिस्सा 8 रुपये; बड़ा हिस्सा 7 × 8 = 56 रुपये।", "whyEn": "Twelve parts of ₹8 each; the larger share is 7 × 8 = ₹56."}]}];
+var state = { test: null, index: 0, answers: [] };
+function el(id){ return document.getElementById(id); }
+function renderList(){
+  var ul = el("testList"); ul.innerHTML = "";
+  TESTS.forEach(function(t){
+    var li = document.createElement("li");
+    var b = document.createElement("button");
+    b.type = "button"; b.className = "testbtn";
+    var bb = document.createElement("b"); bb.textContent = t.name;
+    var sp = document.createElement("span"); sp.textContent = t.sub;
+    b.appendChild(bb); b.appendChild(sp);
+    b.onclick = function(){ startTest(t); };
+    li.appendChild(b); ul.appendChild(li);
+  });
+}
+function startTest(t){
+  state.test = t; state.index = 0;
+  state.answers = new Array(t.questions.length).fill(-1);
+  el("listView").classList.add("hide");
+  el("resultView").classList.add("hide");
+  el("quizView").classList.remove("hide");
+  renderQuestion(); window.scrollTo(0,0);
+}
+function renderQuestion(){
+  var t = state.test, i = state.index, q = t.questions[i];
+  el("qnum").textContent = "प्रश्न " + (i+1) + " / " + t.questions.length + "  ·  " + q.sec;
+  el("qtext").textContent = q.hi;
+  el("qen").textContent = q.en;
+  var box = el("opts"); box.innerHTML = "";
+  q.options.forEach(function(o, oi){
+    var b = document.createElement("button");
+    b.type = "button";
+    b.className = "opt" + (state.answers[i] === oi ? " sel" : "");
+    b.textContent = String.fromCharCode(65+oi) + ". " + o;
+    b.onclick = function(){ state.answers[i] = oi; renderQuestion(); };
+    box.appendChild(b);
+  });
+  el("prevBtn").disabled = (i === 0);
+  el("nextBtn").classList.toggle("hide", i === t.questions.length-1);
+  el("submitBtn").classList.toggle("hide", i !== t.questions.length-1);
+}
+function submitTest(){
+  var t = state.test, right = 0;
+  t.questions.forEach(function(q,i){ if(state.answers[i] === q.answer) right++; });
+  var total = t.questions.length, pct = Math.round(right/total*100);
+  el("scoreLine").textContent = "स्कोर: " + right + " / " + total + " (" + pct + "%)";
+  el("scoreSub").textContent = "यह सिर्फ़ अभ्यास का स्कोर है — असली परीक्षा का अनुमान नहीं। नीचे हर प्रश्न का सही उत्तर और छोटा explanation है।";
+  var box = el("reviewBox"); box.innerHTML = "";
+  t.questions.forEach(function(q,i){
+    var picked = state.answers[i], ok = (picked === q.answer);
+    var card = document.createElement("div"); card.className = "card";
+    var tag = document.createElement("span"); tag.className = "sec-tag"; tag.textContent = q.sec + (ok ? " · सही" : (picked === -1 ? " · छोड़ा" : " · गलत"));
+    card.appendChild(tag);
+    var h = document.createElement("p"); h.className = "qtext"; h.textContent = (i+1) + ". " + q.hi;
+    card.appendChild(h);
+    q.options.forEach(function(o, oi){
+      var line = document.createElement("div");
+      var cls = "opt";
+      if(oi === q.answer) cls += " right";
+      else if(oi === picked) cls += " wrong";
+      line.className = cls; line.style.cursor = "default";
+      line.textContent = String.fromCharCode(65+oi) + ". " + o + (oi === q.answer ? "  ✓ सही उत्तर" : (oi === picked ? "  ✗ आपका उत्तर" : ""));
+      card.appendChild(line);
+    });
+    var ex = document.createElement("div"); ex.className = "expl";
+    var p1 = document.createElement("p"); p1.textContent = q.whyHi;
+    var p2 = document.createElement("p"); p2.className = "en"; p2.textContent = q.whyEn;
+    ex.appendChild(p1); ex.appendChild(p2);
+    card.appendChild(ex);
+    box.appendChild(card);
+  });
+  el("quizView").classList.add("hide");
+  el("resultView").classList.remove("hide");
+  window.scrollTo(0,0);
+}
+el("prevBtn").onclick = function(){ if(state.index > 0){ state.index--; renderQuestion(); } };
+el("nextBtn").onclick = function(){ if(state.index < state.test.questions.length-1){ state.index++; renderQuestion(); } };
+el("submitBtn").onclick = submitTest;
+el("againBtn").onclick = function(){ startTest(state.test); };
+el("backBtn").onclick = function(){ el("resultView").classList.add("hide"); el("listView").classList.remove("hide"); window.scrollTo(0,0); };
+renderList();
+</script>
+</body>
+</html>
