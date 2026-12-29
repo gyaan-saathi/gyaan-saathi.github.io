@@ -5,7 +5,7 @@
 <meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
 <title>Gyaan Saathi | मुफ़्त पढ़ाई लाइब्रेरी, नौकरी और छात्र अपडेट</title>
 <meta content="संस्कृत और अन्य विषयों के चयनित नोट्स, पुराने प्रश्नपत्र, परीक्षा की तैयारी, मुफ़्त ई-बुक लिंक और रोज़ की हिंदी audio — बिना login, मुफ़्त।" name="description"/>
-<link href="gs2.css?v=20261227-dk2" rel="stylesheet"/>
+<link href="gs2.css?v=20261229-drawer" rel="stylesheet"/>
 <link href="https://gyaan-saathi.github.io/" rel="canonical"/>
 <link href="https://gyaan-saathi.github.io/" hreflang="hi" rel="alternate"/>
 <link href="https://gyaan-saathi.github.io/en/" hreflang="en" rel="alternate"/>
@@ -30,27 +30,39 @@
 <body>
 <a class="skip" href="#main">मुख्य सामग्री पर जाएँ</a>
 
-<header class="masthead">
+<header class="masthead masthead-sticky">
   <div class="wrap masthead-inner">
+    <button class="menu-btn" id="menuBtn" type="button" aria-label="मेन्यू खोलें" aria-expanded="false" aria-controls="gsDrawer">
+      <span class="menu-icon" aria-hidden="true">☰</span><span class="menu-word">मेन्यू</span>
+    </button>
     <a class="brand" href="/"><span class="brand-mark" aria-hidden="true">ज्ञ</span><span class="brand-name">Gyaan Saathi</span></a>
     <p class="brand-note">मुफ़्त · बिना login</p>
   </div>
 </header>
 
-<nav class="topnav" aria-label="मुख्य नेविगेशन">
-  <ul>
-    <li><a href="/library/">अध्ययन लाइब्रेरी</a></li>
-    <li><a href="/study/">अध्ययन सामग्री</a></li>
-    <li><a href="/updates.html?topic=jobs#updates">नौकरी</a></li>
-    <li><a href="/updates.html">छात्र अपडेट + audio</a></li>
-    <li><a href="/news.html">दैनिक समाचार + audio</a></li>
-    <li><a href="/current-affairs.html">परीक्षा Current Affairs</a></li>
-    <li><a href="/ebooks.html">मुफ़्त ई-बुक्स</a></li>
-    <li><a href="/exams/competitive/">प्रतियोगी परीक्षा</a></li>
-    <li><a href="/exams/index.html">परीक्षा केंद्र</a></li>
-    <li><a href="/papers/index.html">पुराने प्रश्नपत्र</a></li>
-  <li><a href="/deadlines/">समय-सीमा</a></li></ul>
-</nav>
+<div class="drawer-scrim" id="drawerScrim" hidden></div>
+<aside class="drawer" id="gsDrawer" aria-label="मुख्य मेन्यू" aria-hidden="true">
+  <div class="drawer-top">
+    <p class="drawer-title">मेन्यू</p>
+    <button class="drawer-close" id="drawerClose" type="button" aria-label="मेन्यू बंद करें">✕</button>
+  </div>
+  <nav class="topnav drawer-nav" aria-label="मुख्य नेविगेशन">
+    <ul>
+      <li><a href="/library/">अध्ययन लाइब्रेरी</a></li>
+      <li><a href="/study/">अध्ययन सामग्री</a></li>
+      <li><a href="/updates.html?topic=jobs#updates">नौकरी</a></li>
+      <li><a href="/updates.html">छात्र अपडेट + audio</a></li>
+      <li><a href="/news.html">दैनिक समाचार + audio</a></li>
+      <li><a href="/current-affairs.html">परीक्षा Current Affairs</a></li>
+      <li><a href="/ebooks.html">मुफ़्त ई-बुक्स</a></li>
+      <li><a href="/exams/competitive/">प्रतियोगी परीक्षा</a></li>
+      <li><a href="/exams/index.html">परीक्षा केंद्र</a></li>
+      <li><a href="/papers/index.html">पुराने प्रश्नपत्र</a></li>
+      <li><a href="/deadlines/">समय-सीमा</a></li>
+    </ul>
+  </nav>
+  <p class="drawer-foot">हर सामग्री के साथ उसका दायरा और स्रोत लिखा है।</p>
+</aside>
 
 <section class="p2-hero">
   <div class="wrap hero-grid">
@@ -265,5 +277,28 @@
 <script src="site-status.js?v=20261227-1"></script>
 <script src="/gs2.js?v=20261227-1"></script>
 <script data-goatcounter="https://gyaan-saathi.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
-<script defer src="/site-tools.js?v=20261220-en8"></script></body>
+<script defer src="/site-tools.js?v=20261220-en8"></script><script>
+(function(){
+  var btn=document.getElementById('menuBtn'),drawer=document.getElementById('gsDrawer'),
+      closeBtn=document.getElementById('drawerClose'),scrim=document.getElementById('drawerScrim'),
+      root=document.documentElement;
+  if(!btn||!drawer)return;
+  function open(){
+    drawer.classList.add('open');drawer.setAttribute('aria-hidden','false');
+    scrim.hidden=false;btn.setAttribute('aria-expanded','true');btn.setAttribute('aria-label','मेन्यू बंद करें');
+    root.classList.add('drawer-open');
+    var first=drawer.querySelector('a,button');if(first)first.focus();
+  }
+  function close(){
+    drawer.classList.remove('open');drawer.setAttribute('aria-hidden','true');
+    scrim.hidden=true;btn.setAttribute('aria-expanded','false');btn.setAttribute('aria-label','मेन्यू खोलें');
+    root.classList.remove('drawer-open');btn.focus();
+  }
+  btn.addEventListener('click',function(){drawer.classList.contains('open')?close():open();});
+  closeBtn.addEventListener('click',close);
+  scrim.addEventListener('click',close);
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&drawer.classList.contains('open'))close();});
+})();
+</script>
+</body>
 </html>

@@ -218,3 +218,32 @@ ul,ol{margin:0;padding:0;list-style:none}
 .tile-name{font-weight:700}
 .anchor{display:block;position:relative;top:-12px;visibility:hidden}
 section[id],span.anchor[id]{scroll-margin-top:14px}
+
+/* Home page side drawer navigation (28 Dec 2026 layout ask). */
+.masthead-sticky{position:sticky;top:0;z-index:60;background:#fff;border-bottom:1px solid #e7e2f0}
+.masthead-sticky .masthead-inner{display:flex;align-items:center;gap:.6rem}
+.menu-btn{display:inline-flex;align-items:center;gap:.45rem;min-height:44px;padding:.5rem .85rem;border:1px solid #d9d0ea;border-radius:999px;background:#fff;color:#3f2a66;font:inherit;font-size:.95rem;cursor:pointer}
+.menu-btn:active{background:#f4f0fb}
+.menu-icon{font-size:1.05rem;line-height:1}
+.brand{margin-inline-end:auto}
+.drawer-scrim{position:fixed;inset:0;background:rgba(24,16,40,.42);z-index:70}
+.drawer{position:fixed;top:0;left:0;bottom:0;width:min(86vw,22rem);max-width:22rem;background:#fff;z-index:80;display:flex;flex-direction:column;transform:translateX(-102%);transition:transform .22s ease;box-shadow:2px 0 18px rgba(40,25,70,.16);overflow-y:auto;overscroll-behavior:contain}
+.drawer.open{transform:translateX(0)}
+.drawer-top{display:flex;align-items:center;justify-content:space-between;padding:.85rem 1rem;border-bottom:1px solid #eee7f7;position:sticky;top:0;background:#fff}
+.drawer-title{margin:0;font-weight:700;color:#3f2a66}
+.drawer-close{min-width:44px;min-height:44px;border:1px solid #e2daef;border-radius:12px;background:#fff;color:#3f2a66;font-size:1.05rem;cursor:pointer}
+.drawer-nav{position:static;background:transparent;border:0;padding:.4rem 0}
+#gsDrawer .drawer-nav ul{list-style:none;margin:0;padding:0;display:block}
+#gsDrawer .drawer-nav li{margin:0;padding:0;display:block;width:100%}
+#gsDrawer .drawer-nav ul li a{display:block;width:100%;box-sizing:border-box;padding:.95rem 1.1rem;min-height:48px;color:#241b38;text-decoration:none;font-size:1.02rem;border:0;border-radius:0;border-bottom:1px solid #f3eefb;background:#fff;white-space:normal;text-align:start}
+#gsDrawer .drawer-nav ul li a:active{background:#f6f2fd}
+.drawer-nav .gs-tools-item{padding:.85rem 1rem;border-bottom:1px solid #f3eefb}
+#gsDrawer .gs-tools{flex-wrap:wrap;gap:.45rem;max-width:100%}
+#gsDrawer .gs-seg{flex-wrap:wrap}
+.drawer-foot{margin:1rem 1rem 1.6rem;color:#6b6280;font-size:.85rem}
+html.drawer-open,html.drawer-open body{overflow:hidden}
+@media (min-width:900px){
+  .drawer{width:20rem;max-width:20rem}
+  .menu-word{display:inline}
+}
+@media (prefers-reduced-motion:reduce){.drawer{transition:none}}
