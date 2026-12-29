@@ -42,12 +42,12 @@
 .drawer-title{margin:0;font-weight:700;color:#3f2a66}
 .drawer-close{min-width:44px;min-height:44px;border:1px solid #e2daef;border-radius:12px;background:#fff;color:#3f2a66;font-size:1.05rem;cursor:pointer}
 .drawer-nav{position:static;background:transparent;border:0;padding:.4rem 0}
-.drawer-nav ul{list-style:none;margin:0;padding:0}
-.drawer-nav li{margin:0;padding:0}
-.drawer-nav li a{display:block;padding:.9rem 1.1rem;min-height:48px;color:#241b38;text-decoration:none;font-size:1.02rem;border-bottom:1px solid #f3eefb}
-.drawer-nav li a:active{background:#f6f2fd}
+#gsDrawer .drawer-nav ul{list-style:none;margin:0;padding:0;display:block}
+#gsDrawer .drawer-nav li{margin:0;padding:0;display:block;width:100%}
+#gsDrawer .drawer-nav ul li a{display:block;width:100%;box-sizing:border-box;padding:.95rem 1.1rem;min-height:48px;color:#241b38;text-decoration:none;font-size:1.02rem;border:0;border-radius:0;border-bottom:1px solid #f3eefb;background:#fff;white-space:normal;text-align:start}
+#gsDrawer .drawer-nav ul li a:active{background:#f6f2fd}
 .drawer-nav .gs-tools-item{padding:.85rem 1rem;border-bottom:1px solid #f3eefb}
-.drawer-foot{margin:auto 1rem 1.2rem;color:#6b6280;font-size:.85rem}
+.drawer-foot{margin:1rem 1rem 1.6rem;color:#6b6280;font-size:.85rem}
 html.drawer-open,html.drawer-open body{overflow:hidden}
 @media (min-width:900px){
   .drawer{width:20rem;max-width:20rem}
