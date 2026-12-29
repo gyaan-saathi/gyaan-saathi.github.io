@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>अभ्यास मॉक टेस्ट (प्रीव्यू) - Gyaan Saathi</title>
+<style>
+:root{color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;background:#f6f7f9;color:#1b1b1f;font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans Devanagari",sans-serif;line-height:1.6}
+header{background:#123a6b;color:#fff;padding:14px 16px}
+header h1{margin:0;font-size:1.15rem;font-weight:600}
+header p{margin:4px 0 0;font-size:.85rem;opacity:.9}
+main{max-width:720px;margin:0 auto;padding:16px}
+.card{background:#fff;border:1px solid #e2e5ea;border-radius:10px;padding:16px;margin:0 0 14px}
+.notice{background:#fff8e1;border:1px solid #f0d48a;border-radius:10px;padding:12px 14px;margin:0 0 14px;font-size:.92rem}
+.notice strong{display:block;margin-bottom:4px}
+.testlist{list-style:none;padding:0;margin:0}
+.testlist li{margin:0 0 10px}
+.testbtn{display:block;width:100%;text-align:left;background:#fff;border:1px solid #cfd6e0;border-radius:10px;padding:14px;font:inherit;cursor:pointer}
+.testbtn:hover{border-color:#123a6b}
+.testbtn b{display:block;font-size:1rem}
+.testbtn span{display:block;font-size:.85rem;color:#5a6270;margin-top:2px}
+.qnum{font-size:.8rem;color:#5a6270;margin:0 0 6px}
+.qtext{font-weight:600;margin:0 0 10px}
+.qen{font-size:.88rem;color:#4a5260;margin:0 0 12px;font-style:normal}
+.opts{display:grid;gap:8px;margin:0 0 14px}
+.opt{display:flex;gap:10px;align-items:flex-start;background:#fbfbfd;border:1px solid #d8dee7;border-radius:8px;padding:10px 12px;font:inherit;text-align:left;cursor:pointer}
+.opt.sel{border-color:#123a6b;background:#eef3fb}
+.opt.right{border-color:#1e7b3c;background:#eaf7ee}
+.opt.wrong{border-color:#b3261e;background:#fdecea}
+.row{display:flex;gap:10px;flex-wrap:wrap}
+.btn{border:0;border-radius:8px;padding:11px 16px;font:inherit;font-weight:600;cursor:pointer;background:#123a6b;color:#fff}
+.btn.ghost{background:#eef0f4;color:#1b1b1f}
+.btn:disabled{opacity:.5;cursor:default}
+.score{font-size:1.05rem;font-weight:700;margin:0 0 6px}
+.expl{background:#f4f7fb;border-left:4px solid #123a6b;border-radius:0 8px 8px 0;padding:10px 12px;margin:10px 0 0;font-size:.92rem}
+.expl p{margin:0 0 4px}
+.expl .en{color:#4a5260;font-size:.86rem}
+.pill{display:inline-block;font-size:.75rem;background:#eef3fb;color:#123a6b;border-radius:99px;padding:2px 10px;margin-left:6px}
+footer{max-width:720px;margin:0 auto;padding:0 16px 28px;font-size:.82rem;color:#5a6270}
+.hide{display:none}
+</style>
+</head>
+<body>
+<header>
+  <h1>अभ्यास मॉक टेस्ट <span class="pill">प्रीव्यू</span></h1>
+  <p>Gyaan Saathi - नि:शुल्क अभ्यास (लॉगिन नहीं, फ़ीस नहीं)</p>
+</header>
+<main>
+  <div class="notice">
+    <strong>ज़रूरी बात</strong>
+    ये प्रश्न हमने खुद बनाए हैं - ये पिछले वर्षों के असली प्रश्नपत्र (PYQ) नहीं हैं। यह सिर्फ़ अभ्यास के लिए है। कोई लॉगिन नहीं, कोई फ़ीस नहीं, कोई डेटा नहीं लिया जाता। स्कोर सिर्फ़ आपकी स्क्रीन पर दिखता है।
+  </div>
+
+  <div id="listView">
+    <ul class="testlist" id="testList"></ul>
+  </div>
+
+  <div id="quizView" class="hide">
+    <div class="card">
+      <p class="qnum" id="qnum"></p>
+      <p class="qtext" id="qtext"></p>
+      <p class="qen" id="qen"></p>
+      <div class="opts" id="opts"></div>
+      <div class="row">
+        <button class="btn ghost" id="prevBtn">पिछला</button>
+        <button class="btn" id="nextBtn">अगला</button>
+        <button class="btn" id="submitBtn">टेस्ट जमा करें</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="resultView" class="hide">
+    <div class="card">
+      <p class="score" id="scoreLine"></p>
+      <p id="scoreSub" style="margin:0 0 10px;color:#5a6270;font-size:.9rem"></p>
+      <div class="row">
+        <button class="btn" id="againBtn">दोबारा करें</button>
+        <button class="btn ghost" id="backBtn">सूची पर वापस</button>
+      </div>
+    </div>
+    <div id="reviewBox"></div>
+  </div>
+</main>
+<footer>
+  Gyaan Saathi - अभ्यास सामग्री। ये स्वयं बनाए प्रश्न हैं, किसी आयोग के आधिकारिक प्रश्न नहीं।
+</footer>
+
+<script>
+var TESTS = [
+  {
+    id: "cgl",
+    name: "SSC CGL - सामान्य जागरूकता",
+    sub: "5 प्रश्न · अभ्यास सेट (प्रीव्यू)",
+    questions: [
+      {
+        hi: "भारत का सर्वोच्च नागरिक सम्मान कौन सा है?",
+        en: "Which is the highest civilian award of India?",
+        options: ["पद्म विभूषण", "भारत रत्न", "पद्म भूषण", "परमवीर चक्र"],
+        answer: 1,
+        whyHi: "भारत रत्न सर्वोच्च नागरिक सम्मान है। परमवीर चक्र सर्वोच्च सैन्य सम्मान है।",
+        whyEn: "Bharat Ratna is the highest civilian award; Param Vir Chakra is the highest military one."
+      },
+      {
+        hi: "भारतीय रिज़र्व बैंक की स्थापना कब हुई थी?",
+        en: "When was the Reserve Bank of India established?",
+        options: ["1935", "1947", "1949", "1950"],
+        answer: 0,
+        whyHi: "RBI 1 अप्रैल 1935 को बना; 1949 में इसका राष्ट्रीयकरण हुआ।",
+        whyEn: "The RBI began on 1 April 1935 and was nationalised in 1949."
+      },
+      {
+        hi: "राज्यसभा का पदेन सभापति कौन होता है?",
+        en: "Who is the ex-officio Chairman of the Rajya Sabha?",
+        options: ["राष्ट्रपति", "उपराष्ट्रपति", "लोकसभा अध्यक्ष", "प्रधानमंत्री"],
+        answer: 1,
+        whyHi: "अनुच्छेद 89 के अनुसार उपराष्ट्रपति राज्यसभा का पदेन सभापति होता है।",
+        whyEn: "Under Article 89, the Vice-President is the ex-officio Chairman of the Rajya Sabha."
+      },
+      {
+        hi: "'सत्यमेव जयते' कहाँ से लिया गया है?",
+        en: "From where is the motto 'Satyameva Jayate' taken?",
+        options: ["ऋग्वेद", "मुंडकोपनिषद", "भगवद्गीता", "अर्थशास्त्र"],
+        answer: 1,
+        whyHi: "यह मुंडकोपनिषद से लिया गया है और राष्ट्रीय प्रतीक का हिस्सा है।",
+        whyEn: "It comes from the Mundaka Upanishad and forms part of the national emblem."
+      },
+      {
+        hi: "भारत के भीतर बहने वाली सबसे लंबी नदी कौन सी है?",
+        en: "Which is the longest river flowing within India?",
+        options: ["गंगा", "यमुना", "गोदावरी", "ब्रह्मपुत्र"],
+        answer: 0,
+        whyHi: "गंगा भारत में सबसे लंबी है (लगभग 2,525 किमी)।",
+        whyEn: "The Ganga is the longest river within India, about 2,525 km."
+      }
+    ]
+  },
+  {
+    id: "chsl",
+    name: "SSC CHSL - अंग्रेज़ी और रीज़निंग",
+    sub: "5 प्रश्न · अभ्यास सेट (प्रीव्यू)",
+    questions: [
+      {
+        hi: "Choose the word most similar in meaning to 'Abundant'.",
+        en: "Synonym चुनिए।",
+        options: ["Scarce", "Plentiful", "Costly", "Rare"],
+        answer: 1,
+        whyHi: "'Abundant' का अर्थ है बहुत अधिक - इसका समानार्थी 'Plentiful' है।",
+        whyEn: "Abundant means existing in large quantity; Plentiful is its synonym."
+      },
+      {
+        hi: "Spot the error: He do not like tea.",
+        en: "वाक्य में गलती वाला भाग चुनिए।",
+        options: ["He", "do", "not like", "tea"],
+        answer: 1,
+        whyHi: "तीसरे व्यक्ति एकवचन (He) के साथ 'does' आता है, 'do' नहीं। सही वाक्य: He does not like tea.",
+        whyEn: "With he/she/it we use 'does', so the correct sentence is 'He does not like tea.'"
+      },
+      {
+        hi: "संख्या श्रेणी पूरी करें: 2, 6, 12, 20, 30, ?",
+        en: "Complete the series: 2, 6, 12, 20, 30, ?",
+        options: ["36", "40", "42", "44"],
+        answer: 2,
+        whyHi: "अंतर 4, 6, 8, 10, 12 बढ़ रहा है; 30 + 12 = 42।",
+        whyEn: "The gaps grow 4, 6, 8, 10, 12, so 30 + 12 = 42."
+      },
+      {
+        hi: "बेमेल संख्या चुनिए: 3, 5, 7, 9, 11",
+        en: "Pick the odd one out: 3, 5, 7, 9, 11",
+        options: ["3", "5", "9", "11"],
+        answer: 2,
+        whyHi: "9 को छोड़कर बाकी सब अभाज्य संख्याएँ हैं; 9 = 3 × 3।",
+        whyEn: "All except 9 are prime numbers; 9 = 3 × 3."
+      },
+      {
+        hi: "One word: A person who loves books.",
+        en: "एक शब्द चुनिए।",
+        options: ["Bibliophile", "Philatelist", "Numismatist", "Botanist"],
+        answer: 0,
+        whyHi: "पुस्तक-प्रेमी को Bibliophile कहते हैं। Philatelist = टिकट संग्राहक।",
+        whyEn: "A book lover is a bibliophile; a philatelist collects stamps."
+      }
+    ]
+  }
+];
+
+var state = { test: null, index: 0, answers: [] };
+
+function el(id) { return document.getElementById(id); }
+
+function renderList() {
+  var ul = el("testList");
+  ul.innerHTML = "";
+  TESTS.forEach(function (t) {
+    var li = document.createElement("li");
+    var b = document.createElement("button");
+    b.className = "testbtn";
+    b.innerHTML = "<b>" + t.name + "</b><span>" + t.sub + "</span>";
+    b.onclick = function () { startTest(t); };
+    li.appendChild(b);
+    ul.appendChild(li);
+  });
+}
+
+function startTest(t) {
+  state.test = t;
+  state.index = 0;
+  state.answers = new Array(t.questions.length).fill(-1);
+  el("listView").classList.add("hide");
+  el("resultView").classList.add("hide");
+  el("quizView").classList.remove("hide");
+  renderQuestion();
+  window.scrollTo(0, 0);
+}
+
+function renderQuestion() {
+  var t = state.test, i = state.index, q = t.questions[i];
+  el("qnum").textContent = "प्रश्न " + (i + 1) + " / " + t.questions.length + "  ·  " + t.name;
+  el("qtext").textContent = q.hi;
+  el("qen").textContent = q.en;
+  var box = el("opts");
+  box.innerHTML = "";
+  q.options.forEach(function (o, oi) {
+    var b = document.createElement("button");
+    b.className = "opt" + (state.answers[i] === oi ? " sel" : "");
+    b.textContent = String.fromCharCode(65 + oi) + ". " + o;
+    b.onclick = function () { state.answers[i] = oi; renderQuestion(); };
+    box.appendChild(b);
+  });
+  el("prevBtn").disabled = i === 0;
+  el("nextBtn").classList.toggle("hide", i === t.questions.length - 1);
+  el("submitBtn").classList.toggle("hide", i !== t.questions.length - 1);
+}
+
+function submitTest() {
+  var t = state.test, right = 0;
+  t.questions.forEach(function (q, i) { if (state.answers[i] === q.answer) right++; });
+  var total = t.questions.length;
+  var pct = Math.round((right / total) * 100);
+  el("scoreLine").textContent = "स्कोर: " + right + " / " + total + " (" + pct + "%)";
+  el("scoreSub").textContent = "यह सिर्फ़ अभ्यास का स्कोर है - असली परीक्षा का अनुमान नहीं।";
+  var box = el("reviewBox");
+  box.innerHTML = "";
+  t.questions.forEach(function (q, i) {
+    var picked = state.answers[i];
+    var ok = picked === q.answer;
+    var card = document.createElement("div");
+    card.className = "card";
+    var h = document.createElement("p");
+    h.className = "qtext";
+    h.textContent = (i + 1) + ". " + q.hi;
+    card.appendChild(h);
+    q.options.forEach(function (o, oi) {
+      var line = document.createElement("div");
+      var cls = "opt";
+      if (oi === q.answer) cls += " right";
+      else if (oi === picked) cls += " wrong";
+      line.className = cls;
+      line.style.cursor = "default";
+      line.textContent = String.fromCharCode(65 + oi) + ". " + o + (oi === q.answer ? "  ✓ सही उत्तर" : (oi === picked ? "  ✗ आपका उत्तर" : ""));
+      card.appendChild(line);
+    });
+    var ex = document.createElement("div");
+    ex.className = "expl";
+    ex.innerHTML = "<p>" + q.whyHi + "</p><p class='en'>" + q.whyEn + "</p>";
+    card.appendChild(ex);
+    box.appendChild(card);
+  });
+  el("quizView").classList.add("hide");
+  el("resultView").classList.remove("hide");
+  window.scrollTo(0, 0);
+}
+
+el("prevBtn").onclick = function () { if (state.index > 0) { state.index--; renderQuestion(); } };
+el("nextBtn").onclick = function () { if (state.index < state.test.questions.length - 1) { state.index++; renderQuestion(); } };
+el("submitBtn").onclick = submitTest;
+el("againBtn").onclick = function () { startTest(state.test); };
+el("backBtn").onclick = function () {
+  el("resultView").classList.add("hide");
+  el("listView").classList.remove("hide");
+  window.scrollTo(0, 0);
+};
+renderList();
+</script>
+</body>
+</html>
