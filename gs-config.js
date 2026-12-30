@@ -38,7 +38,7 @@ window.GS_PROGRAMMES = [
   {key:'bsc-biochemistry', label:'बी.एस-सी. बायोकेमिस्ट्री', level:'ug', type:'page', page:'study/bsc-biochemistry/',
    courses:['bscbio-s1','bscbio-s2','bscbio-s3','bscbio-s4','bscbio-s5','bscbio-s6']},
   {key:'bcom', label:'बी.कॉम.', level:'ug', type:'page', page:'study/bcom/',
-   courses:['bcom-y1','bcom-s1','bcom-s2']},
+   courses:['bcom-y1','bcom-s1','bcom-s2','bcom-y3']},
 
   {key:'ma-sanskrit', label:'एम.ए. संस्कृत', level:'pg', type:'library', page:'study/ma-sanskrit/',
    courses:['ma1','ma2','ma3','ma4'],
