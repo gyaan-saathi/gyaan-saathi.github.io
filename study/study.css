@@ -33,4 +33,4 @@ li.no-guide{background:#faf9f6;border-style:dashed}
 .chip-practical{background:#eaf1fb;color:#1d3f74;border-color:#cfdff5;font-weight:700}
 
 /* audio players: fill the reading column on phones, stay readable on desktop */
-audio{display:block;width:100%;max-width:34rem;height:auto;}
+audio{display:block;width:100%;max-width:34rem;min-height:54px;}
