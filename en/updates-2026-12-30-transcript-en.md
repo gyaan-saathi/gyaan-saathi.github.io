@@ -1,6 +1,6 @@
 # Transcript - student updates, 30 December 2026
 
-Hello. It is Wednesday, 30 December 2026. These are today's student updates.
+Hello. It is Wednesday, 30 December 2026. These are today's three important updates.
 
 The Madhya Pradesh Public Service Commission issued several notices yesterday, 29 December. The selection list and marks list for the Assistant Professor (Zoology) Examination 2024 are out, along with a caveat. The written examination result for Assistant Professor (Physics) 2025 is out. Interview notices for the Assistant Professor (Psychology) and (Geology) posts are also out. Candidates should check their roll number and marks on the Commission's website.
 
