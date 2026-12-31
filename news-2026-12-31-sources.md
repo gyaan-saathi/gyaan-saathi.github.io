@@ -1,0 +1,6 @@
+# स्रोत - 31 दिसंबर 2026 का बुलेटिन
+
+1. प्रभात खबर, 31 दिसंबर 2026 (गृह मंत्रालय का नक्सलमुक्त जिलों का दावा और आत्मसमर्पण के आंकड़े; द्रास में हिमस्खलन से सात मौतें)<br/>https://www.prabhatkhabar.com/national/31-december-2026-morning-top-20-news-in-hindi
+2. नवभारत टाइम्स, 31 दिसंबर 2026 (परिसीमन अधिनियम 2026 के तहत नया परिसीमन आयोग गठित)<br/>https://navbharattimes.indiatimes.com/india/aaj-ki-taaja-khabar-latest-breaking-hindi-news-live-updates-31-december-2026-delimitation-commission-weather-update/liveblog/137185453.cms
+3. टाइम्स नाउ नवभारत, 31 दिसंबर 2026 (जेएनयू में छात्र की हत्या, रूममेट गिरफ्तार; श्रीनगर एयरपोर्ट से नाइट फ्लाइट्स आज रात से)<br/>https://www.timesnowhindi.com/india/aaj-ki-taza-khabar-31-december-2026-hindi-news-latest-breaking-news-or-mukhya-samachar-cold-wave-wreaks-havoc-in-north-india-ahead-of-new-year-student-murdered-by-his-own-roommate-at-jnu-night-flights-to-resume-from-srinagar-airport-starting-tonight-read-another-news-update-liveblog-156742985
+4. नईदुनिया, 31 दिसंबर 2026 (इंदौर: साल के आखिरी दिन हल्की ठंडक, बादल; बाबा रणजीत हनुमान प्रभातफेरी के कारण बारह जगह डायवर्जन)<br/>https://www.naidunia.com/madhya-pradesh/indore-traffic-plan-for-ranjeet-hanuman-prabhat-feri-on-31-dec-diversions-at-12-points-from-3-am-8486944

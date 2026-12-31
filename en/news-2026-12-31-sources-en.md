@@ -1,0 +1,6 @@
+# Sources - bulletin of 31 December 2026
+
+1. Prabhat Khabar, 31 December 2026 (Home Ministry claim that no district is Naxal-affected, surrender figures; seven dead in the Drass avalanche)<br/>https://www.prabhatkhabar.com/national/31-december-2026-morning-top-20-news-in-hindi
+2. Navbharat Times, 31 December 2026 (new Delimitation Commission constituted under the Delimitation Act 2026)<br/>https://navbharattimes.indiatimes.com/india/aaj-ki-taaja-khabar-latest-breaking-hindi-news-live-updates-31-december-2026-delimitation-commission-weather-update/liveblog/137185453.cms
+3. Times Now Navbharat, 31 December 2026 (JNU student killed, roommate arrested; night flights resume from Srinagar airport tonight)<br/>https://www.timesnowhindi.com/india/aaj-ki-taza-khabar-31-december-2026-hindi-news-latest-breaking-news-or-mukhya-samachar-cold-wave-wreaks-havoc-in-north-india-ahead-of-new-year-student-murdered-by-his-own-roommate-at-jnu-night-flights-to-resume-from-srinagar-airport-starting-tonight-read-another-news-update-liveblog-156742985
+4. Naidunia, 31 December 2026 (Indore: light cold and cloud on the last day of the year; diversions at 12 points for the Baba Ranjit Hanuman procession)<br/>https://www.naidunia.com/madhya-pradesh/indore-traffic-plan-for-ranjeet-hanuman-prabhat-feri-on-31-dec-diversions-at-12-points-from-3-am-8486944
