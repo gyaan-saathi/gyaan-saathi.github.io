@@ -318,7 +318,7 @@ window.GS_ITEMS = {
       { n: 324, title: "एम.ए. सेमेस्टर 2, पेपर 8: संस्कृतसाहित्येतिहास — हिंदी अध्ययन-गाइड", detail: "कॉलेज से मिली DAVV सत्र 2025–26 पाठ्यक्रम-प्रति (कूट PGT-SANS8) पर बना इकाई-वार हिंदी सहचर। वैदिक वाङ्मय के वर्गीकरण से आधुनिक संस्कृत काव्य तक: अष्टादशपुराण और पौराणिक सृष्टिविज्ञान, कवि-परिचय (भारवि, विशाखदत्त, सुबन्धु, श्रीहर्ष, कालिदास, भास, भवभूति, जयदेव) और आधुनिक काव्य-परिचय, हर इकाई में परीक्षा-कोण सहित। अंत में अनुमानित अभ्यास-प्रश्न (पूर्व-प्रश्नपत्र नहीं) और देखे गए स्रोत। पूरा साहित्य-इतिहास ग्रंथ नहीं, मुद्रित संस्करणों से पाठ-मिलान नहीं किया गया, और यह किसी MP मॉडल पाठ्यक्रम से नहीं बल्कि कॉलेज-प्रति से बना है।", meta: "9 पेज • DAVV सत्र 2025–26 पाठ्यक्रम-प्रति • हिंदी अध्ययन-गाइड", file: "ma2-paper8-samskrita-sahityetihasa-hindi-guide-2025-26.pdf" },
     ],
     'list-jobs': [
-      { n: 1, title: 'India ki sarkari bhartiyan, 22 नवंबर 2026', detail: '53 catalogue entries + UPPSC RO/ARO follow-up. हर entry में qualification, age, fees, official link और source-check की तारीख. बड़े अक्षरों वाली PDF.', meta: '93 पेज • 22 नवंबर 2026', file: 'sarkari-bhartiyan-22-nov-2026.pdf' }
+      { n: 1, title: 'India ki sarkari bhartiyan, 22 नवंबर 2026', detail: '53 catalogue entries + UPPSC RO/ARO follow-up. हर entry में qualification, age, fees, official link और source-check की तारीख. बड़े अक्षरों वाली PDF.', meta: 'सेमेस्टर 2 · 93 पेज • 22 नवंबर 2026', file: 'sarkari-bhartiyan-22-nov-2026.pdf' }
     ],
     'list-ma': [
       { n: 2, title: 'पेपर 1: वैदिक वाङ्मय, निरुक्त एवं पाणिनीयशिक्षा', detail: 'DAVV के पुराने पेपरों का विश्लेषण, तैयारी की प्राथमिकता, अभ्यास-प्रश्न और अध्ययन-नोट्स।', meta: '66 पेज', file: 'ma1-ved-nirukta-shiksha.pdf' },
