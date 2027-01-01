@@ -1,0 +1,6 @@
+# Sources - bulletin of 1 January 2027
+
+1. Amar Ujala, 1 January 2027 (Gurez avalanche: 31 bodies, 24 missing, 18 injured, over 1,000 rescued; alert in 12 Kashmir districts; Delhi preparing a Uniform Civil Code; opposition questions on delimitation; Gorakhpur projects; cricket team qualifies for the Olympics)<br/>https://www.amarujala.com/india-news/avalanche-in-gurez-31-bodies-recovered-ucc-in-delhi-video-of-salman-monster-released-know-today-top-mews-2027-01-01
+2. Prabhat Khabar, 1 January 2027 (rules changing from 1 January: SIM binding for messaging apps, compensation for network outages over 24 hours, UIDAI security upgrade by 15 January)<br/>https://www.prabhatkhabar.com/live/happy-new-year-2027-live-updates-celebration-wishes-new-rules-from-1-january-2027-weather
+3. Aaj Tak, 1 January 2027 (New Year events cancelled in Kashmir after the Gurez disaster, including at Gulmarg and Pahalgam)<br/>https://www.aajtak.in/breakingnews/story/breaking-news-aajtak-in-hindi-1-january-2027-ntc-drmt-2735945-2027-01-01
+4. Navbharat Times, 1 January 2027 (New Year celebrations, cold in Delhi-NCR and other updates)<br/>https://navbharattimes.indiatimes.com/india/aaj-ki-taaja-khabar-latest-breaking-hindi-news-live-updates-01-january-2027-happy-new-year-jammu-kashmir-avalanche-weather-today/liveblog/137213052.cms

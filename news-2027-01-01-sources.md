@@ -1,0 +1,6 @@
+# स्रोत - 1 जनवरी 2027 का बुलेटिन
+
+1. अमर उजाला, 1 जनवरी 2027 (गुरेज हिमस्खलन: इकतीस शव, चौबीस लापता, अठारह घायल, एक हज़ार से ज़्यादा बचाए गए; कश्मीर के बारह ज़िलों में अलर्ट; दिल्ली में समान नागरिक संहिता की तैयारी; परिसीमन पर विपक्ष के सवाल; गोरखपुर की परियोजनाएँ; क्रिकेट टीम का ओलंपिक क्वालिफिकेशन)<br/>https://www.amarujala.com/india-news/avalanche-in-gurez-31-bodies-recovered-ucc-in-delhi-video-of-salman-monster-released-know-today-top-mews-2027-01-01
+2. प्रभात खबर, 1 जनवरी 2027 (1 जनवरी से बदले नियम: मैसेजिंग ऐप पर सिम बाइंडिंग, चौबीस घंटे से ज़्यादा नेटवर्क बंद पर मुआवज़ा, यूआईडीएआई को पंद्रह जनवरी तक सुरक्षा अपग्रेड)<br/>https://www.prabhatkhabar.com/live/happy-new-year-2027-live-updates-celebration-wishes-new-rules-from-1-january-2027-weather
+3. आज तक, 1 जनवरी 2027 (गुरेज हादसे के बाद कश्मीर में नए साल के कार्यक्रम रद्द, गुलमर्ग और पहलगाम में भी नहीं)<br/>https://www.aajtak.in/breakingnews/story/breaking-news-aajtak-in-hindi-1-january-2027-ntc-drmt-2735945-2027-01-01
+4. नवभारत टाइम्स, 1 जनवरी 2027 (नए साल का जश्न, दिल्ली-एनसीआर में ठंड और बाकी अपडेट)<br/>https://navbharattimes.indiatimes.com/india/aaj-ki-taaja-khabar-latest-breaking-hindi-news-live-updates-01-january-2027-happy-new-year-jammu-kashmir-avalanche-weather-today/liveblog/137213052.cms
