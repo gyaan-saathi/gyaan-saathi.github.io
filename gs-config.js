@@ -1,6 +1,6 @@
 /* Gyaan Saathi catalogue labels: course names and topic rules used by the
    home page search and by the preview of the new home page. */
-window.GS_COURSES = {ba1:'बी.ए. प्रथम वर्ष',ba2:'बी.ए. द्वितीय वर्ष',ba3:'बी.ए. तृतीय वर्ष',ma1:'एम.ए. सेमेस्टर 1',ma2:'एम.ए. सेमेस्टर 2',ma3:'एम.ए. सेमेस्टर 3',ma4:'एम.ए. सेमेस्टर 4',maeng1:'एम.ए. अंग्रेज़ी साहित्य, सेमेस्टर 1',baeng1:'बी.ए. प्रथम वर्ष, अंग्रेज़ी साहित्य (Major I)',baeng2:'बी.ए. प्रथम वर्ष, अंग्रेज़ी साहित्य (Major 2)',mahindi1:'एम.ए. हिंदी, सेमेस्टर 1',mahindi2:'एम.ए. हिंदी, सेमेस्टर 2',maps:'संयुक्त / सामान्य अध्ययन',books:'पुस्तक-सारांश',jobs:'पुराना भर्ती-संग्रह'};;
+window.GS_COURSES = {ba1:'बी.ए. प्रथम वर्ष',ba2:'बी.ए. द्वितीय वर्ष',ba3:'बी.ए. तृतीय वर्ष',ma1:'एम.ए. सेमेस्टर 1',ma2:'एम.ए. सेमेस्टर 2',ma3:'एम.ए. सेमेस्टर 3',ma4:'एम.ए. सेमेस्टर 4',maeng1:'एम.ए. अंग्रेज़ी साहित्य, सेमेस्टर 1',baeng1:'बी.ए. प्रथम वर्ष, अंग्रेज़ी साहित्य (Major I)',baeng2:'बी.ए. प्रथम वर्ष, अंग्रेज़ी साहित्य (Major 2)',mahindi1:'एम.ए. हिंदी, सेमेस्टर 1',mahindi2:'एम.ए. हिंदी, सेमेस्टर 2',mahindi3:'एम.ए. हिंदी, सेमेस्टर 3',maps:'संयुक्त / सामान्य अध्ययन',books:'पुस्तक-सारांश',jobs:'पुराना भर्ती-संग्रह'};;
 
 /* Course keys for the guides that live on their own hand-built course pages
    (B.Com, M.Com, M.A. History, B.Sc., M.Sc.). The keys carry the year,
@@ -49,7 +49,7 @@ window.GS_PROGRAMMES = [
   {key:'ma-history', label:'एम.ए. इतिहास', level:'pg', type:'page', page:'study/ma-history/',
    courses:['mahis-s1','mahis-s2']},
   {key:'ma-hindi', label:'एम.ए. हिंदी', level:'pg', type:'library', page:'study/ma-hindi/',
-   courses:['mahindi1','mahindi2'],
+   courses:['mahindi1','mahindi2','mahindi3'],
    years:[{label:'सेमेस्टर 1', courses:['mahindi1']},
           {label:'सेमेस्टर 2', courses:['mahindi2']}]},
   {key:'ma-english', label:'एम.ए. अंग्रेज़ी', level:'pg', type:'library', page:'study/ma-english/',
